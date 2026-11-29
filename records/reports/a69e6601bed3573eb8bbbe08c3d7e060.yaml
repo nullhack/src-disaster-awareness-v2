@@ -1,0 +1,47 @@
+schema: 2
+id: a69e6601bed3573eb8bbbe08c3d7e060
+source: USGS
+source_id: us6000ueci
+incident_type: Earthquake
+name: Earthquake M4.6 Bayano, Panama 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: PA
+  subdivision: Los Santos
+  locality: Bayano
+raw_fields:
+  mag: 4.6
+  place: 5 km SSW of Bayano, Panama
+  time: 1795980762642
+  updated: 1795982205040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueci.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ueci
+  ids: ',us6000ueci,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 44
+  dmin: 1.66
+  rms: 1.06
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 5 km SSW of Bayano, Panama
+  geometry:
+    type: Point
+    coordinates:
+    - -80.3943
+    - 7.5906
+    - 10
+  depth: 10
+content_hash: 837a70d73c5d23fb7a65ae81f2a7c624b7966ad7f61303353edeb860d3031997

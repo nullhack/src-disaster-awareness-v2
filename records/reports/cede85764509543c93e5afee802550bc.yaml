@@ -1,0 +1,47 @@
+schema: 2
+id: cede85764509543c93e5afee802550bc
+source: USGS
+source_id: us6000uec7
+incident_type: Earthquake
+name: Earthquake M4.5 Yelizovo, Russia 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: Kamchatskiy kray
+  locality: Yelizovo
+raw_fields:
+  mag: 4.5
+  place: 61 km NNW of Yelizovo, Russia
+  time: 1795971877471
+  updated: 1795972906040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uec7.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uec7
+  ids: ',us6000uec7,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 74
+  dmin: 0.625
+  rms: 0.78
+  gap: 121
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 61 km NNW of Yelizovo, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 158.034
+    - 53.6988
+    - 188.452
+  depth: 188.452
+content_hash: 2a6784cb1572d07b05180b46fae19c2a93eb7e2d1898f94b4db162f567d23c9b

@@ -1,0 +1,47 @@
+schema: 2
+id: 243c1d620c8e5dcb9521de94d920b1d4
+source: USGS
+source_id: us6000uebr
+incident_type: Earthquake
+name: Earthquake M4.5 Modisi, Indonesia 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Sulawesi Utara
+  locality: Modisi
+raw_fields:
+  mag: 4.5
+  place: 70 km WSW of Modisi, Indonesia
+  time: 1795965542767
+  updated: 1795966432040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uebr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uebr
+  ids: ',us6000uebr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 37
+  dmin: 6.567
+  rms: 1.06
+  gap: 69
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 70 km WSW of Modisi, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 123.8897
+    - 0.1226
+    - 168.059
+  depth: 168.059
+content_hash: 9fadfdd3cccbd2781d0a8e522788b09ff1b338dffe3f728ef5ee454ea17dcdc0

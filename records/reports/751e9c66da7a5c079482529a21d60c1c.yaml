@@ -1,0 +1,47 @@
+schema: 2
+id: 751e9c66da7a5c079482529a21d60c1c
+source: USGS
+source_id: us6000ueaf
+incident_type: Earthquake
+name: Earthquake M4.6 Lae, Papua New Guinea 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Morobe
+  locality: Lae
+raw_fields:
+  mag: 4.6
+  place: 59 km NE of Lae, Papua New Guinea
+  time: 1795941497301
+  updated: 1795943079040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueaf
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueaf.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ueaf
+  ids: ',us6000ueaf,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 3.073
+  rms: 0.54
+  gap: 110
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 59 km NE of Lae, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 147.3531
+    - -6.3175
+    - 74.947
+  depth: 74.947
+content_hash: f1e6f37abda85459a4356b06a357d8daa2e04ebd34f076aebaff9a266e4fff63
