@@ -1,0 +1,47 @@
+schema: 2
+id: 000cd6760d60509cb29c9c6f2269951f
+source: USGS
+source_id: us6000ue6n
+incident_type: Earthquake
+name: Earthquake M5.1 Watson Lake, Canada 2026-11-28
+report_date: '2026-11-28'
+news_searched_at: ''
+places:
+- country_code: CA
+  subdivision: ''
+  locality: Watson Lake
+raw_fields:
+  mag: 5.1
+  place: 53 km SSW of Watson Lake, Canada
+  time: 1795896813040
+  updated: 1795904442125
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6n
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ue6n.geojson
+  felt: null
+  cdi: null
+  mmi: 5.993
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 6000ue6n
+  ids: ',us6000ue6n,'
+  sources: ',us,'
+  types: ',ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 110
+  dmin: 1.284
+  rms: 1.45
+  gap: 38
+  magType: mww
+  type: earthquake
+  title: M 5.1 - 53 km SSW of Watson Lake, Canada
+  geometry:
+    type: Point
+    coordinates:
+    - -129.1415
+    - 59.632
+    - 10
+  depth: 10
+content_hash: 6b55e73317f407190f058bd2fcc2dc439552d2841825cc39174358fc8da689b2

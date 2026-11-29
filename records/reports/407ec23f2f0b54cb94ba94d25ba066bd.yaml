@@ -1,0 +1,47 @@
+schema: 2
+id: 407ec23f2f0b54cb94ba94d25ba066bd
+source: USGS
+source_id: us6000ue97
+incident_type: Earthquake
+name: Earthquake M5.0 Naha, Japan 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Okinawa
+  locality: Naha
+raw_fields:
+  mag: 5
+  place: 36 km WNW of Naha, Japan
+  time: 1795925831625
+  updated: 1795927091040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue97
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ue97.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000ue97
+  ids: ',us6000ue97,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 52
+  dmin: 0.967
+  rms: 0.85
+  gap: 73
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 36 km WNW of Naha, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 127.3433
+    - 26.3381
+    - 38.294
+  depth: 38.294
+content_hash: 55afd7953353f14588dafa6b7549ad414fa19dcad250dfbe61174489c7c3df7b

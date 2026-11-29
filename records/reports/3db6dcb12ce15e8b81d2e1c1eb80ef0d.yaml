@@ -1,0 +1,47 @@
+schema: 2
+id: 3db6dcb12ce15e8b81d2e1c1eb80ef0d
+source: USGS
+source_id: us6000ue9f
+incident_type: Earthquake
+name: Earthquake M4.9 Tobelo, Indonesia 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku Utara
+  locality: Tobelo
+raw_fields:
+  mag: 4.9
+  place: 182 km NW of Tobelo, Indonesia
+  time: 1795928064382
+  updated: 1795928838040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue9f
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ue9f.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ue9f
+  ids: ',us6000ue9f,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 43
+  dmin: 4.393
+  rms: 1.08
+  gap: 97
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 182 km NW of Tobelo, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 126.7744
+    - 2.8131
+    - 35
+  depth: 35
+content_hash: c03471c850a76210809ca1a6d828fa68d7dd997dfa8bc5fd0c7c6f7230542a33

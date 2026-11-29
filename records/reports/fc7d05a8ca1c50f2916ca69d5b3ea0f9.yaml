@@ -1,0 +1,47 @@
+schema: 2
+id: fc7d05a8ca1c50f2916ca69d5b3ea0f9
+source: USGS
+source_id: us6000ue6v
+incident_type: Earthquake
+name: Earthquake M4.5 Ambon, Indonesia 2026-11-28
+report_date: '2026-11-28'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku
+  locality: Ambon
+raw_fields:
+  mag: 4.5
+  place: 10 km ENE of Ambon, Indonesia
+  time: 1795897234457
+  updated: 1795898732040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue6v
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ue6v.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ue6v
+  ids: ',us6000ue6v,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 29
+  dmin: 8.601
+  rms: 0.56
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 10 km ENE of Ambon, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 128.2728
+    - -3.6774
+    - 90.597
+  depth: 90.597
+content_hash: 414bd9589c14b0f3e2aac6d2b03a5800ba7e2346baf3eac1bb96e98d898e9fc3

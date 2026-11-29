@@ -1,0 +1,47 @@
+schema: 2
+id: ac3e77ac389e5b70a190496630b47212
+source: USGS
+source_id: us6000ue7w
+incident_type: Earthquake
+name: Earthquake M4.8 Sola, Vanuatu 2026-11-28
+report_date: '2026-11-28'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Pénama
+  locality: Sola
+raw_fields:
+  mag: 4.8
+  place: 204 km E of Sola, Vanuatu
+  time: 1795908696279
+  updated: 1795911885040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue7w
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ue7w.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ue7w
+  ids: ',us6000ue7w,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 22
+  dmin: 8.263
+  rms: 1.31
+  gap: 132
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 204 km E of Sola, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 169.4471
+    - -13.8795
+    - 10
+  depth: 10
+content_hash: 8deb9a41d73f28983ca051d1c0337a6aaa24e1ee2eb0af6d641e4709336d99fc
