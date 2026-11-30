@@ -1,0 +1,47 @@
+schema: 2
+id: 9eab899adf365ebfbcecf8dcbc0b9867
+source: USGS
+source_id: aka2026xrjakc
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: 15 km S of Karluk, Alaska
+  time: 1796010719416
+  updated: 1796013632015
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrjakc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xrjakc.geojson
+  felt: 2
+  cdi: 2.7
+  mmi: 4.242
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: ak
+  code: a2026xrjakc
+  ids: ',aka2026xrjakc,us6000ueep,'
+  sources: ',ak,us,'
+  types: ',dyfi,origin,phase-data,shakemap,'
+  nst: 214
+  dmin: 0.7
+  rms: 1
+  gap: 75
+  magType: ml
+  type: earthquake
+  title: M 4.6 - 15 km S of Karluk, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -154.488
+    - 57.427
+    - 28.4
+  depth: 28.4
+content_hash: 030b0d8e8a3121dc44fa1a0ad82749d8476653dffe9111d458d3a2b3cbefc542

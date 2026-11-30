@@ -1,0 +1,65 @@
+schema: 2
+id: 597c83a9148457f4b28946dad6ba23b1
+source: GDACS
+source_id: '1579983'
+incident_type: Earthquake
+name: Earthquake M5.2 Torba, Vanuatu 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Torba
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.2M, Depth:10km) in Vanuatu 29/11/2026 20:29 UTC, 1 thousand in 100km.
+  description: On 11/29/2026 8:29:07 PM, an earthquake occurred in Vanuatu potentially affecting 1 thousand in 100km. The earthquake had Magnitude 5.2M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749516_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579983
+  pubDate: Sun, 29 Nov 2026 20:48:07 GMT
+  dateadded: Sun, 29 Nov 2026 20:48:07 GMT
+  datemodified: Sun, 29 Nov 2026 21:09:22 GMT
+  iscurrent: 'true'
+  fromdate: Sun, 29 Nov 2026 20:29:07 GMT
+  todate: Sun, 29 Nov 2026 20:29:07 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1579983
+  guid_isPermaLink: 'false'
+  geo_lat: -12.8423
+  geo_long: 166.345
+  bbox: 162.345 170.345 -16.8423 -8.8423
+  point: -12.8423 166.345
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1579983/cap_1579983.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1579983'
+  episodeid: '1749516'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.2M, Depth:10km
+  severity_unit: M
+  severity_value: '5.2'
+  population: 1 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '1223'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: VUT
+  country: Vanuatu
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 16d50f817e34800b79e6b27c7d7334a64f57c04f6c025903e8fa4bcd077c715b

@@ -1,0 +1,47 @@
+schema: 2
+id: f922247ddd1e5379a6a1feea944cbfdc
+source: USGS
+source_id: us6000ueem
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: 293 km ESE of Attu Station, Alaska
+  time: 1796010437933
+  updated: 1796014887040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueem
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueem.geojson
+  felt: null
+  cdi: null
+  mmi: 5.224
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ueem
+  ids: ',aka2026xriwbs,us6000ueem,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 59
+  dmin: 0.736
+  rms: 0.84
+  gap: 97
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 293 km ESE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 177.3519
+    - 52.1443
+    - 10.818
+  depth: 10.818
+content_hash: 2dd6647ca916c81958cccaee099f83a57f03ce64dd843e5ae533eec75f13a36f

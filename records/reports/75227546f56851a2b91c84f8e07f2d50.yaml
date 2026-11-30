@@ -1,0 +1,47 @@
+schema: 2
+id: 75227546f56851a2b91c84f8e07f2d50
+source: USGS
+source_id: us6000uecw
+incident_type: Earthquake
+name: Earthquake M5.2 Sola, Vanuatu 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Torba
+  locality: Sola
+raw_fields:
+  mag: 5.2
+  place: 173 km NW of Sola, Vanuatu
+  time: 1795984147811
+  updated: 1795985216040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uecw.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 6000uecw
+  ids: ',us6000uecw,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 83
+  dmin: 7.914
+  rms: 0.82
+  gap: 65
+  magType: mww
+  type: earthquake
+  title: M 5.2 - 173 km NW of Sola, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 166.345
+    - -12.8423
+    - 10
+  depth: 10
+content_hash: 4bfcbb517c9f78307228a454be00d667f286891ace88803a1ac7d96ae2fa6bfb

@@ -1,0 +1,65 @@
+schema: 2
+id: 5d2e77d7ca4e57e79b66466438ecaff3
+source: GDACS
+source_id: '1579992'
+incident_type: Earthquake
+name: Earthquake M5.0 Ascension, Saint Helena 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: SH
+  subdivision: Ascension
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5M, Depth:10km) in Saint Helena, Ascension and Tris 29/11/2026 21:48 UTC, Few people affected in 100km.
+  description: On 11/29/2026 9:48:19 PM, an earthquake occurred in Saint Helena, Ascension and Tris potentially affecting Few people affected in 100km. The earthquake had Magnitude 5M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749583_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1579992
+  pubDate: Sun, 29 Nov 2026 22:04:20 GMT
+  dateadded: Sun, 29 Nov 2026 22:04:20 GMT
+  datemodified: Mon, 30 Nov 2026 04:04:53 GMT
+  iscurrent: 'true'
+  fromdate: Sun, 29 Nov 2026 21:48:19 GMT
+  todate: Sun, 29 Nov 2026 21:48:19 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1579992
+  guid_isPermaLink: 'false'
+  geo_lat: -7.6218
+  geo_long: -13.5129
+  bbox: -17.5129 -9.5129 -11.6218 -3.6218
+  point: -7.6218 -13.5129
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1579992/cap_1579992.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1579992'
+  episodeid: '1749583'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5M, Depth:10km
+  severity_unit: M
+  severity_value: '5'
+  population: Few people affected in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '631'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: SHN
+  country: Saint Helena, Ascension and Tris
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 1b75bcb51402000cf92792fd95e62b9a17617f096c3281ff8ea5039ad789b12d

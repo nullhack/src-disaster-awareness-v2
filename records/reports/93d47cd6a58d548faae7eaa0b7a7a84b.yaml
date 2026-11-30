@@ -1,0 +1,47 @@
+schema: 2
+id: 93d47cd6a58d548faae7eaa0b7a7a84b
+source: USGS
+source_id: us6000ueea
+incident_type: Earthquake
+name: Earthquake M5.4 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.4
+  place: 284 km ESE of Attu Station, Alaska
+  time: 1796008691468
+  updated: 1796016401956
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueea
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueea.geojson
+  felt: null
+  cdi: null
+  mmi: 3.965
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 6000ueea
+  ids: ',us6000ueea,aka2026xrhyco,'
+  sources: ',us,ak,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 59
+  dmin: 1.594
+  rms: 0.64
+  gap: 70
+  magType: mb
+  type: earthquake
+  title: M 5.4 - 284 km ESE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 176.7658
+    - 51.5397
+    - 19.348
+  depth: 19.348
+content_hash: 1615e91fddf34ff2aa98a13031d9e2a043e5992aeba4f733e8302921da92d3bf

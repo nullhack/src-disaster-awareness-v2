@@ -1,0 +1,47 @@
+schema: 2
+id: 841fa463db2e5928bb175e4a07aae1e1
+source: USGS
+source_id: us6000uegc
+incident_type: Earthquake
+name: Earthquake M5.2 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.2
+  place: Kermadec Islands region
+  time: 1796022745239
+  updated: 1796023923040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uegc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uegc.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 6000uegc
+  ids: ',us6000uegc,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 9.88
+  rms: 0.56
+  gap: 73
+  magType: mb
+  type: earthquake
+  title: M 5.2 - Kermadec Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -178.1296
+    - -28.1181
+    - 93.38
+  depth: 93.38
+content_hash: f1564ed128848995cbe8222975cbba8cc73d24cf004c1097de12bf4ebf9c83a1

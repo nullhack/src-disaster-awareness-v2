@@ -1,0 +1,47 @@
+schema: 2
+id: 2546ab85f85a54e197ce00706ecb30f2
+source: USGS
+source_id: us6000uee1
+incident_type: Earthquake
+name: Earthquake M5.1 Thang, Pakistan 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: PK
+  subdivision: Gilgit-Baltistan
+  locality: Thang
+raw_fields:
+  mag: 5.1
+  place: 78 km NNW of Thang, India
+  time: 1796006910339
+  updated: 1796014846040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uee1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 6000uee1
+  ids: ',us6000uee1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 91
+  dmin: 3.32
+  rms: 1.2
+  gap: 44
+  magType: mww
+  type: earthquake
+  title: M 5.1 - 78 km NNW of Thang, India
+  geometry:
+    type: Point
+    coordinates:
+    - 76.535
+    - 35.598
+    - 37.861
+  depth: 37.861
+content_hash: fc3255cb2fab23ae75312673ad15aa2eac3da6693e739797c36040b57e807173

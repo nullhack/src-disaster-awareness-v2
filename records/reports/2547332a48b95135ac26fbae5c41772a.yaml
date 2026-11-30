@@ -1,0 +1,47 @@
+schema: 2
+id: 2547332a48b95135ac26fbae5c41772a
+source: USGS
+source_id: us6000ueg9
+incident_type: Earthquake
+name: Earthquake M4.9 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.9
+  place: 296 km ESE of Attu Station, Alaska
+  time: 1796022282543
+  updated: 1796023661350
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueg9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueg9.geojson
+  felt: null
+  cdi: null
+  mmi: 3.9
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ueg9
+  ids: ',aka2026xrplmk,us6000ueg9,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 83
+  dmin: 0.922
+  rms: 0.67
+  gap: 108
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 296 km ESE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 177.0918
+    - 51.6758
+    - 10
+  depth: 10
+content_hash: e4ad7a0e1291fafa868bcc8954e5430c13c2908ec507e120491597199fd17ca4
