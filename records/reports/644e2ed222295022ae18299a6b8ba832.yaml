@@ -1,0 +1,47 @@
+schema: 2
+id: 644e2ed222295022ae18299a6b8ba832
+source: USGS
+source_id: us6000ueky
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: 273 km ESE of Attu Station, Alaska
+  time: 1796066258723
+  updated: 1796069337421
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueky
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueky.geojson
+  felt: null
+  cdi: null
+  mmi: 3.25
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ueky
+  ids: ',aka2026xsnwzr,us6000ueky,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 50
+  dmin: 1.183
+  rms: 1.17
+  gap: 194
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 273 km ESE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 176.7162
+    - 51.6823
+    - 10
+  depth: 10
+content_hash: 9f4aeabe46d45a31ddfd7e3c86679e45e0dc4d5f1d46b4469229584ac2e64344

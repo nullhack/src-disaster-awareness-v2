@@ -1,0 +1,47 @@
+schema: 2
+id: 3ae167919401576f9188c0e322fd716b
+source: USGS
+source_id: us6000uej0
+incident_type: Earthquake
+name: Earthquake M4.7 Tiquisate, Guatemala 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Suchitepéquez
+  locality: Tiquisate
+raw_fields:
+  mag: 4.7
+  place: 26 km WSW of Tiquisate, Guatemala
+  time: 1796053825277
+  updated: 1796087573843
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uej0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uej0.geojson
+  felt: 4
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 341
+  net: us
+  code: 6000uej0
+  ids: ',us6000uej0,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 91
+  dmin: 1.771
+  rms: 0.87
+  gap: 167
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 26 km WSW of Tiquisate, Guatemala
+  geometry:
+    type: Point
+    coordinates:
+    - -91.5825
+    - 14.1818
+    - 83.91
+  depth: 83.91
+content_hash: 1c9b7e7b1cdbff1877539436aac76a06533c7b987d2427e030b7750359f90622

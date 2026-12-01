@@ -1,0 +1,47 @@
+schema: 2
+id: dff6cad8727e525ca076ce441453d156
+source: USGS
+source_id: us6000uemg
+incident_type: Earthquake
+name: Earthquake M5.0 South Sandwich Islands region, South Georgia and the South Sandwich Islands 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: GS
+  subdivision: ''
+  locality: South Sandwich Islands region
+raw_fields:
+  mag: 5
+  place: South Sandwich Islands region
+  time: 1796075555625
+  updated: 1796076388040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uemg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uemg.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000uemg
+  ids: ',us6000uemg,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 53
+  dmin: 6.972
+  rms: 0.56
+  gap: 107
+  magType: mb
+  type: earthquake
+  title: M 5.0 - South Sandwich Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -26.1739
+    - -58.2301
+    - 105.418
+  depth: 105.418
+content_hash: d1fe36509aaca51d722bdb6eb3a4b5f3d84520e5b6de2858d3d371dd72b631ac

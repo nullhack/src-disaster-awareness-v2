@@ -1,0 +1,47 @@
+schema: 2
+id: e8e071fbe4ed564d87681cc3daea353b
+source: USGS
+source_id: us6000uehk
+incident_type: Earthquake
+name: Earthquake M5.3 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.3
+  place: northern Mid-Atlantic Ridge
+  time: 1796034839363
+  updated: 1796035867040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehk
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uehk.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000uehk
+  ids: ',us6000uehk,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 96
+  dmin: 15.674
+  rms: 0.9
+  gap: 56
+  magType: mb
+  type: earthquake
+  title: M 5.3 - northern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -46.3452
+    - 23.8036
+    - 10
+  depth: 10
+content_hash: 43ba414cec7bf9c713ee124416cbd29b8bc5d540d3ff4f225629e2eabc2c47b9

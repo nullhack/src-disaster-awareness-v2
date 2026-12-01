@@ -1,0 +1,47 @@
+schema: 2
+id: fbd6ae07bffb57968f8e4a846a37cd37
+source: USGS
+source_id: us7000ty2y
+incident_type: Earthquake
+name: Earthquake M4.5 Cortes, Philippines 2026-11-07
+report_date: '2026-11-07'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Surigao del Sur
+  locality: Cortes
+raw_fields:
+  mag: 4.5
+  place: 73 km E of Cortes, Philippines
+  time: 1794080700502
+  updated: 1796081161040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty2y
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000ty2y.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000ty2y
+  ids: ',us7000ty2y,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 2.594
+  rms: 0.45
+  gap: 132
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 73 km E of Cortes, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.8569
+    - 9.3493
+    - 10
+  depth: 10
+content_hash: 3a65ece6f0188742e21df2752fbfd5556a029722b748e94eaf13a6c205530188

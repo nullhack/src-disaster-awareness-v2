@@ -1,0 +1,47 @@
+schema: 2
+id: e0b7572a7de95d74ab1636ec5729356d
+source: USGS
+source_id: us7000txvi
+incident_type: Earthquake
+name: Earthquake M4.7 Labuan Lombok, Indonesia 2026-11-12
+report_date: '2026-11-12'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Barat
+  locality: Labuan Lombok
+raw_fields:
+  mag: 4.7
+  place: 43 km ENE of Labuan Lombok, Indonesia
+  time: 1794510880905
+  updated: 1796068875040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txvi
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txvi.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000txvi
+  ids: ',us7000txvi,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 4.248
+  rms: 1
+  gap: 42
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 43 km ENE of Labuan Lombok, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 116.9941
+    - -8.2849
+    - 10
+  depth: 10
+content_hash: f4da63a55bff69d7391435e3bac0b46913be1d2b9c22e881ee7c5d0b48b9b28b

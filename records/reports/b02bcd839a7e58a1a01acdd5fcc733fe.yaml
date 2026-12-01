@@ -1,0 +1,65 @@
+schema: 2
+id: b02bcd839a7e58a1a01acdd5fcc733fe
+source: GDACS
+source_id: '1580128'
+incident_type: Earthquake
+name: Earthquake M6.8 Chiapas, Mexico 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Chiapas
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 6.8M, Depth:138.61km) in Mexico 30/11/2026 13:36 UTC, 1.5 million in MMI V.
+  description: On 11/30/2026 1:36:01 PM, an earthquake occurred in Mexico potentially affecting 1.5 million in MMI V. The earthquake had Magnitude 6.8M, Depth:138.61km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749757_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580128
+  pubDate: Mon, 30 Nov 2026 13:46:55 GMT
+  dateadded: Mon, 30 Nov 2026 13:46:55 GMT
+  datemodified: Mon, 30 Nov 2026 21:02:59 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 30 Nov 2026 13:36:01 GMT
+  todate: Mon, 30 Nov 2026 13:36:01 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580128
+  guid_isPermaLink: 'false'
+  geo_lat: 16.475
+  geo_long: -93.598
+  bbox: -97.598 -89.598 12.475 20.475
+  point: 16.475 -93.598
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580128/cap_1580128.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580128'
+  episodeid: '1749757'
+  calculationtype: tsunami
+  severity: Magnitude 6.8M, Depth:138.6km
+  severity_unit: M
+  severity_value: '6.8'
+  population: 1.5 million in MMI V
+  population_unit: in MMI V
+  population_value: '1485313'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: MEX
+  country: Mexico
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 12f2e810a8d668f74a8dd7b6698ad40cd249ac43409e59994afb074302722dbe

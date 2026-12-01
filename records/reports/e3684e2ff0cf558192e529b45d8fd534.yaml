@@ -1,0 +1,65 @@
+schema: 2
+id: e3684e2ff0cf558192e529b45d8fd534
+source: GDACS
+source_id: '1580097'
+incident_type: Earthquake
+name: Earthquake M4.6 Southland, New Zealand 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: NZ
+  subdivision: Southland
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:10km) in New Zealand 30/11/2026 07:49 UTC, 50 thousand in 100km.
+  description: On 11/30/2026 7:49:00 AM, an earthquake occurred in New Zealand potentially affecting 50 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749675_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580097
+  pubDate: Mon, 30 Nov 2026 08:41:23 GMT
+  dateadded: Mon, 30 Nov 2026 08:41:23 GMT
+  datemodified: Mon, 30 Nov 2026 08:41:23 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 30 Nov 2026 07:49:00 GMT
+  todate: Mon, 30 Nov 2026 07:49:00 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580097
+  guid_isPermaLink: 'false'
+  geo_lat: -44.4711
+  geo_long: 168.2714
+  bbox: 164.2714 172.2714 -48.4711 -40.4711
+  point: -44.4711 168.2714
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580097/cap_1580097.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580097'
+  episodeid: '1749675'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:10km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 20 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '18765'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: NZL
+  country: New Zealand
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 546930d6cf010aa7914ca8594cec2d4e0c2457b28aeabd9bf73c051e3ab5bc73

@@ -1,0 +1,47 @@
+schema: 2
+id: 0ebb389a8a235ce6beb5ccd9bf7eccf1
+source: USGS
+source_id: aka2026xrhvwc
+incident_type: Earthquake
+name: Earthquake M5.1 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.1
+  place: Rat Islands, Aleutian Islands, Alaska
+  time: 1796008605696
+  updated: 1796071539638
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xrhvwc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xrhvwc.geojson
+  felt: null
+  cdi: null
+  mmi: 5.27
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: ak
+  code: a2026xrhvwc
+  ids: ',aka2026xrhvwc,'
+  sources: ',ak,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 19
+  dmin: 0.7
+  rms: 0.5
+  gap: 183
+  magType: ml
+  type: earthquake
+  title: M 5.1 - Rat Islands, Aleutian Islands, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 177.404
+    - 51.856
+    - 9.3
+  depth: 9.3
+content_hash: 4d257c492ca9d99304e68354ecbd3f704739b02872814ee410c45f813d44ab5f

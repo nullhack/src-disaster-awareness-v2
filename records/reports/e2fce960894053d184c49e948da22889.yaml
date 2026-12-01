@@ -1,0 +1,47 @@
+schema: 2
+id: e2fce960894053d184c49e948da22889
+source: USGS
+source_id: us6000uepy
+incident_type: Earthquake
+name: Earthquake M4.6 Camiña, Chile 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Arica y Parinacota
+  locality: Camiña
+raw_fields:
+  mag: 4.6
+  place: 58 km NE of Camiña, Chile
+  time: 1796088718936
+  updated: 1796089527040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uepy.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uepy
+  ids: ',us6000uepy,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 0.725
+  rms: 0.9
+  gap: 77
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 58 km NE of Camiña, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -69.0538
+    - -18.9213
+    - 128.8
+  depth: 128.8
+content_hash: e10f5780b1e37a0d8da43b8ec47ca62a68197578530528f67ac1b78d2ed0ce88

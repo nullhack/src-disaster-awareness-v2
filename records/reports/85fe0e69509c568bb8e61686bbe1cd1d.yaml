@@ -1,0 +1,47 @@
+schema: 2
+id: 85fe0e69509c568bb8e61686bbe1cd1d
+source: USGS
+source_id: us6000uehy
+incident_type: Earthquake
+name: Earthquake M5.2 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.2
+  place: 261 km ESE of Attu Station, Alaska
+  time: 1796043196359
+  updated: 1796081504976
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uehy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uehy.geojson
+  felt: null
+  cdi: null
+  mmi: 3.743
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 6000uehy
+  ids: ',us6000uehy,aka2026xsbbta,'
+  sources: ',us,ak,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 85
+  dmin: 1.211
+  rms: 1.39
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 5.2 - 261 km ESE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 176.5827
+    - 51.7523
+    - 10
+  depth: 10
+content_hash: d6c3c76b3c76a4154e935893fdadb1b66f53ddfe33579e42ede7f6cee2981a8d
