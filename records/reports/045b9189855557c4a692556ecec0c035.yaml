@@ -1,0 +1,47 @@
+schema: 2
+id: 045b9189855557c4a692556ecec0c035
+source: USGS
+source_id: aka2026xvdqji
+incident_type: Earthquake
+name: Earthquake M4.8 Point MacKenzie, United States 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: Alaska
+  locality: Point MacKenzie
+raw_fields:
+  mag: 4.8
+  place: 9 km NW of Point MacKenzie, Alaska
+  time: 1796188155116
+  updated: 1796195868362
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xvdqji.geojson
+  felt: 2671
+  cdi: 4.8
+  mmi: 4.241
+  alert: green
+  status: reviewed
+  tsunami: 1
+  sig: 834
+  net: ak
+  code: a2026xvdqji
+  ids: ',aka2026xvdqji,attpejnf,us6000uezj,'
+  sources: ',ak,at,us,'
+  types: ',dyfi,impact-link,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 156
+  dmin: 0.2
+  rms: 1
+  gap: 33
+  magType: ml
+  type: earthquake
+  title: M 4.8 - 9 km NW of Point MacKenzie, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -150.122
+    - 61.414
+    - 38.1
+  depth: 38.1
+content_hash: 551a225b725b48233164388e0ff55d9405ad037447de52aca2b76c84c0233d0b

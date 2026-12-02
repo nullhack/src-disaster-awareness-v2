@@ -1,0 +1,47 @@
+schema: 2
+id: a3b4499a3b335a41ba2960b4b056be4f
+source: USGS
+source_id: aka2026xuzgkh
+incident_type: Earthquake
+name: Earthquake M5.2 Ocean 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.2
+  place: 33 km WSW of Nanwalek, Alaska
+  time: 1796180245806
+  updated: 1796202457041
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xuzgkh.geojson
+  felt: 900
+  cdi: 4.8
+  mmi: 4.312
+  alert: null
+  status: reviewed
+  tsunami: 1
+  sig: 848
+  net: ak
+  code: a2026xuzgkh
+  ids: ',aka2026xuzgkh,attpedjq,us6000ueyi,'
+  sources: ',ak,at,us,'
+  types: ',dyfi,event-sequence,impact-link,moment-tensor,oaf,origin,phase-data,shakemap,'
+  nst: 92
+  dmin: 0.5
+  rms: 0.6
+  gap: 80
+  magType: ml
+  type: earthquake
+  title: M 5.2 - 33 km WSW of Nanwalek, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -152.47
+    - 59.243
+    - 69.7
+  depth: 69.7
+content_hash: 98f645eb6b1451cc0dbb7cc4b17aa431273dceebb67a85606b612d65c894399e

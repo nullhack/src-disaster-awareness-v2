@@ -1,0 +1,65 @@
+schema: 2
+id: 55b792937c835d02818ff2b634cb7e76
+source: GDACS
+source_id: '1580405'
+incident_type: Earthquake
+name: Earthquake M4.5 United States 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:18.8km) in United States 01/12/2026 18:45 UTC, Few people affected in MMI>=I.
+  description: On 12/1/2026 6:45:47 PM, an earthquake occurred in United States potentially affecting Few people affected in MMI>=I. The earthquake had Magnitude 4.5M, Depth:18.8km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1750022_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580405
+  pubDate: Tue, 01 Dec 2026 19:07:49 GMT
+  dateadded: Tue, 01 Dec 2026 19:07:49 GMT
+  datemodified: Tue, 01 Dec 2026 19:07:49 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 01 Dec 2026 18:45:47 GMT
+  todate: Tue, 01 Dec 2026 18:45:47 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580405
+  guid_isPermaLink: 'false'
+  geo_lat: 51.348
+  geo_long: -176.521
+  bbox: -180.521 -172.521 47.348 55.348
+  point: 51.348 -176.521
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580405/cap_1580405.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580405'
+  episodeid: '1750022'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:18.8km
+  severity_unit: M
+  severity_value: '4.5'
+  population: Few people affected in MMI>=I
+  population_unit: in MMI>=I
+  population_value: '444'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: USA
+  country: United States
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 8e57b27a4f6b3553beb7863a4edbadc3344e2dcb5c2048cb5374877a95be82d6

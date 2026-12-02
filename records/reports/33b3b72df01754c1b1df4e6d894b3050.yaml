@@ -1,0 +1,65 @@
+schema: 2
+id: 33b3b72df01754c1b1df4e6d894b3050
+source: GDACS
+source_id: '1580367'
+incident_type: Earthquake
+name: Earthquake M4.5 Russia 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:46.902km) in Russia 01/12/2026 12:52 UTC, 6 thousand in 100km.
+  description: On 12/1/2026 12:52:48 PM, an earthquake occurred in Russia potentially affecting 6 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:46.902km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1750011_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580367
+  pubDate: Tue, 01 Dec 2026 16:46:03 GMT
+  dateadded: Tue, 01 Dec 2026 16:46:03 GMT
+  datemodified: Tue, 01 Dec 2026 16:46:04 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 01 Dec 2026 12:52:48 GMT
+  todate: Tue, 01 Dec 2026 12:52:48 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580367
+  guid_isPermaLink: 'false'
+  geo_lat: 43.1443
+  geo_long: 146.819
+  bbox: 142.819 150.819 39.1443 47.1443
+  point: 43.1443 146.819
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580367/cap_1580367.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580367'
+  episodeid: '1750011'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:46.9km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 10 thousand in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '10830'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 1c9a5784838c40da18d639e8cd83a026188b4cf0c5d93af23a4a6e7ed4188ba7

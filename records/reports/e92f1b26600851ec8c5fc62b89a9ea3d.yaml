@@ -1,0 +1,65 @@
+schema: 2
+id: e92f1b26600851ec8c5fc62b89a9ea3d
+source: GDACS
+source_id: '1580350'
+incident_type: Earthquake
+name: Earthquake M4.5 San Juan, Argentina 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: San Juan
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:101.714km) in Argentina 01/12/2026 08:03 UTC, 730 thousand in 100km.
+  description: On 12/1/2026 8:03:53 AM, an earthquake occurred in Argentina potentially affecting 730 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:101.714km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1749963_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580350
+  pubDate: Tue, 01 Dec 2026 08:46:46 GMT
+  dateadded: Tue, 01 Dec 2026 08:46:46 GMT
+  datemodified: Tue, 01 Dec 2026 08:46:46 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 01 Dec 2026 08:03:53 GMT
+  todate: Tue, 01 Dec 2026 08:03:53 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580350
+  guid_isPermaLink: 'false'
+  geo_lat: -31.292
+  geo_long: -68.7568
+  bbox: -72.7568 -64.7568 -35.292 -27.292
+  point: -31.292 -68.7568
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580350/cap_1580350.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580350'
+  episodeid: '1749963'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:101.7km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 630 thousand in MMI III
+  population_unit: in MMI III
+  population_value: '630710'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ARG
+  country: Argentina
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: a59c4e5e751692e430e13f522229d38b6327d3db17129e545eed620548828925

@@ -1,0 +1,47 @@
+schema: 2
+id: c76d478ab7cd517b9446c5f20258ee3a
+source: USGS
+source_id: us7000txs8
+incident_type: Earthquake
+name: Earthquake M4.5 southeast Indian Ridge, India 2026-11-10
+report_date: '2026-11-10'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: southeast Indian Ridge
+raw_fields:
+  mag: 4.5
+  place: southeast Indian Ridge
+  time: 1794284038588
+  updated: 1796167026040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txs8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txs8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000txs8
+  ids: ',us7000txs8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 15
+  dmin: 36.206
+  rms: 0.54
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.5 - southeast Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 84.8177
+    - -41.8216
+    - 10
+  depth: 10
+content_hash: ab1d135b6a5fd64fa1aa2b7c8ae753cdef4fee82216d72cc3c41b5796f77a2e8

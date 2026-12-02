@@ -1,0 +1,47 @@
+schema: 2
+id: cc53217c8b6c559db60264e09919f0ca
+source: USGS
+source_id: us6000ueu0
+incident_type: Earthquake
+name: Earthquake M4.6 Bagadó, Colombia 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: CO
+  subdivision: Risaralda
+  locality: Bagadó
+raw_fields:
+  mag: 4.6
+  place: 13 km ESE of Bagadó, Colombia
+  time: 1796138836225
+  updated: 1796148555868
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueu0.geojson
+  felt: 1
+  cdi: 2.2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ueu0
+  ids: ',us6000ueu0,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 35
+  dmin: 1.144
+  rms: 0.57
+  gap: 58
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 13 km ESE of Bagadó, Colombia
+  geometry:
+    type: Point
+    coordinates:
+    - -76.3128
+    - 5.3481
+    - 111.631
+  depth: 111.631
+content_hash: 982a0fc1e4ba391ea1d8eddb7855c56b2c3a0d6b9a6a99cf87a8ba5dccc3956f

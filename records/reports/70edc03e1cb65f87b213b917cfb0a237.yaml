@@ -1,0 +1,47 @@
+schema: 2
+id: 70edc03e1cb65f87b213b917cfb0a237
+source: USGS
+source_id: us6000ueh1
+incident_type: Earthquake
+name: Earthquake M5.3 Ocean 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.3
+  place: Prince Edward Islands region
+  time: 1795935115548
+  updated: 1796193850040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueh1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueh1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000ueh1
+  ids: ',us6000ueh1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 37
+  dmin: 16.678
+  rms: 1.12
+  gap: 50
+  magType: mww
+  type: earthquake
+  title: M 5.3 - Prince Edward Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 34.9668
+    - -44.9304
+    - 10
+  depth: 10
+content_hash: 048fd2c2c4a2e022a3fec43f7f6378e879597721e8bf05fd73eaeb8fc7771b13

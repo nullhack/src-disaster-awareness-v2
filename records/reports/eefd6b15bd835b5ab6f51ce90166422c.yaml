@@ -1,0 +1,47 @@
+schema: 2
+id: eefd6b15bd835b5ab6f51ce90166422c
+source: USGS
+source_id: us6000ueu8
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-11-24
+report_date: '2026-11-24'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: Pacific-Antarctic Ridge
+  time: 1795480483969
+  updated: 1796161791040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueu8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ueu8
+  ids: ',us6000ueu8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 15
+  dmin: 19.509
+  rms: 0.54
+  gap: 128
+  magType: mb
+  type: earthquake
+  title: M 4.7 - Pacific-Antarctic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -158.1987
+    - -62.6221
+    - 10
+  depth: 10
+content_hash: bd2aa110bdd7d47762025c20a8ffc6327a61159f25c7dd87d11ad07a3b54538b

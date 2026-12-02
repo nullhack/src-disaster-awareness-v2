@@ -1,0 +1,47 @@
+schema: 2
+id: 71dbe4e75b0555f3bdd5dcce6ed2336b
+source: USGS
+source_id: us6000uezw
+incident_type: Earthquake
+name: Earthquake M5.3 Isangel, Vanuatu 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Taféa
+  locality: Isangel
+raw_fields:
+  mag: 5.3
+  place: 71 km N of Isangel, Vanuatu
+  time: 1796191363034
+  updated: 1796192293040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uezw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uezw.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000uezw
+  ids: ',us6000uezw,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 50
+  dmin: 4.088
+  rms: 0.54
+  gap: 118
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 71 km N of Isangel, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 169.3106
+    - -18.8952
+    - 243.217
+  depth: 243.217
+content_hash: 1e94f55ca80b3a94da01544057eab976eee0026f9a43a6b5dc262c31dcb18251

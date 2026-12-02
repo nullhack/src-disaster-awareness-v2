@@ -1,0 +1,47 @@
+schema: 2
+id: 27c5bcadf9c957a6bcb6932693d9c0b2
+source: USGS
+source_id: us6000ueyv
+incident_type: Earthquake
+name: Earthquake M4.6 Kirakira, Solomon Islands 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Makira-Ulawa
+  locality: Kirakira
+raw_fields:
+  mag: 4.6
+  place: 40 km WNW of Kirakira, Solomon Islands
+  time: 1796181527226
+  updated: 1796183452040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueyv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueyv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ueyv
+  ids: ',us6000ueyv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 1.823
+  rms: 0.91
+  gap: 134
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 40 km WNW of Kirakira, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 161.5842
+    - -10.2983
+    - 71.25
+  depth: 71.25
+content_hash: 0294698c80a204b7e3408d00bdd139736ba74b5f22f4433b9de7c0f7313b8617

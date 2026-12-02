@@ -1,0 +1,65 @@
+schema: 2
+id: f68c96faf9af5c03817c8459b4eeb387
+source: GDACS
+source_id: '1580480'
+incident_type: Earthquake
+name: Earthquake M4.6 Russia 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:79.83km) in Russia 02/12/2026 02:58 UTC, Few people affected in 100km.
+  description: On 12/2/2026 2:58:31 AM, an earthquake occurred in Russia potentially affecting Few people affected in 100km. The earthquake had Magnitude 4.6M, Depth:79.83km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1750111_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580480
+  pubDate: Wed, 02 Dec 2026 03:19:43 GMT
+  dateadded: Wed, 02 Dec 2026 03:19:43 GMT
+  datemodified: Wed, 02 Dec 2026 03:38:43 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 02 Dec 2026 02:58:31 GMT
+  todate: Wed, 02 Dec 2026 02:58:31 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580480
+  guid_isPermaLink: 'false'
+  geo_lat: 45.357
+  geo_long: 149.7926
+  bbox: 145.7926 153.7926 41.357 49.357
+  point: 45.357 149.7926
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580480/cap_1580480.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580480'
+  episodeid: '1750111'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:79.8km
+  severity_unit: M
+  severity_value: '4.6'
+  population: Few people affected in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '759'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 2966999f5edb2964642f031e13f4fa19f57f6201916c468d4073e02d9227b1fc

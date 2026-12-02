@@ -1,0 +1,47 @@
+schema: 2
+id: 20bb5afe54175497b8768b16fad2a99f
+source: USGS
+source_id: us6000uetq
+incident_type: Earthquake
+name: Earthquake M4.5 Shikotan, Japan 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Hokkaido
+  locality: Shikotan
+raw_fields:
+  mag: 4.5
+  place: 73 km S of Shikotan, Russia
+  time: 1796129568585
+  updated: 1796143399040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uetq.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uetq
+  ids: ',us6000uetq,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 83
+  dmin: 2.928
+  rms: 0.55
+  gap: 125
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 73 km S of Shikotan, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 146.819
+    - 43.1443
+    - 46.902
+  depth: 46.902
+content_hash: a28f9caf34e251d5e1ac62ae1dcd490914555285fc89bd4dc4efd66ef8f20d2e

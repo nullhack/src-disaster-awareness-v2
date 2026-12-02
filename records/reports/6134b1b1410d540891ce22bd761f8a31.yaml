@@ -1,0 +1,47 @@
+schema: 2
+id: 6134b1b1410d540891ce22bd761f8a31
+source: USGS
+source_id: us6000ueu4
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: Rat Islands, Aleutian Islands, Alaska
+  time: 1796140781743
+  updated: 1796141905512
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueu4.geojson
+  felt: null
+  cdi: null
+  mmi: 5.45
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ueu4
+  ids: ',aka2026xudhwo,us6000ueu4,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 69
+  dmin: 0.664
+  rms: 0.62
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 4.8 - Rat Islands, Aleutian Islands, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 177.437
+    - 51.9876
+    - 9.219
+  depth: 9.219
+content_hash: 42c89460e803d0e53e4f5f69068f6a5c14ed3394969fee36dac6ff49033add7b
