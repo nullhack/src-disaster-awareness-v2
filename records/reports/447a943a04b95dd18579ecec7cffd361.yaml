@@ -1,0 +1,47 @@
+schema: 2
+id: 447a943a04b95dd18579ecec7cffd361
+source: USGS
+source_id: us6000ufap
+incident_type: Earthquake
+name: Earthquake M5.4 Tosya, Türkiye 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: TR
+  subdivision: Çorum
+  locality: Tosya
+raw_fields:
+  mag: 5.4
+  place: 21 km ESE of Tosya, Turkey
+  time: 1796299301826
+  updated: 1796307543294
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufap
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufap.geojson
+  felt: 12
+  cdi: 4.3
+  mmi: 7.277
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 454
+  net: us
+  code: 6000ufap
+  ids: ',us6000ufap,'
+  sources: ',us,'
+  types: ',dyfi,ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 96
+  dmin: 1.28
+  rms: 1.32
+  gap: 31
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 21 km ESE of Tosya, Turkey
+  geometry:
+    type: Point
+    coordinates:
+    - 34.2592
+    - 40.9149
+    - 10
+  depth: 10
+content_hash: efb3bf72c2712a0141bb6a2b9aef665ca8454b080d2f8bb5ced6edacc9adee8e

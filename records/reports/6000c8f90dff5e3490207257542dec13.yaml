@@ -1,0 +1,47 @@
+schema: 2
+id: 6000c8f90dff5e3490207257542dec13
+source: USGS
+source_id: us6000uf4e
+incident_type: Earthquake
+name: Earthquake M5.1 West Chile Rise, Chile 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: ''
+  locality: West Chile Rise
+raw_fields:
+  mag: 5.1
+  place: West Chile Rise
+  time: 1796230264571
+  updated: 1796232563040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4e
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf4e.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 6000uf4e
+  ids: ',us6000uf4e,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 117
+  dmin: 20.156
+  rms: 0.47
+  gap: 104
+  magType: mww
+  type: earthquake
+  title: M 5.1 - West Chile Rise
+  geometry:
+    type: Point
+    coordinates:
+    - -97.5884
+    - -36.3028
+    - 10
+  depth: 10
+content_hash: 6428c161961af51485b34f1922c450486aaba50ca10507bd18c8f99d2e441d62

@@ -1,0 +1,47 @@
+schema: 2
+id: d2c60a8f87b25142be6c7405d5b739af
+source: USGS
+source_id: us6000uf5f
+incident_type: Earthquake
+name: Earthquake M5.1 ‘Ohonua, Tonga 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: '''Eua'
+  locality: ‘Ohonua
+raw_fields:
+  mag: 5.1
+  place: 166 km SSW of ‘Ohonua, Tonga
+  time: 1796238344330
+  updated: 1796239560040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf5f
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf5f.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 6000uf5f
+  ids: ',us6000uf5f,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 35.396
+  rms: 0.97
+  gap: 165
+  magType: mb
+  type: earthquake
+  title: M 5.1 - 166 km SSW of ‘Ohonua, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -175.6087
+    - -22.7181
+    - 35
+  depth: 35
+content_hash: 7031f4c37e275bbf0f51e59af392d75f9954417112645ce93bb6de56d82993ae

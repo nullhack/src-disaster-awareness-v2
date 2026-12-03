@@ -1,0 +1,47 @@
+schema: 2
+id: 6d7231d0d5745eb49165904d9d54a158
+source: USGS
+source_id: us7000txzs
+incident_type: Earthquake
+name: Earthquake M4.5 Sumatra, Indonesia 2026-11-05
+report_date: '2026-11-05'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Bengkulu
+  locality: Sumatra
+raw_fields:
+  mag: 4.5
+  place: southwest of Sumatra, Indonesia
+  time: 1793872073457
+  updated: 1796304012040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txzs
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txzs.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000txzs
+  ids: ',us7000txzs,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 28
+  dmin: 4.618
+  rms: 0.94
+  gap: 151
+  magType: mb
+  type: earthquake
+  title: M 4.5 - southwest of Sumatra, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 102.5728
+    - -6.9872
+    - 10
+  depth: 10
+content_hash: 9504860bfe5b90a82254b13842f4410eceb952c38e76c90bd84dc7399c41b52e

@@ -1,0 +1,65 @@
+schema: 2
+id: ea80f5bc4df155379f413b6a487f2d7f
+source: GDACS
+source_id: '1580733'
+incident_type: Earthquake
+name: Earthquake M5.4 Corum, Türkiye 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: TR
+  subdivision: Çorum
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.4M, Depth:10km) in Turkey 03/12/2026 12:01 UTC, Few people affected (in MMI>=VII).
+  description: On 12/3/2026 12:01:41 PM, an earthquake occurred in Turkey potentially affecting Few people affected (in MMI>=VII). The earthquake had Magnitude 5.4M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1750415_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1580733
+  pubDate: Thu, 03 Dec 2026 12:20:33 GMT
+  dateadded: Thu, 03 Dec 2026 12:20:33 GMT
+  datemodified: Thu, 03 Dec 2026 14:06:23 GMT
+  iscurrent: 'true'
+  fromdate: Thu, 03 Dec 2026 12:01:41 GMT
+  todate: Thu, 03 Dec 2026 12:01:41 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1580733
+  guid_isPermaLink: 'false'
+  geo_lat: 40.9149
+  geo_long: 34.2592
+  bbox: 30.2592 38.2592 36.9149 44.9149
+  point: 40.9149 34.2592
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1580733/cap_1580733.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0.529015261055666'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1580733'
+  episodeid: '1750415'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.4M, Depth:10km
+  severity_unit: M
+  severity_value: '5.4'
+  population: Few people affected (in MMI>=VII)
+  population_unit: (in MMI>=VII)
+  population_value: '647'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: TUR
+  country: Turkey
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 09ff0f4e7673debea4cd3fc169244adb08aea89069db8594fc564abe347707be

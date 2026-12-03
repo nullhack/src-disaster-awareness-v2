@@ -1,0 +1,47 @@
+schema: 2
+id: f801a7d5581e52e384a4296062dedbf0
+source: USGS
+source_id: us7000txi2
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-11-11
+report_date: '2026-11-11'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: western Xizang
+  time: 1794386871709
+  updated: 1796297713040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txi2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txi2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000txi2
+  ids: ',us7000txi2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 56
+  dmin: 10.701
+  rms: 0.72
+  gap: 151
+  magType: mb
+  type: earthquake
+  title: M 4.6 - western Xizang
+  geometry:
+    type: Point
+    coordinates:
+    - 86.5218
+    - 34.1261
+    - 10
+  depth: 10
+content_hash: 9c1a8eacd430d0bcd6c4fda0cfd94df80914915ccf5ccaf68102b45a57921863

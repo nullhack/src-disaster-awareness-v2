@@ -1,0 +1,47 @@
+schema: 2
+id: a6fb2ca44096585884f19d527d8bac7b
+source: USGS
+source_id: us6000uf1n
+incident_type: Earthquake
+name: Earthquake M5.0 Pariaman, Indonesia 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Sumatera Barat
+  locality: Pariaman
+raw_fields:
+  mag: 5
+  place: 21 km W of Pariaman, Indonesia
+  time: 1796217468163
+  updated: 1796218404040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf1n.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000uf1n
+  ids: ',us6000uf1n,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 84
+  dmin: 4.584
+  rms: 0.89
+  gap: 56
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 21 km W of Pariaman, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 99.9295
+    - -0.6007
+    - 111.281
+  depth: 111.281
+content_hash: ca8a4a16818f72b0a4b928ec97f77367760adbddf9e1e9889754fae8f716e593

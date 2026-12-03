@@ -1,0 +1,47 @@
+schema: 2
+id: 5cfd9dcd44a55cde84f1345da4548480
+source: USGS
+source_id: us6000ufaj
+incident_type: Earthquake
+name: Earthquake M5.3 Ende, Indonesia 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Timur
+  locality: Ende
+raw_fields:
+  mag: 5.3
+  place: 64 km NNW of Ende, Indonesia
+  time: 1796297528646
+  updated: 1796298552040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufaj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000ufaj
+  ids: ',us6000ufaj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 55
+  dmin: 3.673
+  rms: 1.17
+  gap: 45
+  magType: mb
+  type: earthquake
+  title: M 5.3 - 64 km NNW of Ende, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 121.4202
+    - -8.3127
+    - 10
+  depth: 10
+content_hash: b0fcde94173c03cd48832729659af21594f73dd86af27cbf6aae834867bf4e17

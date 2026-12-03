@@ -1,0 +1,47 @@
+schema: 2
+id: caa477805fe0556bbfa8ca0587e1523d
+source: USGS
+source_id: us6000uf0z
+incident_type: Earthquake
+name: Earthquake M4.5 Ternate, Indonesia 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku Utara
+  locality: Ternate
+raw_fields:
+  mag: 4.5
+  place: 82 km NW of Ternate, Indonesia
+  time: 1796207602970
+  updated: 1796214132040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf0z.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uf0z
+  ids: ',us6000uf0z,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 9.393
+  rms: 0.52
+  gap: 89
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 82 km NW of Ternate, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 126.7949
+    - 1.2493
+    - 91.54
+  depth: 91.54
+content_hash: b7742ddc26dc1bd6c0d460d6c6069fb0a8cceac0abcbb70ac2685134ae045fbc

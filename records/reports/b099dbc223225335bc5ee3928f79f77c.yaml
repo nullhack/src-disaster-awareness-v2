@@ -1,0 +1,47 @@
+schema: 2
+id: b099dbc223225335bc5ee3928f79f77c
+source: USGS
+source_id: us6000uf62
+incident_type: Earthquake
+name: Earthquake M5.4 Tobelo, Indonesia 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku Utara
+  locality: Tobelo
+raw_fields:
+  mag: 5.4
+  place: 192 km NW of Tobelo, Indonesia
+  time: 1796242030219
+  updated: 1796249635395
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf62
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf62.geojson
+  felt: null
+  cdi: null
+  mmi: 3.619
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 6000uf62
+  ids: ',us6000uf62,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 74
+  dmin: 10.622
+  rms: 0.81
+  gap: 39
+  magType: mb
+  type: earthquake
+  title: M 5.4 - 192 km NW of Tobelo, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 126.8108
+    - 2.9808
+    - 10
+  depth: 10
+content_hash: e37ca97e3c986acae94670790f344f336fc81069ac32d459f698fc44c4c5f5bd

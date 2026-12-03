@@ -1,0 +1,47 @@
+schema: 2
+id: c02e77ee55875f6a9b65f1bf8a3afdd1
+source: USGS
+source_id: us6000uf38
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: Prince Edward Islands region
+  time: 1795932908184
+  updated: 1796224507040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf38
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf38.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uf38
+  ids: ',us6000uf38,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 22
+  dmin: 18.316
+  rms: 0.58
+  gap: 90
+  magType: mb
+  type: earthquake
+  title: M 4.5 - Prince Edward Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 36.243
+    - -44.737
+    - 10
+  depth: 10
+content_hash: db577996148ef0168aaec1a99b939a87c136b0f8cda2272da55115ef9caf534b

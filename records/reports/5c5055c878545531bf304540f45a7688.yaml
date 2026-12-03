@@ -1,0 +1,47 @@
+schema: 2
+id: 5c5055c878545531bf304540f45a7688
+source: USGS
+source_id: us6000ufaf
+incident_type: Earthquake
+name: Earthquake M5.7 Ocean 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: '2026-12-03T15:04:07Z'
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.7
+  place: 262 km WSW of Adak, Alaska
+  time: 1796295588966
+  updated: 1796303393054
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufaf
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufaf.geojson
+  felt: null
+  cdi: null
+  mmi: 5.28
+  alert: green
+  status: reviewed
+  tsunami: 1
+  sig: 500
+  net: us
+  code: 6000ufaf
+  ids: ',us6000ufaf,attpgujp,aka2026xxljau,'
+  sources: ',us,at,ak,'
+  types: ',event-sequence,ground-failure,impact-link,losspager,moment-tensor,oaf,origin,phase-data,shakemap,'
+  nst: 79
+  dmin: 0.363
+  rms: 1
+  gap: 84
+  magType: mww
+  type: earthquake
+  title: M 5.7 - 262 km WSW of Adak, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 179.7645
+    - 51.1625
+    - 17.966
+  depth: 17.966
+content_hash: c8b87006ed72ecda37057cf9baa4622c98487da60d15fd2c31a1db294e01a1f8

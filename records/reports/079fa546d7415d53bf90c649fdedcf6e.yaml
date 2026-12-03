@@ -1,0 +1,47 @@
+schema: 2
+id: 079fa546d7415d53bf90c649fdedcf6e
+source: USGS
+source_id: us6000uf8t
+incident_type: Earthquake
+name: Earthquake M4.9 Eimeo, Australia 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: AU
+  subdivision: ''
+  locality: Eimeo
+raw_fields:
+  mag: 4.9
+  place: 48 km NNE of Eimeo, Australia
+  time: 1796264486119
+  updated: 1796295850500
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf8t
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf8t.geojson
+  felt: 35
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 381
+  net: us
+  code: 6000uf8t
+  ids: ',us6000uf8t,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 38
+  dmin: 2.959
+  rms: 1.2
+  gap: 63
+  magType: mww
+  type: earthquake
+  title: M 4.9 - 48 km NNE of Eimeo, Australia
+  geometry:
+    type: Point
+    coordinates:
+    - 149.3496
+    - -20.6352
+    - 10
+  depth: 10
+content_hash: 795b05c2826761badbbd50d1f6932562540a3f25436244a267672e9377f2b73d

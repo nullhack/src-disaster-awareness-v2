@@ -1,0 +1,47 @@
+schema: 2
+id: ab5a830f8b0f500ea599b11532d277cc
+source: USGS
+source_id: us6000uf4v
+incident_type: Earthquake
+name: Earthquake M5.0 Mulatupo, Panama 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: PA
+  subdivision: Emberá
+  locality: Mulatupo
+raw_fields:
+  mag: 5
+  place: 30 km S of Mulatupo, Panama
+  time: 1796233512082
+  updated: 1796303160719
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4v
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf4v.geojson
+  felt: 5
+  cdi: 3.1
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 386
+  net: us
+  code: 6000uf4v
+  ids: ',us6000uf4v,'
+  sources: ',us,'
+  types: ',dyfi,moment-tensor,origin,phase-data,'
+  nst: 85
+  dmin: 1.334
+  rms: 0.58
+  gap: 56
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 30 km S of Mulatupo, Panama
+  geometry:
+    type: Point
+    coordinates:
+    - -77.7057
+    - 8.6766
+    - 10
+  depth: 10
+content_hash: 1589fb3cf1a0b5780a9ef5bff510927642a9181e0512b5643a1b99e0ab8b2b71

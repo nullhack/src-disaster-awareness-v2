@@ -1,0 +1,47 @@
+schema: 2
+id: 0465906f1d9d5d428601725823380fa3
+source: USGS
+source_id: aka2026xvywrc
+incident_type: Earthquake
+name: Earthquake M4.6 Chickaloon, United States 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: Alaska
+  locality: Chickaloon
+raw_fields:
+  mag: 4.6
+  place: 64 km N of Chickaloon, Alaska
+  time: 1796226363432
+  updated: 1796301800782
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvywrc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026xvywrc.geojson
+  felt: 350
+  cdi: 4.1
+  mmi: 3.511
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 469
+  net: ak
+  code: a2026xvywrc
+  ids: ',aka2026xvywrc,us6000uf3g,'
+  sources: ',ak,us,'
+  types: ',dyfi,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 222
+  dmin: 0.3
+  rms: 1
+  gap: 14
+  magType: ml
+  type: earthquake
+  title: M 4.6 - 64 km N of Chickaloon, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -148.29
+    - 62.367
+    - 51.7
+  depth: 51.7
+content_hash: b29ea76e281b6bc0c6538a545d9fb4088f03cb92cc6a7a2516dec1400df760af

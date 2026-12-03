@@ -1,0 +1,47 @@
+schema: 2
+id: dd547194aec65eb0936d4d32e7fb40b1
+source: USGS
+source_id: us6000uf91
+incident_type: Earthquake
+name: Earthquake M5.6 Ocean 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: '2026-12-03T15:04:07Z'
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.6
+  place: southeast of Easter Island
+  time: 1796266625510
+  updated: 1796274193885
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf91
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf91.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 482
+  net: us
+  code: 6000uf91
+  ids: ',us6000uf91,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 35
+  dmin: 10.267
+  rms: 0.85
+  gap: 105
+  magType: mww
+  type: earthquake
+  title: M 5.6 - southeast of Easter Island
+  geometry:
+    type: Point
+    coordinates:
+    - -102.7044
+    - -35.7254
+    - 10
+  depth: 10
+content_hash: 8836d947687aa5b4af183d4ee9ed22cc319cd21485d92a979072212cbb330ec9

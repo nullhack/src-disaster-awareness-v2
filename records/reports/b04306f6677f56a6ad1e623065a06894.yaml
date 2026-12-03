@@ -1,0 +1,47 @@
+schema: 2
+id: b04306f6677f56a6ad1e623065a06894
+source: USGS
+source_id: us6000uf17
+incident_type: Earthquake
+name: Earthquake M5.2 Severo-Kuril’sk, Russia 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Severo-Kuril’sk
+raw_fields:
+  mag: 5.2
+  place: 40 km SSE of Severo-Kuril’sk, Russia
+  time: 1796209650222
+  updated: 1796210490040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf17.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 6000uf17
+  ids: ',us6000uf17,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 91
+  dmin: 2.867
+  rms: 0.92
+  gap: 117
+  magType: mww
+  type: earthquake
+  title: M 5.2 - 40 km SSE of Severo-Kuril’sk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 156.4191
+    - 50.3578
+    - 72.111
+  depth: 72.111
+content_hash: 8951a24f506409675f80a416e1f94e0ffa54e0fc0aad9ab21aae810aee1b40a0

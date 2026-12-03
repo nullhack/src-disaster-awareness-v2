@@ -1,0 +1,47 @@
+schema: 2
+id: eca33741dc7858b9b7c911d1df105bb3
+source: USGS
+source_id: us6000ufa4
+incident_type: Earthquake
+name: Earthquake M4.8 Puerto Madero, Guatemala 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Retalhuleu
+  locality: Puerto Madero
+raw_fields:
+  mag: 4.8
+  place: 147 km WSW of Puerto Madero, Mexico
+  time: 1796290872195
+  updated: 1796292071040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufa4
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufa4.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ufa4
+  ids: ',us6000ufa4,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 2.552
+  rms: 1.1
+  gap: 146
+  magType: mww
+  type: earthquake
+  title: M 4.8 - 147 km WSW of Puerto Madero, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -93.6753
+    - 14.1947
+    - 10
+  depth: 10
+content_hash: e780be33616cc48d37983000170a343be844eb36926a6c1c6fab5ca81961a5b2

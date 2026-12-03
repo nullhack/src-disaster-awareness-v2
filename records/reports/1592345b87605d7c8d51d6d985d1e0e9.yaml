@@ -1,0 +1,47 @@
+schema: 2
+id: 1592345b87605d7c8d51d6d985d1e0e9
+source: USGS
+source_id: us7000txhj
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-11-11
+report_date: '2026-11-11'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: South Indian Ocean
+  time: 1794377840092
+  updated: 1796308854040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txhj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txhj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000txhj
+  ids: ',us7000txhj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 23
+  dmin: 15.133
+  rms: 0.38
+  gap: 99
+  magType: mb
+  type: earthquake
+  title: M 4.5 - South Indian Ocean
+  geometry:
+    type: Point
+    coordinates:
+    - 53.056
+    - -36.1755
+    - 10
+  depth: 10
+content_hash: 42a426097feb192f1c4342aadaa6a971d11cd4e1d0266acc4a194cb2dad04136

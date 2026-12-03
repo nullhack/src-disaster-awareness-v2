@@ -1,0 +1,47 @@
+schema: 2
+id: 09d33584296258d88c2a0de01e108518
+source: USGS
+source_id: us6000uf6s
+incident_type: Earthquake
+name: Earthquake M4.9 Ocean 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.9
+  place: 237 km WSW of Adak, Alaska
+  time: 1796248061917
+  updated: 1796255497040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf6s
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf6s.geojson
+  felt: null
+  cdi: null
+  mmi: 6.168
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000uf6s
+  ids: ',aka2026xwkyfz,us6000uf6s,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 65
+  dmin: 0.444
+  rms: 0.55
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 237 km WSW of Adak, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -179.9988
+    - 51.4456
+    - 9.366
+  depth: 9.366
+content_hash: 3478274020790bde8808bb27324293a2b34b3c866c033070d8d273f74b790870
