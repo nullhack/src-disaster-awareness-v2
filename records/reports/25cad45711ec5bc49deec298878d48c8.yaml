@@ -1,0 +1,47 @@
+schema: 2
+id: 25cad45711ec5bc49deec298878d48c8
+source: USGS
+source_id: us7000tz23
+incident_type: Earthquake
+name: Earthquake M4.5 Buenavista, Philippines 2026-11-10
+report_date: '2026-11-10'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Caraga (Region XIII)
+  locality: Buenavista
+raw_fields:
+  mag: 4.5
+  place: 4 km WNW of Buenavista, Philippines
+  time: 1794308189259
+  updated: 1796323205040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000tz23
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000tz23.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000tz23
+  ids: ',us7000tz23,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 2.125
+  rms: 0.69
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 4 km WNW of Buenavista, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.1252
+    - 9.1379
+    - 84.131
+  depth: 84.131
+content_hash: 7eeedea64062157b06663f15ca023a3a214877e33f309dd1c877a89e122309ff

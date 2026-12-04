@@ -1,0 +1,47 @@
+schema: 2
+id: 762ce385f05058458f13a67b7014270b
+source: USGS
+source_id: us6000ufdw
+incident_type: Earthquake
+name: Earthquake M5.0 Tonosí, Panama 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: PA
+  subdivision: Herrera
+  locality: Tonosí
+raw_fields:
+  mag: 5
+  place: 7 km WNW of Tonosí, Panama
+  time: 1796319772208
+  updated: 1796354396555
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufdw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufdw.geojson
+  felt: 17
+  cdi: 4.8
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 393
+  net: us
+  code: 6000ufdw
+  ids: ',us6000ufdw,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 103
+  dmin: 1.855
+  rms: 1.04
+  gap: 107
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 7 km WNW of Tonosí, Panama
+  geometry:
+    type: Point
+    coordinates:
+    - -80.5021
+    - 7.4212
+    - 10
+  depth: 10
+content_hash: 3267e006ff36fee8050374dcd53dae2c4901d1eb14e6f81d46d878ed9065d710

@@ -1,0 +1,47 @@
+schema: 2
+id: 333d0eaf84625ea6bbc34068afc4cdb9
+source: USGS
+source_id: us6000uccm
+incident_type: Earthquake
+name: Earthquake M4.5 Hasaki, Japan 2026-11-14
+report_date: '2026-11-14'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Chiba
+  locality: Hasaki
+raw_fields:
+  mag: 4.5
+  place: 185 km ESE of Hasaki, Japan
+  time: 1794694628384
+  updated: 1796359369040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uccm
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uccm.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uccm
+  ids: ',us6000uccm,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 3.932
+  rms: 0.7
+  gap: 153
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 185 km ESE of Hasaki, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 142.7868
+    - 35.2512
+    - 10
+  depth: 10
+content_hash: 941f93afcea1f5e4f10585327fb6a0e9da09a39fcb624b2709113dfb0492ea7b

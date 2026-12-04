@@ -1,0 +1,47 @@
+schema: 2
+id: 496bb8ee0d3253cfb30355354d1ed02a
+source: USGS
+source_id: us6000udx3
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-11-21
+report_date: '2026-11-21'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Reykjanes Ridge
+  time: 1795227134173
+  updated: 1796361495040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udx3
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udx3.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000udx3
+  ids: ',us6000udx3,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 39
+  dmin: 8.138
+  rms: 1
+  gap: 76
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Reykjanes Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -31.6662
+    - 58.2892
+    - 10
+  depth: 10
+content_hash: 1a9f7a166ae3a40cc783c45bc19463712932e377ca3ac20eb46147f376cf2ea1

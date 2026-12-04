@@ -1,0 +1,47 @@
+schema: 2
+id: 683b9022b0135ea9bc6ece47c3352b09
+source: USGS
+source_id: us6000ufbh
+incident_type: Earthquake
+name: Earthquake M4.9 Tonga region, United States 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: American Samoa
+  locality: Tonga region
+raw_fields:
+  mag: 4.9
+  place: Tonga region
+  time: 1796313791090
+  updated: 1796314993040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufbh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufbh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ufbh
+  ids: ',us6000ufbh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 33
+  dmin: 2.149
+  rms: 0.72
+  gap: 109
+  magType: mb
+  type: earthquake
+  title: M 4.9 - Tonga region
+  geometry:
+    type: Point
+    coordinates:
+    - -171.0645
+    - -17.2074
+    - 10
+  depth: 10
+content_hash: f6fc74541a33a74a37a13c1baf941a69f2fb08603feec9c6a24437c35a76a013

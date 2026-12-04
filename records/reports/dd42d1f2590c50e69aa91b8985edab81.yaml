@@ -1,0 +1,47 @@
+schema: 2
+id: dd42d1f2590c50e69aa91b8985edab81
+source: USGS
+source_id: us6000ufb4
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: northern Mid-Atlantic Ridge
+  time: 1796307306366
+  updated: 1796315492040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufb4
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufb4.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ufb4
+  ids: ',us6000ufb4,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 128
+  dmin: 8.062
+  rms: 0.63
+  gap: 65
+  magType: mb
+  type: earthquake
+  title: M 4.7 - northern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -27.7795
+    - 45.655
+    - 10
+  depth: 10
+content_hash: ee1a728324e571ef02625e682c6a7edca0186e1100943c5619ae1932f4e0267b

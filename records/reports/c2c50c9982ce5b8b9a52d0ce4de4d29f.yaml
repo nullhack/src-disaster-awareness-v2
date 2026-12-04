@@ -1,0 +1,47 @@
+schema: 2
+id: c2c50c9982ce5b8b9a52d0ce4de4d29f
+source: USGS
+source_id: us7000ty2m
+incident_type: Earthquake
+name: Earthquake M4.5 Lospalos, Timor-Leste 2026-11-07
+report_date: '2026-11-07'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Lautém
+  locality: Lospalos
+raw_fields:
+  mag: 4.5
+  place: 239 km ENE of Lospalos, Timor Leste
+  time: 1794057671956
+  updated: 1796316503040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty2m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000ty2m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000ty2m
+  ids: ',us7000ty2m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 22
+  dmin: 5.794
+  rms: 1.05
+  gap: 77
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 239 km ENE of Lospalos, Timor Leste
+  geometry:
+    type: Point
+    coordinates:
+    - 128.8911
+    - -7.4511
+    - 135.042
+  depth: 135.042
+content_hash: a261afa4d0768acf82197bb105dfeb8ddd69914c4b970f510ad7494b495583e8

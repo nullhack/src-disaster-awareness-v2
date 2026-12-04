@@ -1,0 +1,47 @@
+schema: 2
+id: fd6ae12420ad56c195632cfb39c915e8
+source: USGS
+source_id: us6000uflv
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: northern Mid-Atlantic Ridge
+  time: 1796309183843
+  updated: 1796388598040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uflv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uflv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uflv
+  ids: ',us6000uflv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 18.003
+  rms: 0.62
+  gap: 158
+  magType: mb
+  type: earthquake
+  title: M 4.6 - northern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -27.3082
+    - 45.7146
+    - 10
+  depth: 10
+content_hash: c202850420dd603d27791de5fa20bee9551ac5d68dc355b38a936bca73ad0415

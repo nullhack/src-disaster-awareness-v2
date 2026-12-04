@@ -1,0 +1,47 @@
+schema: 2
+id: 01a9efdf9e36566695b5939f0a1248a5
+source: USGS
+source_id: us6000ufjc
+incident_type: Earthquake
+name: Earthquake M5.4 Ocean 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.4
+  place: 121 km S of Unalaska, Alaska
+  time: 1796354601690
+  updated: 1796376804011
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufjc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufjc.geojson
+  felt: null
+  cdi: null
+  mmi: 3.359
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 6000ufjc
+  ids: ',us6000ufjc,aka2026xysdxv,'
+  sources: ',us,ak,'
+  types: ',event-sequence,losspager,moment-tensor,oaf,origin,phase-data,shakemap,'
+  nst: 102
+  dmin: 0.996
+  rms: 0.99
+  gap: 131
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 121 km S of Unalaska, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -166.6302
+    - 52.7821
+    - 17.493
+  depth: 17.493
+content_hash: f33b7969c727a4d13b863cef9547f77c394e5feb878a2b1d9a50345970f54c87

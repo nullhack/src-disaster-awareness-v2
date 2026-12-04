@@ -1,0 +1,47 @@
+schema: 2
+id: ab7d5988380055babbaefdf3be0d3624
+source: USGS
+source_id: us6000ufem
+incident_type: Earthquake
+name: Earthquake M4.7 Buala, Solomon Islands 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Isabel
+  locality: Buala
+raw_fields:
+  mag: 4.7
+  place: 72 km WSW of Buala, Solomon Islands
+  time: 1796325914899
+  updated: 1796331451040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufem
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufem.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ufem
+  ids: ',us6000ufem,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 81
+  dmin: 1.373
+  rms: 0.92
+  gap: 43
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 72 km WSW of Buala, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 158.9999
+    - -8.4302
+    - 95.74
+  depth: 95.74
+content_hash: a5f4181062491a524564364ca27b93d1acf74133967ad6ee08ffbe88858031d3
