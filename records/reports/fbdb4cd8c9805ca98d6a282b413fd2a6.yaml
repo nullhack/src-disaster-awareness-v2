@@ -1,0 +1,47 @@
+schema: 2
+id: fbdb4cd8c9805ca98d6a282b413fd2a6
+source: USGS
+source_id: us6000ufx6
+incident_type: Earthquake
+name: Earthquake M4.8 Sarangani, Philippines 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sarangani
+  locality: Sarangani
+raw_fields:
+  mag: 4.8
+  place: 237 km SSE of Sarangani, Philippines
+  time: 1796475982298
+  updated: 1796485574040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufx6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ufx6
+  ids: ',us6000ufx6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 107
+  dmin: 3.694
+  rms: 0.61
+  gap: 86
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 237 km SSE of Sarangani, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.2691
+    - 3.4155
+    - 10
+  depth: 10
+content_hash: c68938eefa239b2bbc42a972c09fe582780e6c921946fb87c81f5d89526b2a28

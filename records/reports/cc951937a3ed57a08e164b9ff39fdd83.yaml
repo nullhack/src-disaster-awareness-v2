@@ -1,0 +1,47 @@
+schema: 2
+id: cc951937a3ed57a08e164b9ff39fdd83
+source: USGS
+source_id: us6000ufxr
+incident_type: Earthquake
+name: Earthquake M4.5 Mil’kovo, Russia 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: Kamchatskiy kray
+  locality: Mil’kovo
+raw_fields:
+  mag: 4.5
+  place: 83 km SSE of Mil’kovo, Russia
+  time: 1796485513519
+  updated: 1796496627040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufxr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ufxr
+  ids: ',us6000ufxr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 177
+  dmin: 1.329
+  rms: 0.6
+  gap: 115
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 83 km SSE of Mil’kovo, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 159.2687
+    - 54.0502
+    - 132.254
+  depth: 132.254
+content_hash: c51f3d173a1b1adad9bc0e98a9eedb280e2b69de6c09c83bf47e830c0f0b36e1

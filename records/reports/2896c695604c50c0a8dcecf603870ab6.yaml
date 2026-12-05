@@ -1,0 +1,47 @@
+schema: 2
+id: 2896c695604c50c0a8dcecf603870ab6
+source: USGS
+source_id: us6000ufxa
+incident_type: Earthquake
+name: Earthquake M4.9 Ozernovskiy, Russia 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Ozernovskiy
+raw_fields:
+  mag: 4.9
+  place: 96 km SE of Ozernovskiy, Russia
+  time: 1796478959572
+  updated: 1796490444040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufxa
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufxa.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ufxa
+  ids: ',us6000ufxa,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 142
+  dmin: 2.156
+  rms: 0.65
+  gap: 78
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 96 km SE of Ozernovskiy, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 157.5846
+    - 50.957
+    - 56.238
+  depth: 56.238
+content_hash: 35d21004008b3a7b633c95633e2389cf87e9a4bbfff8fb16e4dee3c12620bb03

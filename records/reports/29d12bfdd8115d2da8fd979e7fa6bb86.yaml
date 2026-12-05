@@ -1,0 +1,47 @@
+schema: 2
+id: 29d12bfdd8115d2da8fd979e7fa6bb86
+source: USGS
+source_id: us6000ufz5
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: south of the Kermadec Islands
+  time: 1796498557150
+  updated: 1796500216040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufz5
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufz5.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ufz5
+  ids: ',us6000ufz5,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 23
+  dmin: 5.951
+  rms: 0.72
+  gap: 207
+  magType: mb
+  type: earthquake
+  title: M 4.8 - south of the Kermadec Islands
+  geometry:
+    type: Point
+    coordinates:
+    - -178.2411
+    - -32.3153
+    - 10
+  depth: 10
+content_hash: e1fe4999a1042af9e6abd9dc19b3891b05811e8239f40fdc62687b39f8a5f9c3

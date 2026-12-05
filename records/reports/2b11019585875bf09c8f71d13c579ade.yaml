@@ -1,0 +1,47 @@
+schema: 2
+id: 2b11019585875bf09c8f71d13c579ade
+source: USGS
+source_id: us6000ufx5
+incident_type: Earthquake
+name: Earthquake M4.6 Tocopilla, Chile 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Tarapacá
+  locality: Tocopilla
+raw_fields:
+  mag: 4.6
+  place: 55 km NNE of Tocopilla, Chile
+  time: 1796474815631
+  updated: 1796475751040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufx5
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufx5.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ufx5
+  ids: ',us6000ufx5,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 0.328
+  rms: 0.86
+  gap: 129
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 55 km NNE of Tocopilla, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -70.0729
+    - -21.605
+    - 69.558
+  depth: 69.558
+content_hash: edd67d2bed92c729dfbb920acec39ee95890049770afc5d4cbd92d426eeed457

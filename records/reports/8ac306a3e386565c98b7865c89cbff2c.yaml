@@ -1,0 +1,47 @@
+schema: 2
+id: 8ac306a3e386565c98b7865c89cbff2c
+source: USGS
+source_id: us6000ufwi
+incident_type: Earthquake
+name: Earthquake M4.5 Palora, Ecuador 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: EC
+  subdivision: Tungurahua
+  locality: Palora
+raw_fields:
+  mag: 4.5
+  place: 23 km W of Palora, Ecuador
+  time: 1796461924372
+  updated: 1796465872040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwi
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufwi.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ufwi
+  ids: ',us6000ufwi,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 0.265
+  rms: 0.91
+  gap: 69
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 23 km W of Palora, Ecuador
+  geometry:
+    type: Point
+    coordinates:
+    - -78.172
+    - -1.7153
+    - 151.378
+  depth: 151.378
+content_hash: 353e20f9e2d2188757d3804febd34308391d5e143900821ed6fca04ee94f91a0

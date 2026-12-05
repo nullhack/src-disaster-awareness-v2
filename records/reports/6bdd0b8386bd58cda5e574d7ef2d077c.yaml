@@ -1,0 +1,47 @@
+schema: 2
+id: 6bdd0b8386bd58cda5e574d7ef2d077c
+source: USGS
+source_id: us6000ufwu
+incident_type: Earthquake
+name: Earthquake M4.7 San Mateo del Mar, Mexico 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Oaxaca
+  locality: San Mateo del Mar
+raw_fields:
+  mag: 4.7
+  place: 40 km SSE of San Mateo del Mar, Mexico
+  time: 1796467251235
+  updated: 1796479661823
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufwu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufwu.geojson
+  felt: 2
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ufwu
+  ids: ',us6000ufwu,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 45
+  dmin: 2.648
+  rms: 0.81
+  gap: 136
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 40 km SSE of San Mateo del Mar, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -94.8575
+    - 15.863
+    - 50.215
+  depth: 50.215
+content_hash: 6c00332df548558a904b446e9368630d8a396f1f990f66c8305c77dbfed50532
