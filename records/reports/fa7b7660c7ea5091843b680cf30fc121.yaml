@@ -1,0 +1,47 @@
+schema: 2
+id: fa7b7660c7ea5091843b680cf30fc121
+source: USGS
+source_id: us6000ufpy
+incident_type: Earthquake
+name: Earthquake M5.0 Ocean 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5
+  place: Prince Edward Islands region
+  time: 1796409030971
+  updated: 1796410225040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufpy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufpy.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000ufpy
+  ids: ',us6000ufpy,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 52
+  dmin: 7.723
+  rms: 0.63
+  gap: 55
+  magType: mb
+  type: earthquake
+  title: M 5.0 - Prince Edward Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 41.571
+    - -43.8307
+    - 10
+  depth: 10
+content_hash: 7a88816434afc07ad1c99c71ada5ff9c4bdd618ca60cedb19670bdca023174a4

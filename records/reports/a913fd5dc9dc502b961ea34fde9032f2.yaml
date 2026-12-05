@@ -1,0 +1,47 @@
+schema: 2
+id: a913fd5dc9dc502b961ea34fde9032f2
+source: USGS
+source_id: us6000ufuw
+incident_type: Earthquake
+name: Earthquake M4.7 Lospalos, Timor-Leste 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Lautém
+  locality: Lospalos
+raw_fields:
+  mag: 4.7
+  place: 232 km E of Lospalos, Timor Leste
+  time: 1796441798309
+  updated: 1796444466040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufuw.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ufuw
+  ids: ',us6000ufuw,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 5.025
+  rms: 0.72
+  gap: 92
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 232 km E of Lospalos, Timor Leste
+  geometry:
+    type: Point
+    coordinates:
+    - 129.0866
+    - -8.2088
+    - 10
+  depth: 10
+content_hash: 5f5da30ddd58a9976a3b14223bba1013da809caf4ed76d1ad5260682c2329c84

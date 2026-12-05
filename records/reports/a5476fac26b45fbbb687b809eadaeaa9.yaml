@@ -1,0 +1,47 @@
+schema: 2
+id: a5476fac26b45fbbb687b809eadaeaa9
+source: USGS
+source_id: us6000ufvn
+incident_type: Earthquake
+name: Earthquake M6.1 Ocean 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: '2026-12-05T07:45:07Z'
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 6.1
+  place: southern East Pacific Rise
+  time: 1796449775412
+  updated: 1796453539496
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufvn.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 572
+  net: us
+  code: 6000ufvn
+  ids: ',us6000ufvn,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 71
+  dmin: 28.187
+  rms: 0.61
+  gap: 75
+  magType: mww
+  type: earthquake
+  title: M 6.1 - southern East Pacific Rise
+  geometry:
+    type: Point
+    coordinates:
+    - -124.3657
+    - -56.0877
+    - 10
+  depth: 10
+content_hash: ed60b957f8e6d4f6424f6b571a2309de39f04152f4b10b96558210b5bd65a436

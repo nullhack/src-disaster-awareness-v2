@@ -1,0 +1,47 @@
+schema: 2
+id: 13fd20ac460e5a239669e961a473900a
+source: USGS
+source_id: us6000ud0r
+incident_type: Earthquake
+name: Earthquake M5.5 Union, Philippines 2026-11-15
+report_date: '2026-11-15'
+news_searched_at: '2026-12-05T07:45:07Z'
+places:
+- country_code: PH
+  subdivision: Caraga (Region XIII)
+  locality: Union
+raw_fields:
+  mag: 5.5
+  place: 8 km S of Union, Philippines
+  time: 1794750135042
+  updated: 1796421281471
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud0r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ud0r.geojson
+  felt: null
+  cdi: null
+  mmi: 5.088
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 465
+  net: us
+  code: 6000ud0r
+  ids: ',us6000ud0r,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 79
+  dmin: 2.646
+  rms: 0.98
+  gap: 79
+  magType: mb
+  type: earthquake
+  title: M 5.5 - 8 km S of Union, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.11
+    - 9.6799
+    - 35
+  depth: 35
+content_hash: 2795a86c6c5279b6f6c6fadd63f4a952c2c9dfaf18f3f4eb2d4191fd959a7303

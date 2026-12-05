@@ -1,0 +1,47 @@
+schema: 2
+id: b568d3d1a9c4569c8b62a3122b19b541
+source: USGS
+source_id: us6000ufuz
+incident_type: Earthquake
+name: Earthquake M4.9 Pangai, Tonga 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Ha'apai
+  locality: Pangai
+raw_fields:
+  mag: 4.9
+  place: 77 km ESE of Pangai, Tonga
+  time: 1796444142745
+  updated: 1796445909040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufuz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ufuz
+  ids: ',us6000ufuz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 3.733
+  rms: 1.49
+  gap: 106
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 77 km ESE of Pangai, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.7192
+    - -20.1677
+    - 10
+  depth: 10
+content_hash: 1a5397046f88949594249c21268aadf145f644466abebc234ee6f415a48bf3ab

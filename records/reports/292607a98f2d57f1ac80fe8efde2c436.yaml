@@ -1,0 +1,47 @@
+schema: 2
+id: 292607a98f2d57f1ac80fe8efde2c436
+source: USGS
+source_id: us6000ufsm
+incident_type: Earthquake
+name: Earthquake M6.4 Fiji region, Fiji 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: '2026-12-05T07:45:07Z'
+places:
+- country_code: FJ
+  subdivision: Lau
+  locality: Fiji region
+raw_fields:
+  mag: 6.4
+  place: Fiji region
+  time: 1796422557515
+  updated: 1796451642988
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufsm.geojson
+  felt: null
+  cdi: null
+  mmi: 2.128
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 630
+  net: us
+  code: 6000ufsm
+  ids: ',us6000ufsm,'
+  sources: ',us,'
+  types: ',ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 106
+  dmin: 4.611
+  rms: 0.98
+  gap: 20
+  magType: mww
+  type: earthquake
+  title: M 6.4 - Fiji region
+  geometry:
+    type: Point
+    coordinates:
+    - -179.6413
+    - -21.8333
+    - 571
+  depth: 571
+content_hash: cc776778683c8d3dbe5147c895223a98e26b81682785b5999f72831a0f69f564
