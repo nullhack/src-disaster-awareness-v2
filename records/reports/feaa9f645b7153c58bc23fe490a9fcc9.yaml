@@ -1,0 +1,47 @@
+schema: 2
+id: feaa9f645b7153c58bc23fe490a9fcc9
+source: USGS
+source_id: us6000ufsb
+incident_type: Earthquake
+name: Earthquake M4.5 Pandeglang, Indonesia 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Banten
+  locality: Pandeglang
+raw_fields:
+  mag: 4.5
+  place: 28 km S of Pandeglang, Indonesia
+  time: 1796420270242
+  updated: 1796527885040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufsb.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ufsb
+  ids: ',us6000ufsb,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 3.878
+  rms: 0.53
+  gap: 67
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 28 km S of Pandeglang, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 106.0604
+    - -6.5642
+    - 67.338
+  depth: 67.338
+content_hash: 64cbc77ac0b49e48af989cbd7cf20cf84c6d924be0a1225ca6e9b0ca47c2f218

@@ -1,0 +1,47 @@
+schema: 2
+id: 74b203abc2f755118ea3cf7b43949bb5
+source: USGS
+source_id: us6000ug04
+incident_type: Earthquake
+name: Earthquake M4.7 Campo Verde, Peru 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Huánuco
+  locality: Campo Verde
+raw_fields:
+  mag: 4.7
+  place: 88 km NW of Campo Verde, Peru
+  time: 1796507739475
+  updated: 1796515417040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug04
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug04.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ug04
+  ids: ',us6000ug04,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 4.178
+  rms: 0.84
+  gap: 121
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 88 km NW of Campo Verde, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -75.459
+    - -8.0127
+    - 10
+  depth: 10
+content_hash: 6b8bf9fb3a88d76029cedcc662e881bc0cdae1f91a468e339e206362a8d50c1f

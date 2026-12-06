@@ -1,0 +1,47 @@
+schema: 2
+id: cbae6854e95857c692b6627985eba3e4
+source: USGS
+source_id: us6000ug1q
+incident_type: Earthquake
+name: Earthquake M5.6 Bangkalan, Indonesia 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: '2026-12-06T07:31:38Z'
+places:
+- country_code: ID
+  subdivision: Jawa Timur
+  locality: Bangkalan
+raw_fields:
+  mag: 5.6
+  place: 108 km NNE of Bangkalan, Indonesia
+  time: 1796536999431
+  updated: 1796538736040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug1q
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug1q.geojson
+  felt: null
+  cdi: null
+  mmi: 1.332
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 482
+  net: us
+  code: 6000ug1q
+  ids: ',us6000ug1q,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 77
+  dmin: 6.726
+  rms: 0.87
+  gap: 59
+  magType: mww
+  type: earthquake
+  title: M 5.6 - 108 km NNE of Bangkalan, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 113.084
+    - -6.1264
+    - 588.668
+  depth: 588.668
+content_hash: 86c1377642316b7b5d4a2f1f5651369b74d084c0b45cd596c27bbc21e1f1198c

@@ -1,0 +1,47 @@
+schema: 2
+id: e664c9794c915c738db2db002fd597aa
+source: USGS
+source_id: us6000ufzl
+incident_type: Earthquake
+name: Earthquake M4.6 Tatsugō, Japan 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Kagoshima
+  locality: Tatsugō
+raw_fields:
+  mag: 4.6
+  place: 103 km NNE of Tatsugō, Japan
+  time: 1796502518763
+  updated: 1796503479040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufzl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufzl.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ufzl
+  ids: ',us6000ufzl,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 62
+  dmin: 2.224
+  rms: 1.09
+  gap: 119
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 103 km NNE of Tatsugō, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 129.9919
+    - 29.3134
+    - 74.381
+  depth: 74.381
+content_hash: 39a77a81e2e5a759a489139e8ee79b602fc64f3e8036aecb74604868737ce293
