@@ -1,0 +1,47 @@
+schema: 2
+id: d1bb78926f875378aedf1062bd234b1a
+source: USGS
+source_id: us6000ug3i
+incident_type: Earthquake
+name: Earthquake M4.9 D'Entrecasteaux Islands region, Papua New Guinea 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Milne Bay
+  locality: D'Entrecasteaux Islands region
+raw_fields:
+  mag: 4.9
+  place: D'Entrecasteaux Islands region
+  time: 1796559468594
+  updated: 1796561078040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3i
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug3i.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ug3i
+  ids: ',us6000ug3i,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 44
+  dmin: 6.186
+  rms: 1.04
+  gap: 136
+  magType: mb
+  type: earthquake
+  title: M 4.9 - D'Entrecasteaux Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 154.1613
+    - -10.0884
+    - 10
+  depth: 10
+content_hash: 3a96303bb41e791f3d01d62b3f2e0abce450fc2f0124980a4fb485d6fe1fa550

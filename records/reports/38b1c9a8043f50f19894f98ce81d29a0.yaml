@@ -1,0 +1,47 @@
+schema: 2
+id: 38b1c9a8043f50f19894f98ce81d29a0
+source: USGS
+source_id: us6000ug40
+incident_type: Earthquake
+name: Earthquake M4.6 Pante Makasar, Timor-Leste 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Oé-Cusse Ambeno
+  locality: Pante Makasar
+raw_fields:
+  mag: 4.6
+  place: 52 km NNW of Pante Makasar, Timor Leste
+  time: 1796565044061
+  updated: 1796570036040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug40
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug40.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ug40
+  ids: ',us6000ug40,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 5.747
+  rms: 1.02
+  gap: 81
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 52 km NNW of Pante Makasar, Timor Leste
+  geometry:
+    type: Point
+    coordinates:
+    - 124.1377
+    - -8.7882
+    - 126.504
+  depth: 126.504
+content_hash: 4eb20592d46a38c1abcbe1c74d38af9ce1c74f807ec853625e95fa1951f5b0bf

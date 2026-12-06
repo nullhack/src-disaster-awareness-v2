@@ -1,0 +1,65 @@
+schema: 2
+id: 10a334d54bcc59b5a5012fe2d16202bd
+source: GDACS
+source_id: '1581315'
+incident_type: Earthquake
+name: Earthquake M4.8 Papua New Guinea 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.8M, Depth:10km) in Papua New Guinea 06/12/2026 11:40 UTC, Few people affected in 100km.
+  description: On 12/6/2026 11:40:27 AM, an earthquake occurred in Papua New Guinea potentially affecting Few people affected in 100km. The earthquake had Magnitude 4.8M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751049_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581315
+  pubDate: Sun, 06 Dec 2026 12:11:52 GMT
+  dateadded: Sun, 06 Dec 2026 12:11:52 GMT
+  datemodified: Sun, 06 Dec 2026 12:21:09 GMT
+  iscurrent: 'true'
+  fromdate: Sun, 06 Dec 2026 11:40:27 GMT
+  todate: Sun, 06 Dec 2026 11:40:27 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581315
+  guid_isPermaLink: 'false'
+  geo_lat: -9.7111
+  geo_long: 154.4747
+  bbox: 150.4747 158.4747 -13.7111 -5.7111
+  point: -9.7111 154.4747
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581315/cap_1581315.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581315'
+  episodeid: '1751049'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.8M, Depth:10km
+  severity_unit: M
+  severity_value: '4.8'
+  population: Few people affected in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '156'
+  vulnerability: ''
+  vulnerability_value: '1.78228028098837'
+  iso3: PNG
+  country: Papua New Guinea
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: ce89823fb6cf6c6cdc14ea06bc7e933004cff1e6e30015b1cb31222402e1c850

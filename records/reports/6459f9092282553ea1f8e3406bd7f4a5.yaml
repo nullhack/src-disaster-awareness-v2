@@ -1,0 +1,47 @@
+schema: 2
+id: 6459f9092282553ea1f8e3406bd7f4a5
+source: USGS
+source_id: us6000ug5g
+incident_type: Earthquake
+name: Earthquake M4.8 Vilyuchinsk, Russia 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Vilyuchinsk
+raw_fields:
+  mag: 4.8
+  place: 75 km SSE of Vilyuchinsk, Russia
+  time: 1796586608038
+  updated: 1796587690040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug5g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug5g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ug5g
+  ids: ',us6000ug5g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 121
+  dmin: 1.017
+  rms: 0.58
+  gap: 122
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 75 km SSE of Vilyuchinsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 158.6338
+    - 52.2657
+    - 75.898
+  depth: 75.898
+content_hash: 62f64aba018f0045476f5768c4582298e840671c5fdb267e156379effdfd17b2

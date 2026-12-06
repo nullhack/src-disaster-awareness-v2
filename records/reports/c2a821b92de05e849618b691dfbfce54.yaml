@@ -1,0 +1,47 @@
+schema: 2
+id: c2a821b92de05e849618b691dfbfce54
+source: USGS
+source_id: us6000ug4m
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: Antarctic Peninsula
+  time: 1796573868233
+  updated: 1796577462040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug4m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ug4m
+  ids: ',us6000ug4m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 0.86
+  rms: 0.91
+  gap: 94
+  magType: mb
+  type: earthquake
+  title: M 4.7 - Antarctic Peninsula
+  geometry:
+    type: Point
+    coordinates:
+    - -62.0425
+    - -64.822
+    - 10
+  depth: 10
+content_hash: 45f10649f34ecbc9b5080190f9783ec1979cc7a821b6ec63eb28c5710dbe17fc

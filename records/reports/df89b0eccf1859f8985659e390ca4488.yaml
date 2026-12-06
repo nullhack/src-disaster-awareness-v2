@@ -1,0 +1,47 @@
+schema: 2
+id: df89b0eccf1859f8985659e390ca4488
+source: USGS
+source_id: us6000ug2p
+incident_type: Earthquake
+name: Earthquake M4.5 Baukau, Timor-Leste 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Baucau
+  locality: Baukau
+raw_fields:
+  mag: 4.5
+  place: 101 km N of Baukau, Timor Leste
+  time: 1796541349423
+  updated: 1796542689040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug2p
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug2p.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ug2p
+  ids: ',us6000ug2p,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 7.008
+  rms: 0.86
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 101 km N of Baukau, Timor Leste
+  geometry:
+    type: Point
+    coordinates:
+    - 126.4171
+    - -7.5563
+    - 13.904
+  depth: 13.904
+content_hash: 95a6d74cabf60094280c51e10d550c1aa9da2cb3947f578ea75702b70ce7cad4

@@ -1,0 +1,47 @@
+schema: 2
+id: 9d923c2ef2fd5b1dbc2ad167b648fea8
+source: USGS
+source_id: us6000ug4r
+incident_type: Earthquake
+name: Earthquake M5.3 Baa, Timor-Leste 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Oé-Cusse Ambeno
+  locality: Baa
+raw_fields:
+  mag: 5.3
+  place: 71 km NW of Baa, Indonesia
+  time: 1796578432141
+  updated: 1796579623040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug4r.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000ug4r
+  ids: ',us6000ug4r,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 84
+  dmin: 8.066
+  rms: 0.75
+  gap: 56
+  magType: mb
+  type: earthquake
+  title: M 5.3 - 71 km NW of Baa, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 122.6067
+    - -10.248
+    - 10
+  depth: 10
+content_hash: c2cb24275eae302030b145ad45ed3498978a375d9f1a39b4384a994d4bc4c50f

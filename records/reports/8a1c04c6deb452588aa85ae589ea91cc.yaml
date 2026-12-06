@@ -1,0 +1,47 @@
+schema: 2
+id: 8a1c04c6deb452588aa85ae589ea91cc
+source: USGS
+source_id: us6000ug3g
+incident_type: Earthquake
+name: Earthquake M4.8 southeast Indian Ridge, India 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: southeast Indian Ridge
+raw_fields:
+  mag: 4.8
+  place: southeast Indian Ridge
+  time: 1796321257231
+  updated: 1796559123040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug3g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ug3g
+  ids: ',us6000ug3g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 35
+  dmin: 26.472
+  rms: 0.46
+  gap: 85
+  magType: mb
+  type: earthquake
+  title: M 4.8 - southeast Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 88.375
+    - -41.7818
+    - 10
+  depth: 10
+content_hash: f8860b3e0a48bbf8bbb9b907dac3a0379d2b52a6aba87c1a9b981620dd8a9da0

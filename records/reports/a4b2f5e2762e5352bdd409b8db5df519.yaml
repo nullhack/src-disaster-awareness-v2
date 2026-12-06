@@ -1,0 +1,47 @@
+schema: 2
+id: a4b2f5e2762e5352bdd409b8db5df519
+source: USGS
+source_id: us6000ug4w
+incident_type: Earthquake
+name: Earthquake M5.0 Ocean 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5
+  place: west of the Galapagos Islands
+  time: 1796581884661
+  updated: 1796582817040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug4w
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug4w.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000ug4w
+  ids: ',us6000ug4w,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 69
+  dmin: 8.561
+  rms: 0.81
+  gap: 154
+  magType: mb
+  type: earthquake
+  title: M 5.0 - west of the Galapagos Islands
+  geometry:
+    type: Point
+    coordinates:
+    - -99.14
+    - 2.1259
+    - 10
+  depth: 10
+content_hash: 602a5b246b74b7f3dc520934d9d947554050cb0301fd19d7046fca97ed435e1c

@@ -1,0 +1,47 @@
+schema: 2
+id: 77d26dd9da8356e5a101690dd6ea7931
+source: USGS
+source_id: us6000ug3n
+incident_type: Earthquake
+name: Earthquake M5.2 Tadine, Vanuatu 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Taféa
+  locality: Tadine
+raw_fields:
+  mag: 5.2
+  place: 249 km ESE of Tadine, New Caledonia
+  time: 1796561258883
+  updated: 1796562381040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug3n
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug3n.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 6000ug3n
+  ids: ',us6000ug3n,'
+  sources: ',us,'
+  types: ',moment-tensor,origin,phase-data,'
+  nst: 20
+  dmin: 2.653
+  rms: 0.41
+  gap: 220
+  magType: mww
+  type: earthquake
+  title: M 5.2 - 249 km ESE of Tadine, New Caledonia
+  geometry:
+    type: Point
+    coordinates:
+    - 170.2432
+    - -22.0207
+    - 10
+  depth: 10
+content_hash: 21b9aae1c24148dc087a67115e7f9f8a015e4b424759994cf2d68e54792165fd
