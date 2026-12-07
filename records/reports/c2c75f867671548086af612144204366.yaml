@@ -1,0 +1,47 @@
+schema: 2
+id: c2c75f867671548086af612144204366
+source: USGS
+source_id: us6000ug75
+incident_type: Earthquake
+name: Earthquake M5.0 Santa Ana Huista, Guatemala 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Huehuetenango
+  locality: Santa Ana Huista
+raw_fields:
+  mag: 5
+  place: 6 km WNW of Santa Ana Huista, Guatemala
+  time: 1796605725021
+  updated: 1796606655040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug75.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000ug75
+  ids: ',us6000ug75,'
+  sources: ',us,'
+  types: ',moment-tensor,origin,phase-data,'
+  nst: 82
+  dmin: 0.631
+  rms: 1.15
+  gap: 122
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 6 km WNW of Santa Ana Huista, Guatemala
+  geometry:
+    type: Point
+    coordinates:
+    - -91.8821
+    - 15.697
+    - 222.646
+  depth: 222.646
+content_hash: 98608395ef61b975417aa0cf62b5810fb7e8e5c36e8948d7682a7412c5b3a265

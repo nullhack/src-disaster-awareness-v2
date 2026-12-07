@@ -1,0 +1,47 @@
+schema: 2
+id: d4cc2186fe7b5fa4905280adfb23e7a8
+source: USGS
+source_id: us6000ug7p
+incident_type: Earthquake
+name: Earthquake M4.8 Lata, Solomon Islands 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Temotu
+  locality: Lata
+raw_fields:
+  mag: 4.8
+  place: 108 km SSE of Lata, Solomon Islands
+  time: 1796616574363
+  updated: 1796617837040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug7p.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ug7p
+  ids: ',us6000ug7p,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 36
+  dmin: 9.062
+  rms: 1.03
+  gap: 121
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 108 km SSE of Lata, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 166.1964
+    - -11.6247
+    - 35
+  depth: 35
+content_hash: c82132fbce891309d68f11f68b3ffdb66c2f5ada83e335e35579dd4e2117eb33

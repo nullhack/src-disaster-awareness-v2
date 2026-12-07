@@ -1,0 +1,47 @@
+schema: 2
+id: 7b8f5faa706c5d3d908b80908841aabc
+source: USGS
+source_id: us6000ug6b
+incident_type: Earthquake
+name: Earthquake M4.6 Cabodiongan, Philippines 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Catanduanes
+  locality: Cabodiongan
+raw_fields:
+  mag: 4.6
+  place: 120 km NNE of Cabodiongan, Philippines
+  time: 1796595750645
+  updated: 1796605437040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug6b
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug6b.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ug6b
+  ids: ',us6000ug6b,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 6.489
+  rms: 0.77
+  gap: 112
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 120 km NNE of Cabodiongan, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 125.613
+    - 13.6002
+    - 10
+  depth: 10
+content_hash: 9e09e48ca3307fdd723e9d0234679724fe0e47f4c1e513ef56fed6380e27aa7e

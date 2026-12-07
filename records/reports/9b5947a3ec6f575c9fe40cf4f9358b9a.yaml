@@ -1,0 +1,65 @@
+schema: 2
+id: 9b5947a3ec6f575c9fe40cf4f9358b9a
+source: GDACS
+source_id: '1581401'
+incident_type: Earthquake
+name: Earthquake M5.0 Huehuetenango, Guatemala 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Huehuetenango
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5M, Depth:222.646km) in Guatemala 07/12/2026 01:08 UTC, 5.5 million in 100km.
+  description: On 12/7/2026 1:08:45 AM, an earthquake occurred in Guatemala potentially affecting 5.5 million in 100km. The earthquake had Magnitude 5M, Depth:222.646km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751150_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581401
+  pubDate: Mon, 07 Dec 2026 01:26:57 GMT
+  dateadded: Mon, 07 Dec 2026 01:26:57 GMT
+  datemodified: Mon, 07 Dec 2026 01:49:04 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 07 Dec 2026 01:08:45 GMT
+  todate: Mon, 07 Dec 2026 01:08:45 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581401
+  guid_isPermaLink: 'false'
+  geo_lat: 15.697
+  geo_long: -91.8821
+  bbox: -95.8821 -87.8821 11.697 19.697
+  point: 15.697 -91.8821
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581401/cap_1581401.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581401'
+  episodeid: '1751150'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5M, Depth:222.6km
+  severity_unit: M
+  severity_value: '5'
+  population: 5.3 million in MMI III
+  population_unit: in MMI III
+  population_value: '5330600'
+  vulnerability: ''
+  vulnerability_value: '1.89250548215851'
+  iso3: GTM
+  country: Guatemala
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 2fdf54b7a12d2306b061681e443cf310af0efa474adf7eb3f44d4a11a26be5cf

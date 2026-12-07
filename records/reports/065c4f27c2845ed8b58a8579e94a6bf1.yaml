@@ -1,0 +1,47 @@
+schema: 2
+id: 065c4f27c2845ed8b58a8579e94a6bf1
+source: USGS
+source_id: us6000ueex
+incident_type: Earthquake
+name: Earthquake M4.5 Ialibu, Papua New Guinea 2026-11-29
+report_date: '2026-11-29'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Southern Highlands
+  locality: Ialibu
+raw_fields:
+  mag: 4.5
+  place: 26 km SW of Ialibu, Papua New Guinea
+  time: 1795952667152
+  updated: 1796626550040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueex
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueex.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ueex
+  ids: ',us6000ueex,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 26
+  dmin: 4.389
+  rms: 0.88
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 26 km SW of Ialibu, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 143.8448
+    - -6.4737
+    - 10
+  depth: 10
+content_hash: fc801115674903d6f258e2ecf769a3e3a347a5b9db83959cbccea389fca5c718

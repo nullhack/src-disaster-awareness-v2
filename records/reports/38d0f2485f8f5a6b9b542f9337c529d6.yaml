@@ -1,0 +1,65 @@
+schema: 2
+id: 38d0f2485f8f5a6b9b542f9337c529d6
+source: GDACS
+source_id: '1581360'
+incident_type: Earthquake
+name: Earthquake M4.9 China 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.9M, Depth:10km) in China 06/12/2026 19:26 UTC, 420 thousand in 100km.
+  description: On 12/6/2026 7:26:31 PM, an earthquake occurred in China potentially affecting 420 thousand in 100km. The earthquake had Magnitude 4.9M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751110_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581360
+  pubDate: Sun, 06 Dec 2026 20:23:14 GMT
+  dateadded: Sun, 06 Dec 2026 20:23:14 GMT
+  datemodified: Sun, 06 Dec 2026 20:23:14 GMT
+  iscurrent: 'true'
+  fromdate: Sun, 06 Dec 2026 19:26:31 GMT
+  todate: Sun, 06 Dec 2026 19:26:31 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581360
+  guid_isPermaLink: 'false'
+  geo_lat: 43.2151
+  geo_long: 90.6566
+  bbox: 86.6566 94.6566 39.2151 47.2151
+  point: 43.2151 90.6566
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581360/cap_1581360.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581360'
+  episodeid: '1751110'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.9M, Depth:10km
+  severity_unit: M
+  severity_value: '4.9'
+  population: 140 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '143941'
+  vulnerability: ''
+  vulnerability_value: '1.34753404409685'
+  iso3: CHN
+  country: China
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: bf5c9f61fcf80dfd5c6b789416ee22cb5a5831e07356f66bb87fb86d4a399495
