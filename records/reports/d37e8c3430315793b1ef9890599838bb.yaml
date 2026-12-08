@@ -1,0 +1,47 @@
+schema: 2
+id: d37e8c3430315793b1ef9890599838bb
+source: USGS
+source_id: us6000ugxm
+incident_type: Earthquake
+name: Earthquake M4.9 Sola, Vanuatu 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Torba
+  locality: Sola
+raw_fields:
+  mag: 4.9
+  place: 174 km NNW of Sola, Vanuatu
+  time: 1796703491701
+  updated: 1796704447040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxm.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000ugxm
+  ids: ',us6000ugxm,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 70
+  dmin: 7.503
+  rms: 0.69
+  gap: 103
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 174 km NNW of Sola, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 166.98
+    - -12.398
+    - 208.9
+  depth: 208.9
+content_hash: d1a046bcd3ff3c31c1bedd3f15fbe56e7608da74c208d1b68a95077aee389da8

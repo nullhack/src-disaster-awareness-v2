@@ -1,0 +1,47 @@
+schema: 2
+id: 2d2e6599ae4a58cda56c6e7da763d253
+source: USGS
+source_id: us6000ud9p
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-11-17
+report_date: '2026-11-17'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: Pacific-Antarctic Ridge
+  time: 1794877263680
+  updated: 1796704925040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9p
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ud9p.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ud9p
+  ids: ',us6000ud9p,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 13
+  dmin: 18.828
+  rms: 0.56
+  gap: 113
+  magType: mb
+  type: earthquake
+  title: M 4.5 - Pacific-Antarctic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -161.4213
+    - -62.6983
+    - 10
+  depth: 10
+content_hash: 542dcf446aa1ab66b4989723efc610ef3204f9fed44bf48add996d735e6cbe98

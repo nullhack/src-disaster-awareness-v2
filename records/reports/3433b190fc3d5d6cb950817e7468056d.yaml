@@ -1,0 +1,65 @@
+schema: 2
+id: 3433b190fc3d5d6cb950817e7468056d
+source: GDACS
+source_id: '1581642'
+incident_type: Earthquake
+name: Earthquake M4.6 Dytiki Ellada, Greece 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Dytikí Elláda
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:10km) in Greece 08/12/2026 11:07 UTC, 780 thousand in 100km.
+  description: On 12/8/2026 11:07:27 AM, an earthquake occurred in Greece potentially affecting 780 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751423_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581642
+  pubDate: Tue, 08 Dec 2026 12:30:32 GMT
+  dateadded: Tue, 08 Dec 2026 12:30:32 GMT
+  datemodified: Tue, 08 Dec 2026 12:33:44 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 08 Dec 2026 11:07:27 GMT
+  todate: Tue, 08 Dec 2026 11:07:27 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581642
+  guid_isPermaLink: 'false'
+  geo_lat: 38.2558
+  geo_long: 21.2933
+  bbox: 17.2933 25.2933 34.2558 42.2558
+  point: 38.2558 21.2933
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581642/cap_1581642.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581642'
+  episodeid: '1751423'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:10km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 80 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '76260'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: GRC
+  country: Greece
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: aee71d826565fdf8f9c1e9683361148809864d88783827dcf87c91174a47635f

@@ -1,0 +1,47 @@
+schema: 2
+id: 4c4d238f746f595ab18eb64329e32e9f
+source: USGS
+source_id: us6000ugyx
+incident_type: Earthquake
+name: Earthquake M4.5 Camargo, Bolivia 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: BO
+  subdivision: Chuquisaca
+  locality: Camargo
+raw_fields:
+  mag: 4.5
+  place: 11 km SW of Camargo, Bolivia
+  time: 1796731183885
+  updated: 1796732221040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyx
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugyx.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugyx
+  ids: ',us6000ugyx,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 79
+  dmin: 2.42
+  rms: 0.72
+  gap: 70
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 11 km SW of Camargo, Bolivia
+  geometry:
+    type: Point
+    coordinates:
+    - -65.2931
+    - -20.7143
+    - 325.13
+  depth: 325.13
+content_hash: 500c01beeb7804d199ffcd8ac1399e388374c4ea35efbb25be9ad59c044006af

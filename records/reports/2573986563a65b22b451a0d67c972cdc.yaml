@@ -1,0 +1,47 @@
+schema: 2
+id: 2573986563a65b22b451a0d67c972cdc
+source: USGS
+source_id: us7000ty0g
+incident_type: Earthquake
+name: Earthquake M4.5 Baculin, Philippines 2026-11-13
+report_date: '2026-11-13'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Davao Oriental
+  locality: Baculin
+raw_fields:
+  mag: 4.5
+  place: 42 km ENE of Baculin, Philippines
+  time: 1794571972291
+  updated: 1796712531040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000ty0g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000ty0g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000ty0g
+  ids: ',us7000ty0g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 48
+  dmin: 1.45
+  rms: 0.91
+  gap: 102
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 42 km ENE of Baculin, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.9552
+    - 7.5634
+    - 35
+  depth: 35
+content_hash: 196c1fba1d7176e40efd5fa15c2ee7f61c423bae25fa9feaec4a11b17f0e0f87

@@ -1,0 +1,47 @@
+schema: 2
+id: 982f8ce89f835ed189f71a00d9b4de8c
+source: USGS
+source_id: us6000ugyu
+incident_type: Earthquake
+name: Earthquake M4.6 Neochórion, Greece 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Dytikí Elláda
+  locality: Neochórion
+raw_fields:
+  mag: 4.6
+  place: 17 km S of Neochórion, Greece
+  time: 1796728047257
+  updated: 1796732924040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugyu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugyu.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ugyu
+  ids: ',us6000ugyu,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 1.118
+  rms: 0.97
+  gap: 139
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 17 km S of Neochórion, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 21.2933
+    - 38.2558
+    - 10
+  depth: 10
+content_hash: a4867337bfcfac5c85ad76a15f2bd0b6cbe18dc66ef6c22fcfce134d36785d8a

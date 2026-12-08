@@ -1,0 +1,47 @@
+schema: 2
+id: 797ef49e029259ab9e41faf7057a959e
+source: USGS
+source_id: us6000uejj
+incident_type: Earthquake
+name: Earthquake M4.6 Vanuatu region, Vanuatu 2026-11-23
+report_date: '2026-11-23'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Pénama
+  locality: Vanuatu region
+raw_fields:
+  mag: 4.6
+  place: Vanuatu region
+  time: 1795402023074
+  updated: 1796710961040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uejj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uejj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uejj
+  ids: ',us6000uejj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 33
+  dmin: 7.088
+  rms: 0.9
+  gap: 118
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Vanuatu region
+  geometry:
+    type: Point
+    coordinates:
+    - 172.0911
+    - -13.5612
+    - 611.273
+  depth: 611.273
+content_hash: 66c3d19e051a201603d7033f360f86f001292c01d885a1cbf7c03eb8d9cde0e8

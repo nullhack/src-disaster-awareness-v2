@@ -1,0 +1,47 @@
+schema: 2
+id: 5a2d1569a3b257d68f7ce3277810fdab
+source: USGS
+source_id: us6000ugxt
+incident_type: Earthquake
+name: Earthquake M5.0 Kokopo, Papua New Guinea 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: East New Britain
+  locality: Kokopo
+raw_fields:
+  mag: 5
+  place: 120 km SSW of Kokopo, Papua New Guinea
+  time: 1796706724543
+  updated: 1796708078040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxt
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxt.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000ugxt
+  ids: ',us6000ugxt,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 1.175
+  rms: 0.73
+  gap: 75
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 120 km SSW of Kokopo, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 151.7435
+    - -5.2975
+    - 57.432
+  depth: 57.432
+content_hash: 4b7ed10a4dc9e2b238f107d4dbfecbc5aca8aabdac8974f8afe853e5c364a19a

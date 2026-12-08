@@ -1,0 +1,47 @@
+schema: 2
+id: 5122191c66a755f4bb3a348476d11fae
+source: USGS
+source_id: us6000ugxs
+incident_type: Earthquake
+name: Earthquake M4.7 Hihifo, Tonga 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Vava'u
+  locality: Hihifo
+raw_fields:
+  mag: 4.7
+  place: 87 km SSE of Hihifo, Tonga
+  time: 1796706371462
+  updated: 1796707585040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxs
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugxs.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ugxs
+  ids: ',us6000ugxs,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 3.224
+  rms: 1.38
+  gap: 81
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 87 km SSE of Hihifo, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.5004
+    - -16.6883
+    - 10
+  depth: 10
+content_hash: e20bf56f59d56d92da48966045b6167886ab84b6f5d3925bea7d2cf32906130a

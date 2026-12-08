@@ -1,0 +1,47 @@
+schema: 2
+id: 94b1274f66c35379aee80c94f6b89379
+source: USGS
+source_id: us6000ucbj
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-11-13
+report_date: '2026-11-13'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: southern Mid-Atlantic Ridge
+  time: 1794597432180
+  updated: 1796756974040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucbj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ucbj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ucbj
+  ids: ',us6000ucbj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 16
+  dmin: 15.089
+  rms: 0.87
+  gap: 76
+  magType: mb
+  type: earthquake
+  title: M 4.8 - southern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -14.0828
+    - -29.0065
+    - 7.036
+  depth: 7.036
+content_hash: bec0ecee2daefa345cce1d854470bf32925a93fb45bfaf48da17bb6424e0f2da
