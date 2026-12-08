@@ -1,0 +1,65 @@
+schema: 2
+id: 8e34bfb610f9534e9e7876a9063feb3b
+source: GDACS
+source_id: '1581449'
+incident_type: Earthquake
+name: Earthquake M4.5 Antofagasta, Chile 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Antofagasta
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:114.87km) in Chile 07/12/2026 11:01 UTC, 160 thousand in 100km.
+  description: On 12/7/2026 11:01:04 AM, an earthquake occurred in Chile potentially affecting 160 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:114.87km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751205_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581449
+  pubDate: Mon, 07 Dec 2026 11:17:40 GMT
+  dateadded: Mon, 07 Dec 2026 11:17:40 GMT
+  datemodified: Mon, 07 Dec 2026 11:41:22 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 07 Dec 2026 11:01:04 GMT
+  todate: Mon, 07 Dec 2026 11:01:04 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581449
+  guid_isPermaLink: 'false'
+  geo_lat: -22.1442
+  geo_long: -68.5418
+  bbox: -72.5418 -64.5418 -26.1442 -18.1442
+  point: -22.1442 -68.5418
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581449/cap_1581449.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581449'
+  episodeid: '1751205'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:114.9km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 140 thousand in MMI III
+  population_unit: in MMI III
+  population_value: '140090'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: CHL
+  country: Chile
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: f257f911f28d5013f951fc01bba9bf31d2eadf32496f669b0cbdaafdb32eef5e

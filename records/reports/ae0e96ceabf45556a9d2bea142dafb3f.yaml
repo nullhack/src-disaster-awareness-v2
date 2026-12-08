@@ -1,0 +1,47 @@
+schema: 2
+id: ae0e96ceabf45556a9d2bea142dafb3f
+source: USGS
+source_id: us6000ug8f
+incident_type: Earthquake
+name: Earthquake M4.6 Gorontalo, Indonesia 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Gorontalo
+  locality: Gorontalo
+raw_fields:
+  mag: 4.6
+  place: 71 km S of Gorontalo, Indonesia
+  time: 1796627425624
+  updated: 1796634850040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug8f.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ug8f
+  ids: ',us6000ug8f,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 5.917
+  rms: 0.84
+  gap: 120
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 71 km S of Gorontalo, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 123.1042
+    - -0.1038
+    - 127.828
+  depth: 127.828
+content_hash: cb53a1b2daee9680da55e567b7c3d00844a8d0d8a824124ebf8a39973c4fb30d

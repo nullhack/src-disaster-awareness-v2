@@ -1,0 +1,47 @@
+schema: 2
+id: 9f210221f92f52dfb48454ba8055104b
+source: USGS
+source_id: us6000ug9g
+incident_type: Earthquake
+name: Earthquake M4.8 Madang, Papua New Guinea 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Madang
+  locality: Madang
+raw_fields:
+  mag: 4.8
+  place: 100 km ESE of Madang, Papua New Guinea
+  time: 1796645649363
+  updated: 1796646617040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000ug9g
+  ids: ',us6000ug9g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 46
+  dmin: 3.793
+  rms: 0.84
+  gap: 68
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 100 km ESE of Madang, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 146.5922
+    - -5.6296
+    - 104.28
+  depth: 104.28
+content_hash: 14e949193f920b8a9637e75808badde972ef5b6125d6175ccd387a56c8973a5e

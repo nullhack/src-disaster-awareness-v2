@@ -1,0 +1,47 @@
+schema: 2
+id: efbfc72e0419534981c1922a6689deaf
+source: USGS
+source_id: us6000ug9i
+incident_type: Earthquake
+name: Earthquake M4.6 Tarragona, Philippines 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Davao Oriental
+  locality: Tarragona
+raw_fields:
+  mag: 4.6
+  place: 2 km ESE of Tarragona, Philippines
+  time: 1796646151600
+  updated: 1796647102040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ug9i.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ug9i
+  ids: ',us6000ug9i,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 0.883
+  rms: 0.61
+  gap: 139
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 2 km ESE of Tarragona, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.4695
+    - 7.0431
+    - 146.96
+  depth: 146.96
+content_hash: 4e3faad971c3449aeb270a5e20d27101ce0ff4458f2bd58a89911e2a282a1bdb

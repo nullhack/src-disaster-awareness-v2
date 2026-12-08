@@ -1,0 +1,47 @@
+schema: 2
+id: cd92834c5d895eb9b8b28d5cd662547d
+source: USGS
+source_id: us6000ugi5
+incident_type: Earthquake
+name: Earthquake M4.5 Bereeda, Yemen 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: YE
+  subdivision: Arkhabīl Suquţrá
+  locality: Bereeda
+raw_fields:
+  mag: 4.5
+  place: 114 km N of Bereeda, Somalia
+  time: 1796654074071
+  updated: 1796658671040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugi5.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugi5
+  ids: ',us6000ugi5,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 29
+  dmin: 6.876
+  rms: 0.78
+  gap: 104
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 114 km N of Bereeda, Somalia
+  geometry:
+    type: Point
+    coordinates:
+    - 51.2537
+    - 12.8917
+    - 10
+  depth: 10
+content_hash: 010301ac17602d5ba52a7bb2e817ed7f855a357df0732f1923cd62353b3ca17c

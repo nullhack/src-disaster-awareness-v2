@@ -1,0 +1,47 @@
+schema: 2
+id: 1f1bfc8d0c5b56538bbc13cba072c46b
+source: USGS
+source_id: us6000ugse
+incident_type: Earthquake
+name: Earthquake M4.7 Vanimo, Papua New Guinea 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: West Sepik
+  locality: Vanimo
+raw_fields:
+  mag: 4.7
+  place: 32 km WSW of Vanimo, Papua New Guinea
+  time: 1796077080861
+  updated: 1796687138040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugse
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugse.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ugse
+  ids: ',us6000ugse,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 40
+  dmin: 0.389
+  rms: 0.47
+  gap: 141
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 32 km WSW of Vanimo, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 141.0133
+    - -2.7471
+    - 20.648
+  depth: 20.648
+content_hash: 438b9c8b3a351e9fdcdcd104c56aa28f4c68c3ee7c1c8cb3751520754385b325

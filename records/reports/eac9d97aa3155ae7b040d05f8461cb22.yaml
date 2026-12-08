@@ -1,0 +1,47 @@
+schema: 2
+id: eac9d97aa3155ae7b040d05f8461cb22
+source: USGS
+source_id: us6000ugd1
+incident_type: Earthquake
+name: Earthquake M4.5 Caluula, Yemen 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: YE
+  subdivision: Arkhabīl Suquţrá
+  locality: Caluula
+raw_fields:
+  mag: 4.5
+  place: 130 km NNE of Caluula, Somalia
+  time: 1796653016916
+  updated: 1796655250040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugd1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugd1
+  ids: ',us6000ugd1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 35
+  dmin: 6.68
+  rms: 0.33
+  gap: 110
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 130 km NNE of Caluula, Somalia
+  geometry:
+    type: Point
+    coordinates:
+    - 51.0993
+    - 13.0959
+    - 10
+  depth: 10
+content_hash: 6290ce6d1b51a9a39688c1272c3e28f3867d88fc94159b9da41a3c0c8fbbb806
