@@ -1,0 +1,47 @@
+schema: 2
+id: 07ca7cd7a60051dcb66edb3f2fcde3e9
+source: USGS
+source_id: us6000uh77
+incident_type: Earthquake
+name: Earthquake M5.3 Tabiauan, Philippines 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sulu
+  locality: Tabiauan
+raw_fields:
+  mag: 5.3
+  place: 268 km SSE of Tabiauan, Philippines
+  time: 1796814438213
+  updated: 1796815109040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh77
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh77.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 6000uh77
+  ids: ',us6000uh77,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 69
+  dmin: 4.179
+  rms: 0.68
+  gap: 73
+  magType: mb
+  type: earthquake
+  title: M 5.3 - 268 km SSE of Tabiauan, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 122.9091
+    - 3.8238
+    - 544.101
+  depth: 544.101
+content_hash: 2959e6b6ef687ae7eac1d597d72d9e35f428475435d43105b6a3ed3f1d262813

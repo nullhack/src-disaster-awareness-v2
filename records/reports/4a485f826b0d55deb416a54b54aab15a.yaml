@@ -1,0 +1,47 @@
+schema: 2
+id: 4a485f826b0d55deb416a54b54aab15a
+source: USGS
+source_id: us6000uh5u
+incident_type: Earthquake
+name: Earthquake M4.6 Güiria, Trinidad and Tobago 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: TT
+  subdivision: Diego Martin
+  locality: Güiria
+raw_fields:
+  mag: 4.6
+  place: 42 km NNW of Güiria, Venezuela
+  time: 1796789040801
+  updated: 1796789771040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh5u
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh5u.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uh5u
+  ids: ',us6000uh5u,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 0.587
+  rms: 0.94
+  gap: 91
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 42 km NNW of Güiria, Venezuela
+  geometry:
+    type: Point
+    coordinates:
+    - -62.3746
+    - 10.954
+    - 108.496
+  depth: 108.496
+content_hash: ffddf111f08f99f2494123a870e18e1ead9eb24dc2b6a053258cda55e2b1ca36

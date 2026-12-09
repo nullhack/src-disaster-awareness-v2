@@ -1,0 +1,47 @@
+schema: 2
+id: 464835866f655ec299113d2d092350c4
+source: USGS
+source_id: us6000uh6v
+incident_type: Earthquake
+name: Earthquake M5.1 Lae, Papua New Guinea 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Morobe
+  locality: Lae
+raw_fields:
+  mag: 5.1
+  place: 25 km SSW of Lae, Papua New Guinea
+  time: 1796807334566
+  updated: 1796808458040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6v
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh6v.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 6000uh6v
+  ids: ',us6000uh6v,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 60
+  dmin: 2.473
+  rms: 1.24
+  gap: 68
+  magType: mww
+  type: earthquake
+  title: M 5.1 - 25 km SSW of Lae, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 146.9016
+    - -6.9292
+    - 24.326
+  depth: 24.326
+content_hash: 3773ce63e307ff5f65c62461557d6b546e7e97b88a3dca1c6c8dc620f563d0db

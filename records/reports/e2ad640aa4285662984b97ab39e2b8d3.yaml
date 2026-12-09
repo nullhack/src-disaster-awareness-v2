@@ -1,0 +1,47 @@
+schema: 2
+id: e2ad640aa4285662984b97ab39e2b8d3
+source: USGS
+source_id: us6000uh70
+incident_type: Earthquake
+name: Earthquake M4.6 Tual, Indonesia 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku
+  locality: Tual
+raw_fields:
+  mag: 4.6
+  place: 154 km WSW of Tual, Indonesia
+  time: 1796810095331
+  updated: 1796813397040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh70
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh70.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uh70
+  ids: ',us6000uh70,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 6.736
+  rms: 0.44
+  gap: 134
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 154 km WSW of Tual, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 131.4254
+    - -6.0713
+    - 35
+  depth: 35
+content_hash: 59fb7b374631566063b6de9bf950ff607b72cbfcc862c3899daa8d7721376dc5
