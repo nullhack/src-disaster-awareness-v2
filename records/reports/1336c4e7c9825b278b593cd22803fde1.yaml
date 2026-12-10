@@ -1,0 +1,47 @@
+schema: 2
+id: 1336c4e7c9825b278b593cd22803fde1
+source: USGS
+source_id: us6000uh7x
+incident_type: Earthquake
+name: Earthquake M5.9 western Indian-Antarctic Ridge, India 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: '2026-12-10T03:00:32Z'
+places:
+- country_code: IN
+  subdivision: ''
+  locality: western Indian-Antarctic Ridge
+raw_fields:
+  mag: 5.9
+  place: western Indian-Antarctic Ridge
+  time: 1796827745132
+  updated: 1796835354615
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh7x
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh7x.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 536
+  net: us
+  code: 6000uh7x
+  ids: ',us6000uh7x,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 56
+  dmin: 16.655
+  rms: 0.71
+  gap: 62
+  magType: mww
+  type: earthquake
+  title: M 5.9 - western Indian-Antarctic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 123.7123
+    - -48.8764
+    - 10
+  depth: 10
+content_hash: b13ca6297663d802d0240cfeb40b67f6f1401d401f11f60f845207495dd0ccaa

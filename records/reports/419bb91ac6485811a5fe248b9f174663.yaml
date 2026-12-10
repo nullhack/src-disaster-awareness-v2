@@ -1,0 +1,47 @@
+schema: 2
+id: 419bb91ac6485811a5fe248b9f174663
+source: USGS
+source_id: us6000uhc0
+incident_type: Earthquake
+name: Earthquake M4.6 Lakatoro, Vanuatu 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Malampa
+  locality: Lakatoro
+raw_fields:
+  mag: 4.6
+  place: 80 km SSW of Lakatoro, Vanuatu
+  time: 1796847672165
+  updated: 1796852815040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhc0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhc0.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uhc0
+  ids: ',us6000uhc0,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 4.608
+  rms: 0.69
+  gap: 223
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 80 km SSW of Lakatoro, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 167.0577
+    - -16.7422
+    - 10
+  depth: 10
+content_hash: 804616eca6886ca59d1b968300798cdeea87d593ef3b70d050320bee7740e1c6

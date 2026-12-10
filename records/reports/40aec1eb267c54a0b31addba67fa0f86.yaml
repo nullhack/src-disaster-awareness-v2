@@ -1,0 +1,47 @@
+schema: 2
+id: 40aec1eb267c54a0b31addba67fa0f86
+source: USGS
+source_id: us6000uhau
+incident_type: Earthquake
+name: Earthquake M4.6 Phek, Myanmar 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: MM
+  subdivision: Sagaing
+  locality: Phek
+raw_fields:
+  mag: 4.6
+  place: 79 km SE of Phek, India
+  time: 1796837520651
+  updated: 1796842674040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhau
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhau.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uhau
+  ids: ',us6000uhau,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 77
+  dmin: 3.98
+  rms: 0.56
+  gap: 37
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 79 km SE of Phek, India
+  geometry:
+    type: Point
+    coordinates:
+    - 95.0957
+    - 25.2015
+    - 106.585
+  depth: 106.585
+content_hash: a790051e5d380d8bb46a81633e9a131471676f0c310bbd96f2901138ea099025

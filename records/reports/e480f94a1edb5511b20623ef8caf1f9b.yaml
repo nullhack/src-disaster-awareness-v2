@@ -1,0 +1,47 @@
+schema: 2
+id: e480f94a1edb5511b20623ef8caf1f9b
+source: USGS
+source_id: us6000udac
+incident_type: Earthquake
+name: Earthquake M4.5 Metahāra, Ethiopia 2026-11-17
+report_date: '2026-11-17'
+news_searched_at: ''
+places:
+- country_code: ET
+  subdivision: Oromia
+  locality: Metahāra
+raw_fields:
+  mag: 4.5
+  place: 23 km S of Metahāra, Ethiopia
+  time: 1794956678472
+  updated: 1796861335040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udac
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udac.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udac
+  ids: ',us6000udac,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 23
+  dmin: 4.026
+  rms: 0.76
+  gap: 111
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 23 km S of Metahāra, Ethiopia
+  geometry:
+    type: Point
+    coordinates:
+    - 39.9374
+    - 8.6841
+    - 10
+  depth: 10
+content_hash: cedc252dcd6b949a8328ad789082ade4072e73d670d765b77e1dedf1b4b83e3e

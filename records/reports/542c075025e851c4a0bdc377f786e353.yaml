@@ -1,0 +1,47 @@
+schema: 2
+id: 542c075025e851c4a0bdc377f786e353
+source: USGS
+source_id: us6000uhb3
+incident_type: Earthquake
+name: Earthquake M5.0 Trenggalek, Indonesia 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Yogyakarta
+  locality: Trenggalek
+raw_fields:
+  mag: 5
+  place: 61 km SSW of Trenggalek, Indonesia
+  time: 1796839283179
+  updated: 1796840537040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb3
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhb3.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000uhb3
+  ids: ',us6000uhb3,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 91
+  dmin: 6.019
+  rms: 0.71
+  gap: 66
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 61 km SSW of Trenggalek, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 111.4983
+    - -8.5909
+    - 64.449
+  depth: 64.449
+content_hash: 4e42b091ca4a2ea9198bfc31a11585004b9a7acc38d18c5e9871b1bb2b48bc28

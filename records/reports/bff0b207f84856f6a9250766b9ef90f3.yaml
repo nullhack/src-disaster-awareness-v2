@@ -1,0 +1,47 @@
+schema: 2
+id: bff0b207f84856f6a9250766b9ef90f3
+source: USGS
+source_id: us6000uhaa
+incident_type: Earthquake
+name: Earthquake M4.5 the Loyalty Islands, Vanuatu 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Taféa
+  locality: the Loyalty Islands
+raw_fields:
+  mag: 4.5
+  place: southeast of the Loyalty Islands
+  time: 1796834846248
+  updated: 1796840987040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhaa
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhaa.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uhaa
+  ids: ',us6000uhaa,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 3.362
+  rms: 0.85
+  gap: 123
+  magType: mb
+  type: earthquake
+  title: M 4.5 - southeast of the Loyalty Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 171.0758
+    - -22.3683
+    - 86.874
+  depth: 86.874
+content_hash: 9661c3b8499898f2df539d46eed8f11c7885a2a8cf91c623630c60866215a596

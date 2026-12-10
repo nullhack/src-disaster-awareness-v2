@@ -1,0 +1,47 @@
+schema: 2
+id: e5465253cc825c0c9346f03316b5e2c0
+source: USGS
+source_id: us6000uhdh
+incident_type: Earthquake
+name: Earthquake M5.0 Kermadec Islands, New Zealand 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: NZ
+  subdivision: ''
+  locality: Kermadec Islands
+raw_fields:
+  mag: 5
+  place: Kermadec Islands, New Zealand
+  time: 1796859949493
+  updated: 1796861182040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhdh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 6000uhdh
+  ids: ',us6000uhdh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 1.024
+  rms: 1.1
+  gap: 137
+  magType: mb
+  type: earthquake
+  title: M 5.0 - Kermadec Islands, New Zealand
+  geometry:
+    type: Point
+    coordinates:
+    - -177.4924
+    - -30.1991
+    - 10
+  depth: 10
+content_hash: 95a3a44fcb8622d38a35eadd0dd3d62cf5e273d82864c0fe30871ea033a5c5a2

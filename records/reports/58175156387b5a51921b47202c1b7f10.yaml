@@ -1,0 +1,47 @@
+schema: 2
+id: 58175156387b5a51921b47202c1b7f10
+source: USGS
+source_id: us6000uhdn
+incident_type: Earthquake
+name: Earthquake M4.5 Kíssamos, Greece 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Kríti
+  locality: Kíssamos
+raw_fields:
+  mag: 4.5
+  place: 12 km SE of Kíssamos, Greece
+  time: 1796861843110
+  updated: 1796862991040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhdn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhdn.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uhdn
+  ids: ',us6000uhdn,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 39
+  dmin: 0.945
+  rms: 1.24
+  gap: 132
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 12 km SE of Kíssamos, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 23.7425
+    - 35.4048
+    - 10
+  depth: 10
+content_hash: e0bb6521c1f72aa7ee31bc7bdbc8b604f87052fc6bd5005d11c2040c6ac45d79

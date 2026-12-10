@@ -1,0 +1,47 @@
+schema: 2
+id: a64f78524fab50efa1587637d3c1f728
+source: USGS
+source_id: us6000uhb2
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Rat Islands, Aleutian Islands, Alaska
+  time: 1796839016409
+  updated: 1796850747250
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhb2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhb2.geojson
+  felt: null
+  cdi: null
+  mmi: 3.131
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uhb2
+  ids: ',aka2026yjbkgx,us6000uhb2,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 109
+  dmin: 1.078
+  rms: 0.72
+  gap: 87
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Rat Islands, Aleutian Islands, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 177.0245
+    - 51.4695
+    - 16.998
+  depth: 16.998
+content_hash: 3856c9a2be2a592a19cd9d56d10d8ef38dc67fe599f60e5d12119833c257a7dd

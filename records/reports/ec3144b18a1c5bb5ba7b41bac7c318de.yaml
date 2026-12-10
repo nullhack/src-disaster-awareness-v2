@@ -1,0 +1,47 @@
+schema: 2
+id: ec3144b18a1c5bb5ba7b41bac7c318de
+source: USGS
+source_id: us6000uh78
+incident_type: Earthquake
+name: Earthquake M4.5 Murghob, Tajikistan 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: TJ
+  subdivision: Kŭhistoni Badakhshon
+  locality: Murghob
+raw_fields:
+  mag: 4.5
+  place: 121 km ENE of Murghob, Tajikistan
+  time: 1796814611067
+  updated: 1796825022040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh78
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh78.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uh78
+  ids: ',us6000uh78,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 40
+  dmin: 2.227
+  rms: 0.83
+  gap: 74
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 121 km ENE of Murghob, Tajikistan
+  geometry:
+    type: Point
+    coordinates:
+    - 75.3141
+    - 38.4422
+    - 144.987
+  depth: 144.987
+content_hash: cc48352df4b5082dcf87d3bb117b3f9bb19467f08c061e17f38a9eb4a60db28e
