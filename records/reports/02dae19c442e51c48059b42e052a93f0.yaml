@@ -1,0 +1,65 @@
+schema: 2
+id: 02dae19c442e51c48059b42e052a93f0
+source: GDACS
+source_id: '1582102'
+incident_type: Earthquake
+name: Earthquake M4.5 Russia 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:10km) in Russia 11/12/2026 01:44 UTC, No people affected in 100km.
+  description: On 12/11/2026 1:44:32 AM, an earthquake occurred in Russia potentially affecting No people affected in 100km. The earthquake had Magnitude 4.5M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751917_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582102
+  pubDate: Fri, 11 Dec 2026 02:46:23 GMT
+  dateadded: Fri, 11 Dec 2026 02:46:23 GMT
+  datemodified: Fri, 11 Dec 2026 02:46:23 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 11 Dec 2026 01:44:32 GMT
+  todate: Fri, 11 Dec 2026 01:44:32 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582102
+  guid_isPermaLink: 'false'
+  geo_lat: 46.2334
+  geo_long: 153.2088
+  bbox: 149.2088 157.2088 42.2334 50.2334
+  point: 46.2334 153.2088
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582102/cap_1582102.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582102'
+  episodeid: '1751917'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:10km
+  severity_unit: M
+  severity_value: '4.5'
+  population: Few people affected in MMI -
+  population_unit: in MMI -
+  population_value: '37'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: cf6756c30a246a7e179d56589fc83ce64b6115e3c86cc78e6e5184cec7da10c7

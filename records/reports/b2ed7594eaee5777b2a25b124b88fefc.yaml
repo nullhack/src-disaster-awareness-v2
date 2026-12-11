@@ -1,0 +1,47 @@
+schema: 2
+id: b2ed7594eaee5777b2a25b124b88fefc
+source: USGS
+source_id: us6000uh6e
+incident_type: Earthquake
+name: Earthquake M4.5 Mugur-Aksy, Mongolia 2026-12-09
+report_date: '2026-12-09'
+news_searched_at: ''
+places:
+- country_code: MN
+  subdivision: Uvs
+  locality: Mugur-Aksy
+raw_fields:
+  mag: 4.5
+  place: 11 km E of Mugur-Aksy, Russia
+  time: 1796800108612
+  updated: 1796895784040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh6e
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh6e.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uh6e
+  ids: ',us6000uh6e,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 44
+  dmin: 4.768
+  rms: 1.08
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 11 km E of Mugur-Aksy, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 90.6033
+    - 50.3629
+    - 10
+  depth: 10
+content_hash: 902448735e6f5011304c2642fff9ec6fc5703bebb4972b411cd0679e192cc208

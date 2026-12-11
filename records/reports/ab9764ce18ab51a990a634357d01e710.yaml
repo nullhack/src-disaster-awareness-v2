@@ -1,0 +1,47 @@
+schema: 2
+id: ab9764ce18ab51a990a634357d01e710
+source: USGS
+source_id: us6000udh2
+incident_type: Earthquake
+name: Earthquake M4.5 Isangel, Vanuatu 2026-11-18
+report_date: '2026-11-18'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Taféa
+  locality: Isangel
+raw_fields:
+  mag: 4.5
+  place: 60 km N of Isangel, Vanuatu
+  time: 1795034466167
+  updated: 1796944313040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udh2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udh2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udh2
+  ids: ',us6000udh2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 66
+  dmin: 3.994
+  rms: 0.92
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 60 km N of Isangel, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 169.3109
+    - -19.0001
+    - 200.086
+  depth: 200.086
+content_hash: 100c7ee4189af707df76a6b7ee597c1dce89bb5e4690712eb71ee0e6a617c523

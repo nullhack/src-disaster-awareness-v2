@@ -1,0 +1,47 @@
+schema: 2
+id: 2624d6bb076d5139a07650459f0b074f
+source: USGS
+source_id: aka2026yltogv
+incident_type: Earthquake
+name: Earthquake M5.2 Minto, United States 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: Alaska
+  locality: Minto
+raw_fields:
+  mag: 5.2
+  place: 8 km NNW of Minto, Alaska
+  time: 1796965244616
+  updated: 1796968151603
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026yltogv.geojson
+  felt: 1119
+  cdi: 5.4
+  mmi: 5.46
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 956
+  net: ak
+  code: a2026yltogv
+  ids: ',aka2026yltogv,us7000u5j2,'
+  sources: ',ak,us,'
+  types: ',dyfi,event-sequence,ground-failure,losspager,moment-tensor,oaf,origin,phase-data,shakemap,'
+  nst: 195
+  dmin: 0.1
+  rms: 1.9
+  gap: 30
+  magType: ml
+  type: earthquake
+  title: M 5.2 - 8 km NNW of Minto, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -149.4
+    - 65.228
+    - 5
+  depth: 5
+content_hash: 135ecf25e1d0503267317ce5b0473e0fefafc7d260cd526c30b4b5a83ce23e24

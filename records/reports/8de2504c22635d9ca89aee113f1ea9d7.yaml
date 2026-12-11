@@ -1,0 +1,65 @@
+schema: 2
+id: 8de2504c22635d9ca89aee113f1ea9d7
+source: GDACS
+source_id: '1582008'
+incident_type: Earthquake
+name: Earthquake M4.7 China 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.7M, Depth:10km) in China 10/12/2026 18:01 UTC, No people affected in 100km.
+  description: On 12/10/2026 6:01:12 PM, an earthquake occurred in China potentially affecting No people affected in 100km. The earthquake had Magnitude 4.7M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751819_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582008
+  pubDate: Thu, 10 Dec 2026 18:25:31 GMT
+  dateadded: Thu, 10 Dec 2026 18:25:31 GMT
+  datemodified: Thu, 10 Dec 2026 18:43:49 GMT
+  iscurrent: 'true'
+  fromdate: Thu, 10 Dec 2026 18:01:12 GMT
+  todate: Thu, 10 Dec 2026 18:01:12 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582008
+  guid_isPermaLink: 'false'
+  geo_lat: 33.8244
+  geo_long: 82.4206
+  bbox: 78.4206 86.4206 29.8244 37.8244
+  point: 33.8244 82.4206
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582008/cap_1582008.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582008'
+  episodeid: '1751819'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.7M, Depth:10km
+  severity_unit: M
+  severity_value: '4.7'
+  population: Few people affected in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '778'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: CHN
+  country: China
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 4a99657d152b48bbcefe403a9bd7b9eaa61aedfcbcc16b0eb9214fe353f4c3e8

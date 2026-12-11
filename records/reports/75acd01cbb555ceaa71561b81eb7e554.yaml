@@ -1,0 +1,65 @@
+schema: 2
+id: 75acd01cbb555ceaa71561b81eb7e554
+source: GDACS
+source_id: '1582120'
+incident_type: Earthquake
+name: Earthquake M5.2 Alaska, United States 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: Alaska
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.2M, Depth:5km) in United States 11/12/2026 05:00 UTC, 7 thousand in MMI>=IV.
+  description: On 12/11/2026 5:00:44 AM, an earthquake occurred in United States potentially affecting 7 thousand in MMI>=IV. The earthquake had Magnitude 5.2M, Depth:5km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751943_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582120
+  pubDate: Fri, 11 Dec 2026 05:02:02 GMT
+  dateadded: Fri, 11 Dec 2026 05:02:02 GMT
+  datemodified: Fri, 11 Dec 2026 05:34:05 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 11 Dec 2026 05:00:44 GMT
+  todate: Fri, 11 Dec 2026 05:00:44 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582120
+  guid_isPermaLink: 'false'
+  geo_lat: 65.224
+  geo_long: -149.418
+  bbox: -153.418 -145.418 61.224 69.224
+  point: 65.224 -149.418
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582120/cap_1582120.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582120'
+  episodeid: '1751943'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.2M, Depth:5km
+  severity_unit: M
+  severity_value: '5.2'
+  population: 7 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '6827'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: USA
+  country: United States
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 259be54898e2c3412ae8eaba103fdddc6cced42996d2cb67537d4548633dc0c6

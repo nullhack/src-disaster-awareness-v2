@@ -1,0 +1,47 @@
+schema: 2
+id: 96ea754938a757a4b7fc68463c51aaf0
+source: USGS
+source_id: us7000u5i7
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: Kuril Islands
+  time: 1796953472297
+  updated: 1796956988040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5i7.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5i7
+  ids: ',us7000u5i7,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 48
+  dmin: 7.471
+  rms: 0.64
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 4.5 - Kuril Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 153.2088
+    - 46.2334
+    - 10
+  depth: 10
+content_hash: c75c416882133fa2861808be7576110f9a86ce87afc316435f3e7bfded62f2fc

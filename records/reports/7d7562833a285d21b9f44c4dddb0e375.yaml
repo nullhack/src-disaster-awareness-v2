@@ -1,0 +1,65 @@
+schema: 2
+id: 7d7562833a285d21b9f44c4dddb0e375
+source: GDACS
+source_id: '1581973'
+incident_type: Earthquake
+name: Earthquake M4.9 Morona Santiago, Peru 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Morona Santiago
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.9M, Depth:10km) in Peru 10/12/2026 13:16 UTC, 60 thousand in 100km.
+  description: On 12/10/2026 1:16:31 PM, an earthquake occurred in Peru potentially affecting 60 thousand in 100km. The earthquake had Magnitude 4.9M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1751787_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1581973
+  pubDate: Thu, 10 Dec 2026 14:17:44 GMT
+  dateadded: Thu, 10 Dec 2026 14:17:44 GMT
+  datemodified: Thu, 10 Dec 2026 14:17:44 GMT
+  iscurrent: 'true'
+  fromdate: Thu, 10 Dec 2026 13:16:31 GMT
+  todate: Thu, 10 Dec 2026 13:16:31 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1581973
+  guid_isPermaLink: 'false'
+  geo_lat: -3.3682
+  geo_long: -77.5909
+  bbox: -81.5909 -73.5909 -7.3682 0.6318
+  point: -3.3682 -77.5909
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1581973/cap_1581973.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1581973'
+  episodeid: '1751787'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.9M, Depth:10km
+  severity_unit: M
+  severity_value: '4.9'
+  population: Few people affected in MMI>=V
+  population_unit: in MMI>=V
+  population_value: '504'
+  vulnerability: ''
+  vulnerability_value: '1.78228028098837'
+  iso3: PER
+  country: Peru
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: c1737d55a94a0fdaea2acd30a2a85d2777b15850c1b7d228732053387bfbd78b

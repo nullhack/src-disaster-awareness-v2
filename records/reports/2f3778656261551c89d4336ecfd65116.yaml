@@ -1,0 +1,47 @@
+schema: 2
+id: 2f3778656261551c89d4336ecfd65116
+source: USGS
+source_id: us6000udpv
+incident_type: Earthquake
+name: Earthquake M4.5 ‘Ohonua, Tonga 2026-11-19
+report_date: '2026-11-19'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: '''Eua'
+  locality: ‘Ohonua
+raw_fields:
+  mag: 4.5
+  place: 177 km SSE of ‘Ohonua, Tonga
+  time: 1795127272862
+  updated: 1796961893040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udpv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udpv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udpv
+  ids: ',us6000udpv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 5.752
+  rms: 1.13
+  gap: 124
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 177 km SSE of ‘Ohonua, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -174.5516
+    - -22.8962
+    - 10
+  depth: 10
+content_hash: 9975c4f998489bca2b5406f38bb319220e592d5e8c69eb31cd6a9bce2e69475c

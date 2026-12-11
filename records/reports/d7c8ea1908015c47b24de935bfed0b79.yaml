@@ -1,0 +1,47 @@
+schema: 2
+id: d7c8ea1908015c47b24de935bfed0b79
+source: USGS
+source_id: us7000txz8
+incident_type: Earthquake
+name: Earthquake M4.5 Tournavista, Peru 2026-11-13
+report_date: '2026-11-13'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Ucayali
+  locality: Tournavista
+raw_fields:
+  mag: 4.5
+  place: 45 km ESE of Tournavista, Peru
+  time: 1794565925906
+  updated: 1796899958040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000txz8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000txz8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000txz8
+  ids: ',us7000txz8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 3.765
+  rms: 0.47
+  gap: 93
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 45 km ESE of Tournavista, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -74.3397
+    - -9.1192
+    - 137.666
+  depth: 137.666
+content_hash: c27d60fb90cf6065fdb39135f909a466506909f099a93a89aa6347828e19d27d

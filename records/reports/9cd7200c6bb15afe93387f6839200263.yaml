@@ -1,0 +1,47 @@
+schema: 2
+id: 9cd7200c6bb15afe93387f6839200263
+source: USGS
+source_id: us6000udgz
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-11-18
+report_date: '2026-11-18'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: Carlsberg Ridge
+  time: 1795030419954
+  updated: 1796941285040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udgz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udgz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000udgz
+  ids: ',us6000udgz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 6.138
+  rms: 0.47
+  gap: 86
+  magType: mb
+  type: earthquake
+  title: M 4.7 - Carlsberg Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 66.9612
+    - 1.636
+    - 10
+  depth: 10
+content_hash: 4191fa1683147c14be580ec64911beda5e007c6c76f9a3648ebf9f367a472005

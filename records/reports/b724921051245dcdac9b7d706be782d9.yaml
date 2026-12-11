@@ -1,0 +1,47 @@
+schema: 2
+id: b724921051245dcdac9b7d706be782d9
+source: USGS
+source_id: us6000udya
+incident_type: Earthquake
+name: Earthquake M4.5 Pariaman, Indonesia 2026-11-22
+report_date: '2026-11-22'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Sumatera Barat
+  locality: Pariaman
+raw_fields:
+  mag: 4.5
+  place: 144 km W of Pariaman, Indonesia
+  time: 1795317863473
+  updated: 1796871592040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udya
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udya.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udya
+  ids: ',us6000udya,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 3.429
+  rms: 1.06
+  gap: 156
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 144 km W of Pariaman, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 98.8322
+    - -0.756
+    - 27.92
+  depth: 27.92
+content_hash: 908522e77d2e55813786e9540d1bd3de6be5fdaa9b4e9a35dc881991fd3ac04d

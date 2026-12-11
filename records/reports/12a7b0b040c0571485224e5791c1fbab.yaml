@@ -1,0 +1,47 @@
+schema: 2
+id: 12a7b0b040c0571485224e5791c1fbab
+source: USGS
+source_id: us6000uhet
+incident_type: Earthquake
+name: Earthquake M4.9 Port-Olry, Vanuatu 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Torba
+  locality: Port-Olry
+raw_fields:
+  mag: 4.9
+  place: 227 km NW of Port-Olry, Vanuatu
+  time: 1796879388093
+  updated: 1796881129040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhet
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhet.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 6000uhet
+  ids: ',us6000uhet,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 6.77
+  rms: 1.08
+  gap: 114
+  magType: mww
+  type: earthquake
+  title: M 4.9 - 227 km NW of Port-Olry, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 165.3717
+    - -13.8232
+    - 10
+  depth: 10
+content_hash: 80fc0c11e2c17b33361a630cbd7cc9b3409dfa288884f7cb47e0dfbc64d91a20

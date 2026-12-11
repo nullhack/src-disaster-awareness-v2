@@ -1,0 +1,47 @@
+schema: 2
+id: 09847493d11b58a99d1a49664ea32076
+source: USGS
+source_id: us6000udge
+incident_type: Earthquake
+name: Earthquake M4.5 Labuan Bajo, Indonesia 2026-11-18
+report_date: '2026-11-18'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Timur
+  locality: Labuan Bajo
+raw_fields:
+  mag: 4.5
+  place: 43 km NE of Labuan Bajo, Indonesia
+  time: 1794978919444
+  updated: 1796911110040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udge
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udge.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udge
+  ids: ',us6000udge,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 3.22
+  rms: 1.23
+  gap: 158
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 43 km NE of Labuan Bajo, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 120.1724
+    - -8.2279
+    - 10
+  depth: 10
+content_hash: 476d0566ef8b8e2b78e58c15c3c38dc2c9b15572e1ee9556cc64bb9624f575bd

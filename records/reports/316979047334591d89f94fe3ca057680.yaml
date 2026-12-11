@@ -1,0 +1,47 @@
+schema: 2
+id: 316979047334591d89f94fe3ca057680
+source: USGS
+source_id: us6000ucaa
+incident_type: Earthquake
+name: Earthquake M4.5 Bitung, Indonesia 2026-11-12
+report_date: '2026-11-12'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku Utara
+  locality: Bitung
+raw_fields:
+  mag: 4.5
+  place: 119 km ESE of Bitung, Indonesia
+  time: 1794472119562
+  updated: 1796888150040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucaa
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ucaa.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ucaa
+  ids: ',us6000ucaa,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 18.853
+  rms: 1.12
+  gap: 139
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 119 km ESE of Bitung, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 126.0362
+    - 0.8709
+    - 45.889
+  depth: 45.889
+content_hash: ac3c784f328d3e39528d1c5031991cf3489ee6b58b3cb81126e5732482fe8363
