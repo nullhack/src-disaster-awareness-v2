@@ -1,0 +1,47 @@
+schema: 2
+id: 1fd6fcaaa0675efb834db1b7fe19d676
+source: USGS
+source_id: us7000u5je
+incident_type: Earthquake
+name: Earthquake M4.8 Shi Yomi, India 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: Arunāchal Pradesh
+  locality: Shi Yomi
+raw_fields:
+  mag: 4.8
+  place: 16 km ESE of Shi Yomi, India
+  time: 1796968014753
+  updated: 1796972673040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5je.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5je
+  ids: ',us7000u5je,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 3.222
+  rms: 0.81
+  gap: 114
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 16 km ESE of Shi Yomi, India
+  geometry:
+    type: Point
+    coordinates:
+    - 94.5294
+    - 28.4659
+    - 10
+  depth: 10
+content_hash: 513d41d8d7e838e3c28f795acc95a03f87bd67f7b27a3246f7afe96648c61001

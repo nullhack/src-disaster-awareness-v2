@@ -1,0 +1,47 @@
+schema: 2
+id: cfd1a17c601753d181e527ae3afec7d5
+source: USGS
+source_id: us7000u5k4
+incident_type: Earthquake
+name: Earthquake M4.8 Onagawa Chō, Japan 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Miyagi
+  locality: Onagawa Chō
+raw_fields:
+  mag: 4.8
+  place: 53 km E of Onagawa Chō, Japan
+  time: 1796974824492
+  updated: 1796979779040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5k4.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5k4
+  ids: ',us7000u5k4,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 48
+  dmin: 2.425
+  rms: 0.59
+  gap: 142
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 53 km E of Onagawa Chō, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 142.0541
+    - 38.4865
+    - 55.523
+  depth: 55.523
+content_hash: 22c144dff44332faeaebd23f245b0c77cfd9f51e47dd212fa95b204a49c466f2

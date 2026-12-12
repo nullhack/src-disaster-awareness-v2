@@ -1,0 +1,47 @@
+schema: 2
+id: 299f4623be58522e847f52970b90bce5
+source: USGS
+source_id: us6000uh9r
+incident_type: Earthquake
+name: Earthquake M4.5 Panguna, Papua New Guinea 2026-12-03
+report_date: '2026-12-03'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Bougainville
+  locality: Panguna
+raw_fields:
+  mag: 4.5
+  place: 65 km SW of Panguna, Papua New Guinea
+  time: 1796281810303
+  updated: 1796973737040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uh9r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uh9r.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uh9r
+  ids: ',us6000uh9r,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 29
+  dmin: 3.749
+  rms: 0.68
+  gap: 128
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 65 km SW of Panguna, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 155.0048
+    - -6.6643
+    - 33.211
+  depth: 33.211
+content_hash: c4f7cd55d6884bf68cd8dec6133334650a3f8f70cda0de9a0ba99d1151b4cc7f

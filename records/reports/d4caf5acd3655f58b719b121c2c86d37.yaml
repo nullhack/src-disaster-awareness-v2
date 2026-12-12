@@ -1,0 +1,47 @@
+schema: 2
+id: d4caf5acd3655f58b719b121c2c86d37
+source: USGS
+source_id: us7000u5ly
+incident_type: Earthquake
+name: Earthquake M5.0 Tomioka, Japan 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Miyagi
+  locality: Tomioka
+raw_fields:
+  mag: 5
+  place: 104 km E of Tomioka, Japan
+  time: 1797004409259
+  updated: 1797007327040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ly.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u5ly
+  ids: ',us7000u5ly,'
+  sources: ',us,'
+  types: ',moment-tensor,origin,phase-data,'
+  nst: 80
+  dmin: 3.262
+  rms: 0.59
+  gap: 89
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 104 km E of Tomioka, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 142.1856
+    - 37.2411
+    - 29.626
+  depth: 29.626
+content_hash: a2b8a1e0e510cf4f9666eb6136d58097ad19a0a9a0a51f6cd3c78cfb76288051

@@ -1,0 +1,47 @@
+schema: 2
+id: d6fceefb4a97506e815f3f9cf64be590
+source: USGS
+source_id: us7000u5p8
+incident_type: Earthquake
+name: Earthquake M4.7 Isangel, Vanuatu 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Taféa
+  locality: Isangel
+raw_fields:
+  mag: 4.7
+  place: 145 km S of Isangel, Vanuatu
+  time: 1797015734164
+  updated: 1797017895040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5p8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u5p8
+  ids: ',us7000u5p8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 2.41
+  rms: 1.18
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 145 km S of Isangel, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 169.231
+    - -20.8535
+    - 35
+  depth: 35
+content_hash: 1c876da519a1ecf0587aae33d1225b5426c96ea7e19ba088b3ac3b7e71ead00c

@@ -1,0 +1,47 @@
+schema: 2
+id: 8e5bb450f9595aada2a012c0fbcbe1fb
+source: USGS
+source_id: us7000u5lg
+incident_type: Earthquake
+name: Earthquake M5.1 Ocean 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.1
+  place: 238 km W of Adak, Alaska
+  time: 1796995200264
+  updated: 1797039009460
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5lg.geojson
+  felt: null
+  cdi: null
+  mmi: 6.337
+  alert: null
+  status: reviewed
+  tsunami: 1
+  sig: 400
+  net: us
+  code: 7000u5lg
+  ids: ',us7000u5lg,attpvudc,aka2026ymkfdh,'
+  sources: ',us,at,ak,'
+  types: ',event-sequence,impact-link,oaf,origin,phase-data,shakemap,'
+  nst: 66
+  dmin: 0.428
+  rms: 0.91
+  gap: 64
+  magType: mb
+  type: earthquake
+  title: M 5.1 - 238 km W of Adak, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 179.9356
+    - 51.6345
+    - 10
+  depth: 10
+content_hash: 8f722f72e44d7d94183e4c357eb813afd37ca22b30950d9ebc8258bc6f33faa3

@@ -1,0 +1,47 @@
+schema: 2
+id: 03431794c6db54c99c0bfda5cc2fcc25
+source: USGS
+source_id: us7000u5m4
+incident_type: Earthquake
+name: Earthquake M4.9 Sarangani, Philippines 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sarangani
+  locality: Sarangani
+raw_fields:
+  mag: 4.9
+  place: 120 km SSE of Sarangani, Philippines
+  time: 1797006295582
+  updated: 1797007267040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5m4.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u5m4
+  ids: ',us7000u5m4,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 92
+  dmin: 2.69
+  rms: 1.11
+  gap: 55
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 120 km SSE of Sarangani, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 125.8271
+    - 4.3731
+    - 88.826
+  depth: 88.826
+content_hash: 0232d8963d2403cc5470eb2d0798923c3355db0fabce4892812c35919e796cc1

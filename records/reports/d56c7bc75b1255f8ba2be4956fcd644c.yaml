@@ -1,0 +1,47 @@
+schema: 2
+id: d56c7bc75b1255f8ba2be4956fcd644c
+source: USGS
+source_id: us7000u5ld
+incident_type: Earthquake
+name: Earthquake M5.0 Mutsu, Japan 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Aomori
+  locality: Mutsu
+raw_fields:
+  mag: 5
+  place: 77 km ENE of Mutsu, Japan
+  time: 1796993902665
+  updated: 1797032268497
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ld.geojson
+  felt: 1
+  cdi: 3.4
+  mmi: 3.868
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u5ld
+  ids: ',us7000u5ld,aka2026ymjoxf,'
+  sources: ',us,ak,'
+  types: ',dyfi,origin,phase-data,shakemap,'
+  nst: 91
+  dmin: 0.936
+  rms: 0.83
+  gap: 104
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 77 km ENE of Mutsu, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 141.998
+    - 41.6642
+    - 88.951
+  depth: 88.951
+content_hash: e2f4ca5444c216f855e9c77a62d28aa8384ab5aa3c57b282e5a946e984faf7c5
