@@ -1,0 +1,47 @@
+schema: 2
+id: 66b460d3a3325d21b924522b848f0c8f
+source: USGS
+source_id: us7000u5wn
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: 131 km WSW of Nikolski, Alaska
+  time: 1797110549748
+  updated: 1797123002893
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5wn.geojson
+  felt: null
+  cdi: null
+  mmi: 3.65
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5wn
+  ids: ',aka2026yowijn,us7000u5wn,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 99
+  dmin: 1.205
+  rms: 0.78
+  gap: 122
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 131 km WSW of Nikolski, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -170.5318
+    - 52.339
+    - 48.68
+  depth: 48.68
+content_hash: 47ea97e1b221d79ea9ca609f888fa5910cfd3f4be0d5fec6ca94eaf00cb25df8

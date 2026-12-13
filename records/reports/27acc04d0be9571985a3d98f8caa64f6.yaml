@@ -1,0 +1,47 @@
+schema: 2
+id: 27acc04d0be9571985a3d98f8caa64f6
+source: USGS
+source_id: us7000u5xn
+incident_type: Earthquake
+name: Earthquake M4.9 Mendi, Papua New Guinea 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Southern Highlands
+  locality: Mendi
+raw_fields:
+  mag: 4.9
+  place: 28 km SSW of Mendi, Papua New Guinea
+  time: 1797126715884
+  updated: 1797129330040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xn.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u5xn
+  ids: ',us7000u5xn,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 33
+  dmin: 4.668
+  rms: 0.67
+  gap: 74
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 28 km SSW of Mendi, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 143.5522
+    - -6.381
+    - 10
+  depth: 10
+content_hash: 9aa74a24ec2794473ba3da11a03fa8fc26ec1a71b5556ec7092c501ef28aebce

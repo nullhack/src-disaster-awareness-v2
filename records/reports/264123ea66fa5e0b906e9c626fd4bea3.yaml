@@ -1,0 +1,47 @@
+schema: 2
+id: 264123ea66fa5e0b906e9c626fd4bea3
+source: USGS
+source_id: us7000u5x9
+incident_type: Earthquake
+name: Earthquake M4.5 Ollagüe, Chile 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Tarapacá
+  locality: Ollagüe
+raw_fields:
+  mag: 4.5
+  place: 36 km WNW of Ollagüe, Chile
+  time: 1797121945551
+  updated: 1797124425040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5x9.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5x9
+  ids: ',us7000u5x9,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 39
+  dmin: 0.834
+  rms: 1.01
+  gap: 52
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 36 km WNW of Ollagüe, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -68.6009
+    - -21.1518
+    - 138.385
+  depth: 138.385
+content_hash: c5acd54454170623f3891141e5e8239b5e9d356d0ebec8139e92089261b6c07a

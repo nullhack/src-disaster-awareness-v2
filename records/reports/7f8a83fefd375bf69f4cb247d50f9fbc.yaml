@@ -1,0 +1,47 @@
+schema: 2
+id: 7f8a83fefd375bf69f4cb247d50f9fbc
+source: USGS
+source_id: us7000u5wg
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: west of Macquarie Island
+  time: 1797094068492
+  updated: 1797106567040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5wg.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5wg
+  ids: ',us7000u5wg,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 16.151
+  rms: 0.64
+  gap: 127
+  magType: mb
+  type: earthquake
+  title: M 4.5 - west of Macquarie Island
+  geometry:
+    type: Point
+    coordinates:
+    - 148.7497
+    - -59.016
+    - 10
+  depth: 10
+content_hash: 035ef8c6c4307d88bac0c4c7ec79eb711f83d37f5b8be0b7427e84718469ee1c

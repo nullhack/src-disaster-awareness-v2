@@ -1,0 +1,47 @@
+schema: 2
+id: 579524c6c8b65460814f1b5443de4483
+source: USGS
+source_id: us7000u5xh
+incident_type: Earthquake
+name: Earthquake M5.0 Mariana Islands region, Northern Mariana Islands 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: MP
+  subdivision: ''
+  locality: Mariana Islands region
+raw_fields:
+  mag: 5
+  place: Mariana Islands region
+  time: 1797124554844
+  updated: 1797132366932
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u5xh
+  ids: ',us7000u5xh,'
+  sources: ',us,'
+  types: ',event-sequence,oaf,origin,phase-data,'
+  nst: 77
+  dmin: 14.828
+  rms: 0.8
+  gap: 83
+  magType: mb
+  type: earthquake
+  title: M 5.0 - Mariana Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 143.9904
+    - 21.783
+    - 150.117
+  depth: 150.117
+content_hash: 29147dd62c95b64a5b46e978b761d534f733d9ecd8033edecc98674fd0b07563

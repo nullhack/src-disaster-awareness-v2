@@ -1,0 +1,47 @@
+schema: 2
+id: 3ef13de5763c575fab01adabba83385b
+source: USGS
+source_id: us7000u5u2
+incident_type: Earthquake
+name: Earthquake M4.9 Bukid, Philippines 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sarangani
+  locality: Bukid
+raw_fields:
+  mag: 4.9
+  place: 12 km ESE of Bukid, Philippines
+  time: 1797067667617
+  updated: 1797068565040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5u2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u5u2
+  ids: ',us7000u5u2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 74
+  dmin: 1.546
+  rms: 0.82
+  gap: 49
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 12 km ESE of Bukid, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 125.4989
+    - 5.5154
+    - 207.319
+  depth: 207.319
+content_hash: 8527ef5a3379dff7b141273f6da6515bbbf7c027f6a8971077fdb445542d6e3a

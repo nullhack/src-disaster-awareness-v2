@@ -1,0 +1,65 @@
+schema: 2
+id: 7d1ab93aa1e45e23ad1e22c29ba4343e
+source: GDACS
+source_id: '1582300'
+incident_type: Earthquake
+name: Earthquake M4.8 Chiapas, Mexico 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Chiapas
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.8M, Depth:81.949km) in México 12/12/2026 07:59 UTC, 480 thousand in 100km.
+  description: On 12/12/2026 7:59:20 AM, an earthquake occurred in México potentially affecting 480 thousand in 100km. The earthquake had Magnitude 4.8M, Depth:81.949km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752132_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582300
+  pubDate: Sat, 12 Dec 2026 08:15:41 GMT
+  dateadded: Sat, 12 Dec 2026 08:15:41 GMT
+  datemodified: Sat, 12 Dec 2026 08:39:25 GMT
+  iscurrent: 'true'
+  fromdate: Sat, 12 Dec 2026 07:59:20 GMT
+  todate: Sat, 12 Dec 2026 07:59:20 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582300
+  guid_isPermaLink: 'false'
+  geo_lat: 15.835
+  geo_long: -94.057
+  bbox: -98.057 -90.057 11.835 19.835
+  point: 15.835 -94.057
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582300/cap_1582300.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582300'
+  episodeid: '1752132'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.8M, Depth:81.9km
+  severity_unit: M
+  severity_value: '4.8'
+  population: 130 thousand in MMI IV
+  population_unit: in MMI IV
+  population_value: '131156'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: MEX
+  country: México
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 559f4b272447983a5911b69a792c2ef156977bf26d05a5f09ce4dca60c2fab7c

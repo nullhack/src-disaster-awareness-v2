@@ -1,0 +1,47 @@
+schema: 2
+id: 1038bfb53fd75b31b9dc7b5693311bf1
+source: USGS
+source_id: us7000u5u9
+incident_type: Earthquake
+name: Earthquake M5.2 Mocímboa, Comoros 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: KM
+  subdivision: Grande Comore
+  locality: Mocímboa
+raw_fields:
+  mag: 5.2
+  place: 129 km ENE of Mocímboa, Mozambique
+  time: 1797074240823
+  updated: 1797075248040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5u9.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u5u9
+  ids: ',us7000u5u9,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 4.188
+  rms: 0.7
+  gap: 88
+  magType: mb
+  type: earthquake
+  title: M 5.2 - 129 km ENE of Mocímboa, Mozambique
+  geometry:
+    type: Point
+    coordinates:
+    - 41.4425
+    - -10.8544
+    - 10
+  depth: 10
+content_hash: 2273cf38d30d943d8098d343a8cd1f3334688ec193fa929a754a44313870fd59

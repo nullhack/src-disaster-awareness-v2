@@ -1,0 +1,47 @@
+schema: 2
+id: 59eb9ec7e7a75217aaac9e2fbcb72a99
+source: USGS
+source_id: us7000u5ta
+incident_type: Earthquake
+name: Earthquake M4.7 Severo-Vostotchnyi Bank, Azerbaijan 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: AZ
+  subdivision: Salyan
+  locality: Severo-Vostotchnyi Bank
+raw_fields:
+  mag: 4.7
+  place: 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan
+  time: 1797058884758
+  updated: 1797066610040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ta.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u5ta
+  ids: ',us7000u5ta,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 62
+  dmin: 0.227
+  rms: 0.81
+  gap: 97
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan
+  geometry:
+    type: Point
+    coordinates:
+    - 49.3624
+    - 39.5336
+    - 38.476
+  depth: 38.476
+content_hash: a11b57117af57e783a4fac283ce1942683136c190e1bc4059624af2c78de346e

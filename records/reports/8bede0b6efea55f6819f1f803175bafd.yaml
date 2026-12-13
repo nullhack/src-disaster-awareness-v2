@@ -1,0 +1,47 @@
+schema: 2
+id: 8bede0b6efea55f6819f1f803175bafd
+source: USGS
+source_id: us7000u5vj
+incident_type: Earthquake
+name: Earthquake M4.9 Houma, Tonga 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Ha'apai
+  locality: Houma
+raw_fields:
+  mag: 4.9
+  place: 196 km NNW of Houma, Tonga
+  time: 1797089722180
+  updated: 1797090635040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5vj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u5vj
+  ids: ',us7000u5vj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 58
+  dmin: 5.225
+  rms: 1.06
+  gap: 78
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 196 km NNW of Houma, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -176.2355
+    - -19.6296
+    - 272.081
+  depth: 272.081
+content_hash: 50802c65f7ea5da561314f7a42c77cc1cd2dc4d37e7b2b6f3d70b174be6049f9

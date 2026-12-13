@@ -1,0 +1,47 @@
+schema: 2
+id: 4209fc0df9cb592182d506c723f3ae5e
+source: USGS
+source_id: us7000u5uz
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: Reykjanes Ridge
+  time: 1797083060909
+  updated: 1797092042040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5uz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5uz
+  ids: ',us7000u5uz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 54
+  dmin: 7.435
+  rms: 0.82
+  gap: 86
+  magType: mww
+  type: earthquake
+  title: M 4.8 - Reykjanes Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -30.8914
+    - 58.8612
+    - 10
+  depth: 10
+content_hash: d6364075beea6bf7e48152b8a6727fcc4ac0b6ecaae9bbdf52c454b32d06a8a2

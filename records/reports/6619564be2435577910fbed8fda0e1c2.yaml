@@ -1,0 +1,47 @@
+schema: 2
+id: 6619564be2435577910fbed8fda0e1c2
+source: USGS
+source_id: us7000u5ws
+incident_type: Earthquake
+name: Earthquake M5.3 the Fiji Islands, Fiji 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: ''
+  locality: the Fiji Islands
+raw_fields:
+  mag: 5.3
+  place: south of the Fiji Islands
+  time: 1797112323000
+  updated: 1797113004040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ws.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 7000u5ws
+  ids: ',us7000u5ws,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 30
+  dmin: 4.409
+  rms: 0.91
+  gap: 94
+  magType: mb
+  type: earthquake
+  title: M 5.3 - south of the Fiji Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 179.7949
+    - -25.3125
+    - 513.848
+  depth: 513.848
+content_hash: 9ca6e4db1da671de89d55915519907ad5f1045b5c79d3b5749ffc0031d099ddd

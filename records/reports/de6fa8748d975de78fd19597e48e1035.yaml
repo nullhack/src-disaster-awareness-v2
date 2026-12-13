@@ -1,0 +1,47 @@
+schema: 2
+id: de6fa8748d975de78fd19597e48e1035
+source: USGS
+source_id: us7000u5th
+incident_type: Earthquake
+name: Earthquake M4.8 San Luqueño, Mexico 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Chiapas
+  locality: San Luqueño
+raw_fields:
+  mag: 4.8
+  place: 29 km SW of San Luqueño, Mexico
+  time: 1797062360916
+  updated: 1797063281040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5th.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5th
+  ids: ',us7000u5th,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 89
+  dmin: 1.899
+  rms: 1.02
+  gap: 129
+  magType: mww
+  type: earthquake
+  title: M 4.8 - 29 km SW of San Luqueño, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -94.057
+    - 15.835
+    - 81.949
+  depth: 81.949
+content_hash: 1711c4283971070cae47fdf7efc1aa07faf717fab9c5a0f4824eb378a5f0fc8f
