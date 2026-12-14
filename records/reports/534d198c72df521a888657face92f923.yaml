@@ -1,0 +1,47 @@
+schema: 2
+id: 534d198c72df521a888657face92f923
+source: USGS
+source_id: us7000u60k
+incident_type: Earthquake
+name: Earthquake M4.7 Malfa, Italy 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: IT
+  subdivision: Messina
+  locality: Malfa
+raw_fields:
+  mag: 4.7
+  place: 43 km NNW of Malfa, Italy
+  time: 1797168432235
+  updated: 1797169166040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u60k
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u60k.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u60k
+  ids: ',us7000u60k,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 60
+  dmin: 1.439
+  rms: 0.94
+  gap: 89
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 43 km NNW of Malfa, Italy
+  geometry:
+    type: Point
+    coordinates:
+    - 14.5833
+    - 38.9154
+    - 299.118
+  depth: 299.118
+content_hash: a0ed2a4a16d507967ee325a7eef9f146b4cb9d95cf37360e7d0cc89ff2917c93

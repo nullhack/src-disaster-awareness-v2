@@ -1,0 +1,47 @@
+schema: 2
+id: e46e581fd7cf502690145aaf5d9edf83
+source: USGS
+source_id: us7000u5ln
+incident_type: Earthquake
+name: Earthquake M4.6 Challapata, Bolivia 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: BO
+  subdivision: Oruro
+  locality: Challapata
+raw_fields:
+  mag: 4.6
+  place: 93 km WSW of Challapata, Bolivia
+  time: 1796999996004
+  updated: 1797195367040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ln
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5ln.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u5ln
+  ids: ',us7000u5ln,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 1.74
+  rms: 1.29
+  gap: 80
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 93 km WSW of Challapata, Bolivia
+  geometry:
+    type: Point
+    coordinates:
+    - -67.6071
+    - -19.1848
+    - 208.337
+  depth: 208.337
+content_hash: b9adf4aef787403a761b52ed1d17efa0f567274b1551ee1c0b818131000006e3

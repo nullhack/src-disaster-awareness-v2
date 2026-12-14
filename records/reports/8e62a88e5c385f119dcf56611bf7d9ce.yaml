@@ -1,0 +1,47 @@
+schema: 2
+id: 8e62a88e5c385f119dcf56611bf7d9ce
+source: USGS
+source_id: us7000u61x
+incident_type: Earthquake
+name: Earthquake M4.6 Bagacay, Philippines 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sorsogon
+  locality: Bagacay
+raw_fields:
+  mag: 4.6
+  place: 21 km ENE of Bagacay, Philippines
+  time: 1797199417115
+  updated: 1797204817040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61x
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61x.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u61x
+  ids: ',us7000u61x,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 39
+  dmin: 6.059
+  rms: 0.82
+  gap: 118
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 21 km ENE of Bagacay, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 124.3263
+    - 13.0392
+    - 85.829
+  depth: 85.829
+content_hash: 8c62e9b2883db97aaff1b044f70899679470a7b9d3668f49e99dd87b1990ed5e

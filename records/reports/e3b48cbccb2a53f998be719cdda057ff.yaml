@@ -1,0 +1,47 @@
+schema: 2
+id: e3b48cbccb2a53f998be719cdda057ff
+source: USGS
+source_id: us7000u611
+incident_type: Earthquake
+name: Earthquake M4.7 Ōtsuchi, Japan 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Iwate
+  locality: Ōtsuchi
+raw_fields:
+  mag: 4.7
+  place: 19 km WNW of Ōtsuchi, Japan
+  time: 1797180835190
+  updated: 1797182433040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u611
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u611.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u611
+  ids: ',us7000u611,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 52
+  dmin: 1.419
+  rms: 0.84
+  gap: 134
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 19 km WNW of Ōtsuchi, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 141.7133
+    - 39.4607
+    - 66.052
+  depth: 66.052
+content_hash: 82d053ba339f27a8490bc1e424eec476ff381e0b4ce1437878a268400a56b9f8

@@ -1,0 +1,47 @@
+schema: 2
+id: d3d5af4dc8425c6493c3b61535f5afb0
+source: USGS
+source_id: us7000u609
+incident_type: Earthquake
+name: Earthquake M4.6 Ovalle, Chile 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Coquimbo
+  locality: Ovalle
+raw_fields:
+  mag: 4.6
+  place: 24 km WSW of Ovalle, Chile
+  time: 1797165671745
+  updated: 1797166455040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u609
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u609.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u609
+  ids: ',us7000u609,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 0.168
+  rms: 0.94
+  gap: 83
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 24 km WSW of Ovalle, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -71.4399
+    - -30.6675
+    - 58.105
+  depth: 58.105
+content_hash: e5250684ada55ba728413291fca0cef3e0b7700b1f3533f58fbff87353e22301

@@ -1,0 +1,47 @@
+schema: 2
+id: 61ca1d6727fe5e0a8eb88542ef313571
+source: USGS
+source_id: us7000u5yi
+incident_type: Earthquake
+name: Earthquake M4.5 Amahai, Indonesia 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku
+  locality: Amahai
+raw_fields:
+  mag: 4.5
+  place: 83 km SSE of Amahai, Indonesia
+  time: 1797141998071
+  updated: 1797143798040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yi
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5yi.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5yi
+  ids: ',us7000u5yi,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 8.941
+  rms: 0.58
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 83 km SSE of Amahai, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 129.1467
+    - -4.0636
+    - 115.297
+  depth: 115.297
+content_hash: 4e1cd8b9cfc51e3c3aa9051779342653b7809db3d0d83150cff852575903176b

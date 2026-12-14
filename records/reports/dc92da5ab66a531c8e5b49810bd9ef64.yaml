@@ -1,0 +1,47 @@
+schema: 2
+id: dc92da5ab66a531c8e5b49810bd9ef64
+source: USGS
+source_id: us7000u62m
+incident_type: Earthquake
+name: Earthquake M5.2 Hihifo, Samoa 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: WS
+  subdivision: Palauli
+  locality: Hihifo
+raw_fields:
+  mag: 5.2
+  place: 77 km ENE of Hihifo, Tonga
+  time: 1797214163581
+  updated: 1797215360040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u62m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u62m
+  ids: ',us7000u62m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 36
+  dmin: 2.2
+  rms: 1.11
+  gap: 126
+  magType: mb
+  type: earthquake
+  title: M 5.2 - 77 km ENE of Hihifo, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.1255
+    - -15.6923
+    - 10
+  depth: 10
+content_hash: c3bd6f305596ce56e76aded02387b5161b97c11bb38a74ffaa2f8dc52e33d933

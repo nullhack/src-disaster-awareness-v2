@@ -1,0 +1,47 @@
+schema: 2
+id: 0605ca0ffdc45030b36b05e0f211f979
+source: USGS
+source_id: us7000u61z
+incident_type: Earthquake
+name: Earthquake M5.2 Santa Catarina Roatina, Mexico 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Oaxaca
+  locality: Santa Catarina Roatina
+raw_fields:
+  mag: 5.2
+  place: 5 km ESE of Santa Catarina Roatina, Mexico
+  time: 1797199790202
+  updated: 1797214728903
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61z
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61z.geojson
+  felt: 22
+  cdi: 4.2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 425
+  net: us
+  code: 7000u61z
+  ids: ',us7000u61z,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 66
+  dmin: 2.391
+  rms: 0.56
+  gap: 94
+  magType: mb
+  type: earthquake
+  title: M 5.2 - 5 km ESE of Santa Catarina Roatina, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -96.4709
+    - 16.2543
+    - 10
+  depth: 10
+content_hash: 4359cf98849d9ea79341b348555bf6c5b7580f3f7e1f83fd9f82f7eeeccdd295

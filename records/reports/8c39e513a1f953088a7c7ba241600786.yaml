@@ -1,0 +1,47 @@
+schema: 2
+id: 8c39e513a1f953088a7c7ba241600786
+source: USGS
+source_id: us7000u62v
+incident_type: Earthquake
+name: Earthquake M4.9 South Sandwich Islands region, South Georgia and the South Sandwich Islands 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: GS
+  subdivision: ''
+  locality: South Sandwich Islands region
+raw_fields:
+  mag: 4.9
+  place: South Sandwich Islands region
+  time: 1797217677988
+  updated: 1797218776040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u62v.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u62v
+  ids: ',us7000u62v,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 8.642
+  rms: 0.76
+  gap: 90
+  magType: mb
+  type: earthquake
+  title: M 4.9 - South Sandwich Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -25.0963
+    - -60.3389
+    - 10
+  depth: 10
+content_hash: 306fe365d92d66d25f5b71bde7e78fa103f5b5cdc691cb84e3c5b00163fa7829

@@ -1,0 +1,65 @@
+schema: 2
+id: 23b62916cce65540aee8a77537c4f0e1
+source: GDACS
+source_id: '1582455'
+incident_type: Earthquake
+name: Earthquake M4.6 Guam 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: GU
+  subdivision: Guam
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:6.987km) in Guam 13/12/2026 07:52 UTC, 140 thousand in 100km.
+  description: On 12/13/2026 7:52:48 AM, an earthquake occurred in Guam potentially affecting 140 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:6.987km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752311_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582455
+  pubDate: Sun, 13 Dec 2026 08:17:19 GMT
+  dateadded: Sun, 13 Dec 2026 08:17:19 GMT
+  datemodified: Sun, 13 Dec 2026 08:33:11 GMT
+  iscurrent: 'true'
+  fromdate: Sun, 13 Dec 2026 07:52:48 GMT
+  todate: Sun, 13 Dec 2026 07:52:48 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582455
+  guid_isPermaLink: 'false'
+  geo_lat: 12.8571
+  geo_long: 144.2507
+  bbox: 140.2507 148.2507 8.8571 16.8571
+  point: 12.8571 144.2507
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582455/cap_1582455.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582455'
+  episodeid: '1752311'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:7km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 60 thousand in MMI III
+  population_unit: in MMI III
+  population_value: '61261'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: GUM
+  country: Guam
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 8010d3f5ade8d842bf08a4b8ab7058fbfe24ae5cc36b5d3f8be26754611531b0

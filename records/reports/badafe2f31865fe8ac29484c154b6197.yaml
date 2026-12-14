@@ -1,0 +1,47 @@
+schema: 2
+id: badafe2f31865fe8ac29484c154b6197
+source: USGS
+source_id: us7000u61t
+incident_type: Earthquake
+name: Earthquake M5.4 Dingxi, China 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Ningxia Huizu Zizhiqu
+  locality: Dingxi
+raw_fields:
+  mag: 5.4
+  place: 73 km ENE of Dingxi, China
+  time: 1797196400947
+  updated: 1797217461359
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u61t.geojson
+  felt: 4
+  cdi: 4
+  mmi: 6.435
+  alert: yellow
+  status: reviewed
+  tsunami: 0
+  sig: 652
+  net: us
+  code: 7000u61t
+  ids: ',us7000u61t,'
+  sources: ',us,'
+  types: ',dyfi,ground-failure,impact-text,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 160
+  dmin: 1.359
+  rms: 0.73
+  gap: 18
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 73 km ENE of Dingxi, China
+  geometry:
+    type: Point
+    coordinates:
+    - 105.3684
+    - 35.8443
+    - 10
+  depth: 10
+content_hash: 1c4c4506acb79077c1293e0791db19a7c57f7b8bc6d9896bf0b570b2cf42e4a0

@@ -1,0 +1,47 @@
+schema: 2
+id: 83e0629656425642864741d44c2f9fb7
+source: USGS
+source_id: us7000u612
+incident_type: Earthquake
+name: Earthquake M4.8 Houma, Tonga 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Tongatapu
+  locality: Houma
+raw_fields:
+  mag: 4.8
+  place: 150 km W of Houma, Tonga
+  time: 1797181982362
+  updated: 1797182984040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u612
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u612.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u612
+  ids: ',us7000u612,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 6.025
+  rms: 0.9
+  gap: 78
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 150 km W of Houma, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -176.7433
+    - -21.2741
+    - 232.822
+  depth: 232.822
+content_hash: f8df2359846389cbd0c612dd6e9150ca8e10ad5af51c6e0765954df10b0aa586

@@ -1,0 +1,47 @@
+schema: 2
+id: 293763419a0d551a9baa1bae35ee8357
+source: USGS
+source_id: us7000u5zg
+incident_type: Earthquake
+name: Earthquake M5.0 Yigo Village, United States 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: US
+  subdivision: Guam
+  locality: Yigo Village
+raw_fields:
+  mag: 5
+  place: 212 km ESE of Yigo Village, Guam
+  time: 1797152131659
+  updated: 1797217539982
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5zg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5zg.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u5zg
+  ids: ',us7000u5zg,'
+  sources: ',us,'
+  types: ',event-sequence,oaf,origin,phase-data,'
+  nst: 41
+  dmin: 2.343
+  rms: 0.99
+  gap: 66
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 212 km ESE of Yigo Village, Guam
+  geometry:
+    type: Point
+    coordinates:
+    - 146.7936
+    - 13.0897
+    - 10
+  depth: 10
+content_hash: c92f5e73c3a60c42922f4be6645e43f20736d5365430b7c5cbbd50b759f9fe5d

@@ -1,0 +1,47 @@
+schema: 2
+id: 4351f489734e5604923fbfec6d2a8b6a
+source: USGS
+source_id: us7000u5wl
+incident_type: Earthquake
+name: Earthquake M4.8 Mauritius - Reunion region, Mauritius 2026-12-12
+report_date: '2026-12-12'
+news_searched_at: ''
+places:
+- country_code: MU
+  subdivision: Rodrigues Island
+  locality: Mauritius - Reunion region
+raw_fields:
+  mag: 4.8
+  place: Mauritius - Reunion region
+  time: 1797035903724
+  updated: 1797206132040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5wl.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u5wl
+  ids: ',us7000u5wl,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 2.988
+  rms: 0.43
+  gap: 159
+  magType: mb
+  type: earthquake
+  title: M 4.8 - Mauritius - Reunion region
+  geometry:
+    type: Point
+    coordinates:
+    - 66.5211
+    - -20.1383
+    - 10
+  depth: 10
+content_hash: 65164e564cc6778fdd331974bbec54dc2fa2faef758895b8f1dc50dac51be207
