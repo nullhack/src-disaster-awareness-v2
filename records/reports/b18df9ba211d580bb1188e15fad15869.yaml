@@ -1,0 +1,47 @@
+schema: 2
+id: b18df9ba211d580bb1188e15fad15869
+source: USGS
+source_id: us7000u6a6
+incident_type: Earthquake
+name: Earthquake M4.6 Abra Pampa, Argentina 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: Abra Pampa
+raw_fields:
+  mag: 4.6
+  place: 97 km WSW of Abra Pampa, Argentina
+  time: 1797317028868
+  updated: 1797327696040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6a6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u6a6
+  ids: ',us7000u6a6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 37
+  dmin: 1.448
+  rms: 0.95
+  gap: 41
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 97 km WSW of Abra Pampa, Argentina
+  geometry:
+    type: Point
+    coordinates:
+    - -66.6082
+    - -22.9821
+    - 235.282
+  depth: 235.282
+content_hash: 6d24934470399c00191b9532339cf4794b5331f51c917d20e66f6508919abcbd

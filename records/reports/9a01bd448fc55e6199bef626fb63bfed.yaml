@@ -1,0 +1,47 @@
+schema: 2
+id: 9a01bd448fc55e6199bef626fb63bfed
+source: USGS
+source_id: us7000u6ac
+incident_type: Earthquake
+name: Earthquake M4.8 Ossora, Russia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: Kamchatskiy kray
+  locality: Ossora
+raw_fields:
+  mag: 4.8
+  place: 48 km E of Ossora, Russia
+  time: 1797322091754
+  updated: 1797326911040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6ac.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u6ac
+  ids: ',us7000u6ac,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 55
+  dmin: 6.719
+  rms: 0.43
+  gap: 126
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 48 km E of Ossora, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 163.9162
+    - 59.2538
+    - 27.735
+  depth: 27.735
+content_hash: 69cb66cc7c0a194974f8a156ad7c53685faab59619814571b3e1c791d33e680f

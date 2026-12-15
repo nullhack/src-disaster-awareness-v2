@@ -1,0 +1,65 @@
+schema: 2
+id: 947f3523c4fb5b57b4634717c7656014
+source: GDACS
+source_id: '1582579'
+incident_type: Earthquake
+name: Earthquake M5.7 Russia 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.7M, Depth:10km) in Russia 14/12/2026 10:08 UTC, 3 thousand in MMI>=IV.
+  description: On 12/14/2026 10:08:23 AM, an earthquake occurred in Russia potentially affecting 3 thousand in MMI>=IV. The earthquake had Magnitude 5.7M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752465_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582579
+  pubDate: Mon, 14 Dec 2026 10:24:59 GMT
+  dateadded: Mon, 14 Dec 2026 10:24:59 GMT
+  datemodified: Mon, 14 Dec 2026 12:15:43 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 14 Dec 2026 10:08:23 GMT
+  todate: Mon, 14 Dec 2026 10:08:23 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582579
+  guid_isPermaLink: 'false'
+  geo_lat: 59.4069
+  geo_long: 163.8266
+  bbox: 159.8266 167.8266 55.4069 63.4069
+  point: 59.4069 163.8266
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582579/cap_1582579.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582579'
+  episodeid: '1752465'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.7M, Depth:10km
+  severity_unit: M
+  severity_value: '5.7'
+  population: 3 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '2556'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 831e5833908fe64a8de598a1439c1ee1a816be285901466115b64ce4a30aed16

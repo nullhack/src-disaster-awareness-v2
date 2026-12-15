@@ -1,0 +1,47 @@
+schema: 2
+id: 48ca5b923b1155c2b87bf54e3b6e7568
+source: USGS
+source_id: us7000u63h
+incident_type: Earthquake
+name: Earthquake M4.5 Amagi, Japan 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Okinawa
+  locality: Amagi
+raw_fields:
+  mag: 4.5
+  place: 98 km NW of Amagi, Japan
+  time: 1797231712067
+  updated: 1797236720040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63h
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u63h.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u63h
+  ids: ',us7000u63h,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 122
+  dmin: 1.507
+  rms: 0.74
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 98 km NW of Amagi, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 128.0916
+    - 28.3407
+    - 142.702
+  depth: 142.702
+content_hash: 2720d64e5df02c85f4eaaacbf5098b660a2ccc74087e39fe07a15a24bf83ce9a

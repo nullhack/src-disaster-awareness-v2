@@ -1,0 +1,65 @@
+schema: 2
+id: dd07c623362854dcadbf0b0bbc8415a5
+source: GDACS
+source_id: '1582697'
+incident_type: Earthquake
+name: Earthquake M4.6 Jujuy, Argentina 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:235.282km) in Argentina 15/12/2026 06:43 UTC, 20 thousand in 100km.
+  description: On 12/15/2026 6:43:48 AM, an earthquake occurred in Argentina potentially affecting 20 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:235.282km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752623_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582697
+  pubDate: Tue, 15 Dec 2026 09:44:08 GMT
+  dateadded: Tue, 15 Dec 2026 09:44:08 GMT
+  datemodified: Tue, 15 Dec 2026 09:44:08 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 15 Dec 2026 06:43:48 GMT
+  todate: Tue, 15 Dec 2026 06:43:48 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582697
+  guid_isPermaLink: 'false'
+  geo_lat: -22.9821
+  geo_long: -66.6082
+  bbox: -70.6082 -62.6082 -26.9821 -18.9821
+  point: -22.9821 -66.6082
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582697/cap_1582697.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582697'
+  episodeid: '1752623'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:235.3km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 30 thousand in MMI>=I
+  population_unit: in MMI>=I
+  population_value: '33145'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ARG
+  country: Argentina
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: f8c20b7696d9d9d1b95cf57e1ac77e3dd9d9e219ec1bb75bced1b6a267e7e7bc

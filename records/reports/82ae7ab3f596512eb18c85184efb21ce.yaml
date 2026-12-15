@@ -1,0 +1,47 @@
+schema: 2
+id: 82ae7ab3f596512eb18c85184efb21ce
+source: USGS
+source_id: us7000u6a3
+incident_type: Earthquake
+name: Earthquake M5.3 Ossora, Russia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: Kamchatskiy kray
+  locality: Ossora
+raw_fields:
+  mag: 5.3
+  place: 52 km ENE of Ossora, Russia
+  time: 1797315717042
+  updated: 1797316696040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6a3.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 7000u6a3
+  ids: ',us7000u6a3,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 109
+  dmin: 6.721
+  rms: 0.88
+  gap: 40
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 52 km ENE of Ossora, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 163.9549
+    - 59.3804
+    - 10
+  depth: 10
+content_hash: 07a8259f4e20ceb22e68137a2ef9213fad655b107f9d4ef90643b80f23a5128e

@@ -1,0 +1,47 @@
+schema: 2
+id: 014d4d34233355b1b05e9830c768b928
+source: USGS
+source_id: us6000udxp
+incident_type: Earthquake
+name: Earthquake M4.5 Fangale’ounga, Tonga 2026-11-21
+report_date: '2026-11-21'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Ha'apai
+  locality: Fangale’ounga
+raw_fields:
+  mag: 4.5
+  place: 91 km ESE of Fangale’ounga, Tonga
+  time: 1795290845592
+  updated: 1797288346040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udxp
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udxp.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udxp
+  ids: ',us6000udxp,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 3.55
+  rms: 0.91
+  gap: 106
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 91 km ESE of Fangale’ounga, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.5328
+    - -20.1146
+    - 10
+  depth: 10
+content_hash: 2a462993b8c2f287858341effa5c37d27d15a05fa6adbdf2e4d774baea5dc386

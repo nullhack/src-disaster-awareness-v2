@@ -1,0 +1,47 @@
+schema: 2
+id: a4e299c6737850f99aea3702ebea13ad
+source: USGS
+source_id: us6000uheb
+incident_type: Earthquake
+name: Earthquake M4.5 Sigli, Indonesia 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Aceh
+  locality: Sigli
+raw_fields:
+  mag: 4.5
+  place: 42 km SW of Sigli, Indonesia
+  time: 1796871407734
+  updated: 1797310656040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uheb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uheb.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uheb
+  ids: ',us6000uheb,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 4.94
+  rms: 0.83
+  gap: 176
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 42 km SW of Sigli, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 95.6929
+    - 5.105
+    - 10
+  depth: 10
+content_hash: 1beee938f6ec9cb3b67780f4e72e9da2f05d62d19469b5f4e79522ee39ed1e74

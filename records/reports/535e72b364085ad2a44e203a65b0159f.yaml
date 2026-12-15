@@ -1,0 +1,47 @@
+schema: 2
+id: 535e72b364085ad2a44e203a65b0159f
+source: USGS
+source_id: us7000u63f
+incident_type: Earthquake
+name: Earthquake M4.9 Inhambane, Mozambique 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: MZ
+  subdivision: Inhambane
+  locality: Inhambane
+raw_fields:
+  mag: 4.9
+  place: 236 km E of Inhambane, Mozambique
+  time: 1797230489746
+  updated: 1797233065040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63f
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u63f.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u63f
+  ids: ',us7000u63f,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 48
+  dmin: 8.509
+  rms: 0.58
+  gap: 120
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 236 km E of Inhambane, Mozambique
+  geometry:
+    type: Point
+    coordinates:
+    - 37.7045
+    - -23.9656
+    - 10
+  depth: 10
+content_hash: b509ae900e8bbbb033aa7c81ce6029f60d3207fab8ebc4739d78ed0a58270a70

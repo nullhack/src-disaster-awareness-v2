@@ -1,0 +1,65 @@
+schema: 2
+id: 05acce8d282e5df1bca19198a9e2774b
+source: GDACS
+source_id: '1582705'
+incident_type: Earthquake
+name: Earthquake M4.8 Russia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.8M, Depth:27.735km) in Russia 15/12/2026 08:08 UTC, 2 thousand in 100km.
+  description: On 12/15/2026 8:08:11 AM, an earthquake occurred in Russia potentially affecting 2 thousand in 100km. The earthquake had Magnitude 4.8M, Depth:27.735km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752620_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582705
+  pubDate: Tue, 15 Dec 2026 09:32:49 GMT
+  dateadded: Tue, 15 Dec 2026 09:32:49 GMT
+  datemodified: Tue, 15 Dec 2026 09:32:49 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 15 Dec 2026 08:08:11 GMT
+  todate: Tue, 15 Dec 2026 08:08:11 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582705
+  guid_isPermaLink: 'false'
+  geo_lat: 59.2538
+  geo_long: 163.9162
+  bbox: 159.9162 167.9162 55.2538 63.2538
+  point: 59.2538 163.9162
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582705/cap_1582705.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582705'
+  episodeid: '1752620'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.8M, Depth:27.7km
+  severity_unit: M
+  severity_value: '4.8'
+  population: 3 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '3420'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 4d2db7c42a044ee675c5787e9f1aa6fe3bce6b11ce6cadfb08cbd7c21c4d5ef7

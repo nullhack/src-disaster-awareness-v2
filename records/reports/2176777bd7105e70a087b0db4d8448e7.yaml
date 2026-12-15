@@ -1,0 +1,47 @@
+schema: 2
+id: 2176777bd7105e70a087b0db4d8448e7
+source: USGS
+source_id: us7000u64m
+incident_type: Earthquake
+name: Earthquake M4.6 Mariana Islands region, Northern Mariana Islands 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: MP
+  subdivision: ''
+  locality: Mariana Islands region
+raw_fields:
+  mag: 4.6
+  place: Mariana Islands region
+  time: 1797265251525
+  updated: 1797267046040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u64m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u64m
+  ids: ',us7000u64m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 4.429
+  rms: 0.77
+  gap: 89
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Mariana Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 146.1037
+    - 19.6776
+    - 62.416
+  depth: 62.416
+content_hash: 1335a03cf8b4ddd1bcd55db333be516dd1f5f309bc4410f92646ae71e662b23a

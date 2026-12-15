@@ -1,0 +1,47 @@
+schema: 2
+id: 20e38f2f718f5ec6bd61e5d957fc3be1
+source: USGS
+source_id: us7000u693
+incident_type: Earthquake
+name: Earthquake M4.7 Taira, Japan 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Okinawa
+  locality: Taira
+raw_fields:
+  mag: 4.7
+  place: 161 km ESE of Taira, Japan
+  time: 1797301199892
+  updated: 1797301956040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u693.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u693
+  ids: ',us7000u693,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 46
+  dmin: 1.427
+  rms: 1.21
+  gap: 73
+  magType: mww
+  type: earthquake
+  title: M 4.7 - 161 km ESE of Taira, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 129.6835
+    - 26.1751
+    - 10
+  depth: 10
+content_hash: 242769f5b43270150b4b7588ea03031a280aca59ebe76ceefbdeafc82456d37c

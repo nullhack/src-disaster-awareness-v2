@@ -1,0 +1,47 @@
+schema: 2
+id: 3d85d4efacda5c59a50cb2715e604e3c
+source: USGS
+source_id: us7000u694
+incident_type: Earthquake
+name: Earthquake M4.7 Sarangani, Philippines 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sarangani
+  locality: Sarangani
+raw_fields:
+  mag: 4.7
+  place: 14 km W of Sarangani, Philippines
+  time: 1797301540376
+  updated: 1797302694040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u694.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u694
+  ids: ',us7000u694,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 44
+  dmin: 1.671
+  rms: 1.03
+  gap: 128
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 14 km W of Sarangani, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 125.3333
+    - 5.4061
+    - 77.804
+  depth: 77.804
+content_hash: eb97d9e5d8e3096739333e0af6b2b257a8e7d54c49ac30a75dc7e29de633b65c

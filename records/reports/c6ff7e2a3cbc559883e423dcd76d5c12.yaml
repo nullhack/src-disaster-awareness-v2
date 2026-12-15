@@ -1,0 +1,47 @@
+schema: 2
+id: c6ff7e2a3cbc559883e423dcd76d5c12
+source: USGS
+source_id: us7000u63r
+incident_type: Earthquake
+name: Earthquake M4.8 Tateyama, Japan 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Chiba
+  locality: Tateyama
+raw_fields:
+  mag: 4.8
+  place: 211 km SSE of Tateyama, Japan
+  time: 1797238597070
+  updated: 1797241167040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u63r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u63r.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u63r
+  ids: ',us7000u63r,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 101
+  dmin: 3.712
+  rms: 0.86
+  gap: 74
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 211 km SSE of Tateyama, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 140.8369
+    - 33.2576
+    - 52.915
+  depth: 52.915
+content_hash: 3fca34e8fdc873120d11cd0f7c3f212a91bd345ba6cbb917523725b006533654

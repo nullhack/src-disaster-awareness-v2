@@ -1,0 +1,47 @@
+schema: 2
+id: 10dda55303215bff8ced94b80e43d8a0
+source: USGS
+source_id: us6000uejm
+incident_type: Earthquake
+name: Earthquake M4.8 Tonga 2026-11-23
+report_date: '2026-11-23'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: '''Eua'
+  locality: Tonga
+raw_fields:
+  mag: 4.8
+  place: south of Tonga
+  time: 1795407543526
+  updated: 1797304773040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uejm
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uejm.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 6000uejm
+  ids: ',us6000uejm,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 7.504
+  rms: 0.64
+  gap: 80
+  magType: mb
+  type: earthquake
+  title: M 4.8 - south of Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -175.2116
+    - -24.7868
+    - 10
+  depth: 10
+content_hash: 0ffa1837e6e6577465289d86a3ceb718c0213e8ec557810f927b1c40ead2e99e

@@ -1,0 +1,47 @@
+schema: 2
+id: e641261388dc56cb94fcc6f2b6bde775
+source: USGS
+source_id: us7000u642
+incident_type: Earthquake
+name: Earthquake M4.6 Bima, Indonesia 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Barat
+  locality: Bima
+raw_fields:
+  mag: 4.6
+  place: 31 km NNW of Bima, Indonesia
+  time: 1797246405530
+  updated: 1797247573040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u642
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u642.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u642
+  ids: ',us7000u642,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 3.377
+  rms: 0.76
+  gap: 121
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 31 km NNW of Bima, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 118.5908
+    - -8.2103
+    - 10
+  depth: 10
+content_hash: ffd31c6e2f2da9d9742f8d2762a46739b0ad7621b3144a874bb3aa676e53f66f

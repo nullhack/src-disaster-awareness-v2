@@ -1,0 +1,65 @@
+schema: 2
+id: f4440acb9d9c54e2bd2c1510bae62043
+source: GDACS
+source_id: '1582578'
+incident_type: Earthquake
+name: Earthquake M4.6 San Juan, Argentina 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: San Juan
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:10km) in Argentina 14/12/2026 08:49 UTC, 40 thousand in 100km.
+  description: On 12/14/2026 8:49:49 AM, an earthquake occurred in Argentina potentially affecting 40 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752463_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582578
+  pubDate: Mon, 14 Dec 2026 10:11:03 GMT
+  dateadded: Mon, 14 Dec 2026 10:11:03 GMT
+  datemodified: Mon, 14 Dec 2026 10:11:03 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 14 Dec 2026 08:49:49 GMT
+  todate: Mon, 14 Dec 2026 08:49:49 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582578
+  guid_isPermaLink: 'false'
+  geo_lat: -30.6321
+  geo_long: -67.9471
+  bbox: -71.9471 -63.9471 -34.6321 -26.6321
+  point: -30.6321 -67.9471
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582578/cap_1582578.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582578'
+  episodeid: '1752463'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:10km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 3 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '3375'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ARG
+  country: Argentina
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 5181b61a66d915d1e399b8163c6ad321f024047bd9ec093b4d3b722bf8396bdc

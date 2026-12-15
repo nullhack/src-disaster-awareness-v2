@@ -1,0 +1,65 @@
+schema: 2
+id: d22c2690998b5f7292346a4f7467e1ae
+source: GDACS
+source_id: '1582679'
+incident_type: Earthquake
+name: Earthquake M4.8 Russia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.8M, Depth:10km) in Russia 15/12/2026 02:54 UTC, 3 thousand in 100km.
+  description: On 12/15/2026 2:54:13 AM, an earthquake occurred in Russia potentially affecting 3 thousand in 100km. The earthquake had Magnitude 4.8M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752581_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582679
+  pubDate: Tue, 15 Dec 2026 03:08:31 GMT
+  dateadded: Tue, 15 Dec 2026 03:08:31 GMT
+  datemodified: Tue, 15 Dec 2026 03:34:22 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 15 Dec 2026 02:54:13 GMT
+  todate: Tue, 15 Dec 2026 02:54:13 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582679
+  guid_isPermaLink: 'false'
+  geo_lat: 59.3096
+  geo_long: 164.2648
+  bbox: 160.2648 168.2648 55.3096 63.3096
+  point: 59.3096 164.2648
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582679/cap_1582679.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582679'
+  episodeid: '1752581'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.8M, Depth:10km
+  severity_unit: M
+  severity_value: '4.8'
+  population: 3 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '2733'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 7c9392b4244f3b6a8df697e9eb96220bc994663a66569d7161a7f32b335e17df

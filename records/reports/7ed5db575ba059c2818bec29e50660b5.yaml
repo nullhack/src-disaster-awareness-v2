@@ -1,0 +1,47 @@
+schema: 2
+id: 7ed5db575ba059c2818bec29e50660b5
+source: USGS
+source_id: us7000u64g
+incident_type: Earthquake
+name: Earthquake M5.2 Vilyuchinsk, Russia 2026-12-14
+report_date: '2026-12-14'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Vilyuchinsk
+raw_fields:
+  mag: 5.2
+  place: 103 km SE of Vilyuchinsk, Russia
+  time: 1797260004640
+  updated: 1797261048040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u64g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u64g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u64g
+  ids: ',us7000u64g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 130
+  dmin: 1.373
+  rms: 0.81
+  gap: 102
+  magType: mww
+  type: earthquake
+  title: M 5.2 - 103 km SE of Vilyuchinsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 159.5108
+    - 52.29
+    - 47.512
+  depth: 47.512
+content_hash: 3642337320f9626824363cc17219e5a41cd0313ece36cc11aad52fa611f9351a
