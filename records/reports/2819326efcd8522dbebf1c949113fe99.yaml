@@ -1,0 +1,47 @@
+schema: 2
+id: 2819326efcd8522dbebf1c949113fe99
+source: USGS
+source_id: us7000u6dw
+incident_type: Earthquake
+name: Earthquake M4.7 Gul’cha, Kyrgyzstan 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: KG
+  subdivision: Osh
+  locality: Gul’cha
+raw_fields:
+  mag: 4.7
+  place: 92 km SE of Gul’cha, Kyrgyzstan
+  time: 1797360851818
+  updated: 1797365315040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6dw.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u6dw
+  ids: ',us7000u6dw,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 65
+  dmin: 1.543
+  rms: 0.71
+  gap: 87
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 92 km SE of Gul’cha, Kyrgyzstan
+  geometry:
+    type: Point
+    coordinates:
+    - 74.1655
+    - 39.6885
+    - 10
+  depth: 10
+content_hash: f900956dc77b0ef8c98e0ad9bb7b8d3e888fd47ac157cd1c03c05a1824b1738d

@@ -1,0 +1,47 @@
+schema: 2
+id: 53ffd7369aab5e41ba57783c696739d8
+source: USGS
+source_id: us7000u6br
+incident_type: Earthquake
+name: Earthquake M4.9 Nuing, Philippines 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Sarangani
+  locality: Nuing
+raw_fields:
+  mag: 4.9
+  place: 3 km WNW of Nuing, Philippines
+  time: 1797340311274
+  updated: 1797341390040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6br.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u6br
+  ids: ',us7000u6br,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 58
+  dmin: 1.422
+  rms: 0.85
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 3 km WNW of Nuing, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 125.4073
+    - 5.6486
+    - 53.597
+  depth: 53.597
+content_hash: c5b1429b51b6270fa7be9a28dff8cce50c5bddfc06ca1208f63f4fd26bbec710

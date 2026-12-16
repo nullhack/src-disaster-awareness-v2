@@ -1,0 +1,47 @@
+schema: 2
+id: 1e43e6a6e0ef56d5a9e660d4e7b7c92f
+source: USGS
+source_id: us7000u6d9
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-12-08
+report_date: '2026-12-08'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: Carlsberg Ridge
+  time: 1796763981265
+  updated: 1797377168040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6d9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6d9.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6d9
+  ids: ',us7000u6d9,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 4.526
+  rms: 0.67
+  gap: 76
+  magType: mb
+  type: earthquake
+  title: M 4.5 - Carlsberg Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 68.46
+    - -2.5486
+    - 10
+  depth: 10
+content_hash: d22933be3ac21db76d235c8db27dfd917ad7d30a0e2c9d6ef0ae59dc46898678

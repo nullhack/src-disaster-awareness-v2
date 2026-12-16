@@ -1,0 +1,47 @@
+schema: 2
+id: cca3f7e7405858bea8e3f7ad875f9df2
+source: USGS
+source_id: us7000u69t
+incident_type: Earthquake
+name: Earthquake M4.7 Ternate, Indonesia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku Utara
+  locality: Ternate
+raw_fields:
+  mag: 4.7
+  place: 125 km WNW of Ternate, Indonesia
+  time: 1797311706871
+  updated: 1797338988040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u69t.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u69t
+  ids: ',us7000u69t,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 55
+  dmin: 9.119
+  rms: 0.84
+  gap: 78
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 125 km WNW of Ternate, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 126.378
+    - 1.2987
+    - 39.524
+  depth: 39.524
+content_hash: 42009f100ff2175d40693b1bbac38d15a9fa0216436cdf59f6d0ac2bb62e7529

@@ -1,0 +1,47 @@
+schema: 2
+id: aef96ab2e90d5cf3b5609563d6b79c60
+source: USGS
+source_id: us7000u6eh
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: 181 km SW of Nikolski, Alaska
+  time: 1797367855151
+  updated: 1797373784292
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6eh.geojson
+  felt: null
+  cdi: null
+  mmi: 2.837
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u6eh
+  ids: ',aka2026yujhzo,us7000u6eh,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 132
+  dmin: 1.657
+  rms: 0.73
+  gap: 171
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 181 km SW of Nikolski, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -170.8146
+    - 51.8352
+    - 10
+  depth: 10
+content_hash: 423a30aab3b05731546d4a76c949bea3a5576d1acd95e6092333a10a684ea415

@@ -1,0 +1,47 @@
+schema: 2
+id: f6c02d3c70375ce299961db5ce374063
+source: USGS
+source_id: us7000u6gr
+incident_type: Earthquake
+name: Earthquake M4.5 Santiago de Cao, Peru 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: La Libertad
+  locality: Santiago de Cao
+raw_fields:
+  mag: 4.5
+  place: 120 km WSW of Santiago de Cao, Peru
+  time: 1797389033043
+  updated: 1797390193040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6gr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6gr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6gr
+  ids: ',us7000u6gr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 4.84
+  rms: 0.8
+  gap: 151
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 120 km WSW of Santiago de Cao, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -80.2337
+    - -8.4169
+    - 35
+  depth: 35
+content_hash: 6612cba129c71e59e74056452dc62fee8bf6b7c17cbb35a3b92e3e25037de1d0

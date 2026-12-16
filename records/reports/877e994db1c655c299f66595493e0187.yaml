@@ -1,0 +1,47 @@
+schema: 2
+id: 877e994db1c655c299f66595493e0187
+source: USGS
+source_id: us7000u6fx
+incident_type: Earthquake
+name: Earthquake M5.7 Bonin Islands, Japan 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: '2026-12-16T05:56:57Z'
+places:
+- country_code: JP
+  subdivision: ''
+  locality: Bonin Islands
+raw_fields:
+  mag: 5.7
+  place: Bonin Islands, Japan region
+  time: 1797382848563
+  updated: 1797390521172
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fx
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6fx.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 500
+  net: us
+  code: 7000u6fx
+  ids: ',us7000u6fx,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 132
+  dmin: 7.072
+  rms: 0.67
+  gap: 33
+  magType: mww
+  type: earthquake
+  title: M 5.7 - Bonin Islands, Japan region
+  geometry:
+    type: Point
+    coordinates:
+    - 138.92
+    - 27.4159
+    - 567.115
+  depth: 567.115
+content_hash: 9b2ae01dfd4cbca3c9df9e6a50a8d3a5a1c058d8c883e3412691dd2a32538e0b

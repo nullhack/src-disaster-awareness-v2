@@ -1,0 +1,47 @@
+schema: 2
+id: a82fcda1d2575608842e8ce59164e1ec
+source: USGS
+source_id: us7000u6h6
+incident_type: Earthquake
+name: Earthquake M5.0 Santa Cruz das Flores, Portugal 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: PT
+  subdivision: Região Autónoma dos Açores
+  locality: Santa Cruz das Flores
+raw_fields:
+  mag: 5
+  place: 150 km ENE of Santa Cruz das Flores, Portugal
+  time: 1797396797389
+  updated: 1797397856040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6h6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6h6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u6h6
+  ids: ',us7000u6h6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 54
+  dmin: 3.9
+  rms: 0.84
+  gap: 81
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 150 km ENE of Santa Cruz das Flores, Portugal
+  geometry:
+    type: Point
+    coordinates:
+    - -29.559
+    - 40.0722
+    - 10
+  depth: 10
+content_hash: b27c0dcd6b788792fccd81df1af09591e1d72872507dcbc8d7f6eb60b4cbbb13

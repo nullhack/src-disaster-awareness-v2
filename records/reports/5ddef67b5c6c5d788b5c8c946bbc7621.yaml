@@ -1,0 +1,47 @@
+schema: 2
+id: 5ddef67b5c6c5d788b5c8c946bbc7621
+source: USGS
+source_id: us7000u6bu
+incident_type: Earthquake
+name: Earthquake M4.9 Pagar Alam, Indonesia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Bengkulu
+  locality: Pagar Alam
+raw_fields:
+  mag: 4.9
+  place: 271 km SSW of Pagar Alam, Indonesia
+  time: 1797343526654
+  updated: 1797355570040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6bu.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u6bu
+  ids: ',us7000u6bu,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 7.963
+  rms: 0.66
+  gap: 67
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 271 km SSW of Pagar Alam, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 102.2964
+    - -6.2893
+    - 10
+  depth: 10
+content_hash: 0e5895bcf4dfb64a4389adc32f496d6e0790addea65f846f68e9382d55f285fc

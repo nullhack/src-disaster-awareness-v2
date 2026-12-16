@@ -1,0 +1,47 @@
+schema: 2
+id: 858c9bd9631e5664a1b84dcaa3498c61
+source: USGS
+source_id: us7000u6dj
+incident_type: Earthquake
+name: Earthquake M4.5 Boyuibe, Bolivia 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: BO
+  subdivision: Tarija
+  locality: Boyuibe
+raw_fields:
+  mag: 4.5
+  place: 48 km SE of Boyuibe, Bolivia
+  time: 1797357056766
+  updated: 1797359451040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6dj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6dj
+  ids: ',us7000u6dj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 50
+  dmin: 2.4
+  rms: 0.47
+  gap: 59
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 48 km SE of Boyuibe, Bolivia
+  geometry:
+    type: Point
+    coordinates:
+    - -62.9573
+    - -20.7411
+    - 556.13
+  depth: 556.13
+content_hash: 12e51c25eb3eba73db55d4289b4ef3e7f3cb3c9a31bd5f8838a6221742af219c

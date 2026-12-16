@@ -1,0 +1,65 @@
+schema: 2
+id: 45f86764786a53439c36d1fb84b2d51b
+source: GDACS
+source_id: '1582753'
+incident_type: Earthquake
+name: Earthquake M4.5 Kriti, Greece 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Kríti
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:48.9km) in Greece 15/12/2026 15:26 UTC, 160 thousand in 100km.
+  description: On 12/15/2026 3:26:45 PM, an earthquake occurred in Greece potentially affecting 160 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:48.9km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752690_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582753
+  pubDate: Tue, 15 Dec 2026 18:43:23 GMT
+  dateadded: Tue, 15 Dec 2026 18:43:23 GMT
+  datemodified: Tue, 15 Dec 2026 18:43:23 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 15 Dec 2026 15:26:45 GMT
+  todate: Tue, 15 Dec 2026 15:26:45 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582753
+  guid_isPermaLink: 'false'
+  geo_lat: 35.2901
+  geo_long: 23.2459
+  bbox: 19.2459 27.2459 31.2901 39.2901
+  point: 35.2901 23.2459
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582753/cap_1582753.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582753'
+  episodeid: '1752690'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:48.9km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 160 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '158200'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: GRC
+  country: Greece
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 4eb94800f6bc39c1b734ae64f3590b12996e528e0bf503d65273ac7165b8fba1

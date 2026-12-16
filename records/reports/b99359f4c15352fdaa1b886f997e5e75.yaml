@@ -1,0 +1,47 @@
+schema: 2
+id: b99359f4c15352fdaa1b886f997e5e75
+source: USGS
+source_id: us6000udr5
+incident_type: Earthquake
+name: Earthquake M4.6 Sola, Vanuatu 2026-11-20
+report_date: '2026-11-20'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Torba
+  locality: Sola
+raw_fields:
+  mag: 4.6
+  place: 210 km W of Sola, Vanuatu
+  time: 1795201903885
+  updated: 1797363419040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udr5
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udr5.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000udr5
+  ids: ',us6000udr5,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 30
+  dmin: 6.932
+  rms: 0.63
+  gap: 142
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 210 km W of Sola, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 165.6241
+    - -13.6058
+    - 10
+  depth: 10
+content_hash: b6869ff8dc8fd130ad6f3da5ca5fa5cc979e5b7d32b17063cc63db573750ad3d

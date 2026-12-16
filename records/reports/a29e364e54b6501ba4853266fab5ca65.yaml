@@ -1,0 +1,47 @@
+schema: 2
+id: a29e364e54b6501ba4853266fab5ca65
+source: USGS
+source_id: us7000u6dl
+incident_type: Earthquake
+name: Earthquake M4.8 Bonin Islands, Japan 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: ''
+  locality: Bonin Islands
+raw_fields:
+  mag: 4.8
+  place: Bonin Islands, Japan region
+  time: 1797357126042
+  updated: 1797358701040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6dl.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u6dl
+  ids: ',us7000u6dl,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 104
+  dmin: 8.293
+  rms: 0.69
+  gap: 34
+  magType: mww
+  type: earthquake
+  title: M 4.8 - Bonin Islands, Japan region
+  geometry:
+    type: Point
+    coordinates:
+    - 142.6265
+    - 28.5992
+    - 10
+  depth: 10
+content_hash: e3d148b16880f3e40b30ca2cf0e878aa8df459884ebb05e6ac3930c203cfa4eb

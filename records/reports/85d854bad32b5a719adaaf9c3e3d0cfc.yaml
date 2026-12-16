@@ -1,0 +1,47 @@
+schema: 2
+id: 85d854bad32b5a719adaaf9c3e3d0cfc
+source: USGS
+source_id: us6000ucxj
+incident_type: Earthquake
+name: Earthquake M4.7 Kuqa, China 2026-11-23
+report_date: '2026-11-23'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Xinjiang Uygur Zizhiqu
+  locality: Kuqa
+raw_fields:
+  mag: 4.7
+  place: 33 km NNW of Kuqa, China
+  time: 1795421403633
+  updated: 1797353154040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucxj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ucxj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ucxj
+  ids: ',us6000ucxj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 65
+  dmin: 2.745
+  rms: 0.61
+  gap: 73
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 33 km NNW of Kuqa, China
+  geometry:
+    type: Point
+    coordinates:
+    - 82.7213
+    - 41.9724
+    - 10
+  depth: 10
+content_hash: 81528290a69837093af9b04f7e563d15b764695e10cf6a2b2a537c2c5385db10

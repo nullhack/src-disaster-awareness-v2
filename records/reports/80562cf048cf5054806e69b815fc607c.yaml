@@ -1,0 +1,47 @@
+schema: 2
+id: 80562cf048cf5054806e69b815fc607c
+source: USGS
+source_id: us7000u6e1
+incident_type: Earthquake
+name: Earthquake M5.3 Norsup, Vanuatu 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Malampa
+  locality: Norsup
+raw_fields:
+  mag: 5.3
+  place: 24 km NW of Norsup, Vanuatu
+  time: 1797361947705
+  updated: 1797362980040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6e1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 7000u6e1
+  ids: ',us7000u6e1,'
+  sources: ',us,'
+  types: ',moment-tensor,origin,phase-data,'
+  nst: 93
+  dmin: 5.377
+  rms: 1.1
+  gap: 56
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 24 km NW of Norsup, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 167.218
+    - -15.9244
+    - 34.061
+  depth: 34.061
+content_hash: bde3d5bc0d0ea62a64767bd118cb91c7d92ef4ee50fe1900070b4b8999cbafa9

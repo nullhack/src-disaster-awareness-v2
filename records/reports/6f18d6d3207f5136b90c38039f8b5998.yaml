@@ -1,0 +1,65 @@
+schema: 2
+id: 6f18d6d3207f5136b90c38039f8b5998
+source: GDACS
+source_id: '1582831'
+incident_type: Earthquake
+name: Earthquake M4.5 Temotu, Solomon Islands 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Temotu
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:96.399km) in Solomon Islands 15/12/2026 22:23 UTC, 20 thousand in 100km.
+  description: On 12/15/2026 10:23:24 PM, an earthquake occurred in Solomon Islands potentially affecting 20 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:96.399km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752760_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582831
+  pubDate: Wed, 16 Dec 2026 03:09:45 GMT
+  dateadded: Wed, 16 Dec 2026 03:09:45 GMT
+  datemodified: Wed, 16 Dec 2026 03:09:45 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 15 Dec 2026 22:23:24 GMT
+  todate: Tue, 15 Dec 2026 22:23:24 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582831
+  guid_isPermaLink: 'false'
+  geo_lat: -10.7089
+  geo_long: 166.0309
+  bbox: 162.0309 170.0309 -14.7089 -6.7089
+  point: -10.7089 166.0309
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582831/cap_1582831.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582831'
+  episodeid: '1752760'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:96.4km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 20 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '20767'
+  vulnerability: ''
+  vulnerability_value: '2.43510595252034'
+  iso3: SLB
+  country: Solomon Islands
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 16233923de960dd80cf4e938516873a75ef526f9822450ccd0f7ec6391feebc7
