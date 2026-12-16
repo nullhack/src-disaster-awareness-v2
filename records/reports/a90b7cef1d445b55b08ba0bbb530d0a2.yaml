@@ -1,0 +1,47 @@
+schema: 2
+id: a90b7cef1d445b55b08ba0bbb530d0a2
+source: USGS
+source_id: us7000u6ih
+incident_type: Earthquake
+name: Earthquake M4.5 Panguna, Solomon Islands 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Western
+  locality: Panguna
+raw_fields:
+  mag: 4.5
+  place: 198 km SSW of Panguna, Papua New Guinea
+  time: 1797417051788
+  updated: 1797434181040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ih
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6ih.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6ih
+  ids: ',us7000u6ih,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 13
+  dmin: 4.529
+  rms: 0.48
+  gap: 141
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 198 km SSW of Panguna, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 154.7383
+    - -7.9496
+    - 10
+  depth: 10
+content_hash: 98b18eca097819604a42726ee9914d67ea1a9be3b6d9c8928f6b1f2b4f70ce9f

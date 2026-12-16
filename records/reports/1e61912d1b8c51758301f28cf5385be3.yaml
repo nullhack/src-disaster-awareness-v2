@@ -1,0 +1,47 @@
+schema: 2
+id: 1e61912d1b8c51758301f28cf5385be3
+source: USGS
+source_id: us7000u6hu
+incident_type: Earthquake
+name: Earthquake M4.6 Kimbe, Papua New Guinea 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: West New Britain
+  locality: Kimbe
+raw_fields:
+  mag: 4.6
+  place: 3 km E of Kimbe, Papua New Guinea
+  time: 1797408542169
+  updated: 1797410294040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6hu.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u6hu
+  ids: ',us7000u6hu,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 35
+  dmin: 2.401
+  rms: 0.97
+  gap: 100
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 3 km E of Kimbe, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 150.1676
+    - -5.5514
+    - 106.562
+  depth: 106.562
+content_hash: be0674b9b2de6e921c2a2d0ba9f83ba69e8e9c5bc3b132310d342f09f7c0a986

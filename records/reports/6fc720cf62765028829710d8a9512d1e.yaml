@@ -1,0 +1,47 @@
+schema: 2
+id: 6fc720cf62765028829710d8a9512d1e
+source: USGS
+source_id: us7000u6hb
+incident_type: Earthquake
+name: Earthquake M5.4 El Palmarcito, Guatemala 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: San Marcos
+  locality: El Palmarcito
+raw_fields:
+  mag: 5.4
+  place: 91 km SW of El Palmarcito, Mexico
+  time: 1797400789675
+  updated: 1797408441883
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6hb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6hb.geojson
+  felt: null
+  cdi: null
+  mmi: 3.877
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u6hb
+  ids: ',us7000u6hb,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 76
+  dmin: 2.117
+  rms: 1.07
+  gap: 151
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 91 km SW of El Palmarcito, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -93.887
+    - 14.994
+    - 47.581
+  depth: 47.581
+content_hash: ab0d302dc55645dd4a00bee617c67fada779d4a1987dbca139ee2ff2d2a711a8

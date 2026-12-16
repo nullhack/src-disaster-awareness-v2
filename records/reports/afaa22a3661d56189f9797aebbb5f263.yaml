@@ -1,0 +1,47 @@
+schema: 2
+id: afaa22a3661d56189f9797aebbb5f263
+source: USGS
+source_id: us7000u6ik
+incident_type: Earthquake
+name: Earthquake M5.2 Ocean 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.2
+  place: southeast of Easter Island
+  time: 1797418439428
+  updated: 1797419752040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ik
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6ik.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u6ik
+  ids: ',us7000u6ik,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 44
+  dmin: 11.491
+  rms: 0.42
+  gap: 86
+  magType: mww
+  type: earthquake
+  title: M 5.2 - southeast of Easter Island
+  geometry:
+    type: Point
+    coordinates:
+    - -100.7414
+    - -35.9789
+    - 10
+  depth: 10
+content_hash: fe7d924e05f58841198ac6c640480ad2968bf4b48f8dec7218f35003221d70dc

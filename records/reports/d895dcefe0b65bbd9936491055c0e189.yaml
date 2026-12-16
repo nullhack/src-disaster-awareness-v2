@@ -1,0 +1,47 @@
+schema: 2
+id: d895dcefe0b65bbd9936491055c0e189
+source: USGS
+source_id: us6000udyh
+incident_type: Earthquake
+name: Earthquake M4.7 Port Mathurin, Mauritius 2026-11-22
+report_date: '2026-11-22'
+news_searched_at: ''
+places:
+- country_code: MU
+  subdivision: Rodrigues Island
+  locality: Port Mathurin
+raw_fields:
+  mag: 4.7
+  place: 215 km ENE of Port Mathurin, Mauritius
+  time: 1795330410133
+  updated: 1797408465040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udyh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udyh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000udyh
+  ids: ',us6000udyh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 49
+  dmin: 2.015
+  rms: 1.11
+  gap: 59
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 215 km ENE of Port Mathurin, Mauritius
+  geometry:
+    type: Point
+    coordinates:
+    - 65.1416
+    - -18.6293
+    - 10
+  depth: 10
+content_hash: c8a923e090f616b4a54851017a3ece87aa7e2ed367127c5a1a0e185043be80ab

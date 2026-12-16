@@ -1,0 +1,65 @@
+schema: 2
+id: b8264069d1675213a3ccb418215abd4f
+source: GDACS
+source_id: '1582867'
+incident_type: Earthquake
+name: Earthquake M5.0 Russia 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5M, Depth:81.994km) in Russia 16/12/2026 09:47 UTC, Few people affected in 100km.
+  description: On 12/16/2026 9:47:06 AM, an earthquake occurred in Russia potentially affecting Few people affected in 100km. The earthquake had Magnitude 5M, Depth:81.994km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752804_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582867
+  pubDate: Wed, 16 Dec 2026 10:49:24 GMT
+  dateadded: Wed, 16 Dec 2026 10:49:24 GMT
+  datemodified: Wed, 16 Dec 2026 10:49:24 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 16 Dec 2026 09:47:06 GMT
+  todate: Wed, 16 Dec 2026 09:47:06 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582867
+  guid_isPermaLink: 'false'
+  geo_lat: 48.4697
+  geo_long: 154.3261
+  bbox: 150.3261 158.3261 44.4697 52.4697
+  point: 48.4697 154.3261
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582867/cap_1582867.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582867'
+  episodeid: '1752804'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5M, Depth:82km
+  severity_unit: M
+  severity_value: '5'
+  population: Few people affected in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '126'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: e99a30caad61d0bb302804c38dc9e923c927e71304a24f13ee9b0139f9aa9116
