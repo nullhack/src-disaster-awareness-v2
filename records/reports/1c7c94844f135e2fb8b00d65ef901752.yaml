@@ -1,0 +1,47 @@
+schema: 2
+id: 1c7c94844f135e2fb8b00d65ef901752
+source: USGS
+source_id: us6000udqv
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-11-20
+report_date: '2026-11-20'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Antarctic Peninsula
+  time: 1795166132774
+  updated: 1797495504040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udqv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udqv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000udqv
+  ids: ',us6000udqv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 0.864
+  rms: 0.9
+  gap: 80
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Antarctic Peninsula
+  geometry:
+    type: Point
+    coordinates:
+    - -62.1195
+    - -65.0359
+    - 10
+  depth: 10
+content_hash: c5bd865b15539f7603c2538dc2d0be1b7442988d92b7344219dfa5fa2a92c158

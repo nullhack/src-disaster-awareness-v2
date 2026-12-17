@@ -1,0 +1,47 @@
+schema: 2
+id: 7fc4aeaa5e09570399c818e9b79c7cfd
+source: USGS
+source_id: us6000uf2c
+incident_type: Earthquake
+name: Earthquake M4.6 Mauritius - Reunion region, Mauritius 2026-11-25
+report_date: '2026-11-25'
+news_searched_at: ''
+places:
+- country_code: MU
+  subdivision: Rodrigues Island
+  locality: Mauritius - Reunion region
+raw_fields:
+  mag: 4.6
+  place: Mauritius - Reunion region
+  time: 1795594683310
+  updated: 1797510388040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf2c
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf2c.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000uf2c
+  ids: ',us6000uf2c,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 26
+  dmin: 3.149
+  rms: 0.48
+  gap: 57
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Mauritius - Reunion region
+  geometry:
+    type: Point
+    coordinates:
+    - 65.7957
+    - -17.5928
+    - 10
+  depth: 10
+content_hash: e0fa47395bcf58388c6ff8951a1ce7a816a013b12bad6b6a55c4e797d193ab41

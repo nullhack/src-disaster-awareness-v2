@@ -1,0 +1,47 @@
+schema: 2
+id: 45ddb944e0665984b31bbf6116c1fa63
+source: USGS
+source_id: us6000ueuz
+incident_type: Earthquake
+name: Earthquake M4.5 Vilyuchinsk, Russia 2026-11-24
+report_date: '2026-11-24'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Vilyuchinsk
+raw_fields:
+  mag: 4.5
+  place: 179 km SSE of Vilyuchinsk, Russia
+  time: 1795537218982
+  updated: 1797522341040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueuz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueuz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ueuz
+  ids: ',us6000ueuz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 57
+  dmin: 1.636
+  rms: 0.95
+  gap: 127
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 179 km SSE of Vilyuchinsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 159.5694
+    - 51.4898
+    - 28.214
+  depth: 28.214
+content_hash: 704794b5a9e3f533770cdfbf36a010c06f5918fd1855de525fd7e8c777be3646

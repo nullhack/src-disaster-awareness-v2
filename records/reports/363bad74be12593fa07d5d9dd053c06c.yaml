@@ -1,0 +1,47 @@
+schema: 2
+id: 363bad74be12593fa07d5d9dd053c06c
+source: USGS
+source_id: us7000u6s0
+incident_type: Earthquake
+name: Earthquake M4.8 Ocean 2026-12-17
+report_date: '2026-12-17'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.8
+  place: 167 km SSE of King Cove, Alaska
+  time: 1797503111042
+  updated: 1797525703840
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6s0.geojson
+  felt: null
+  cdi: null
+  mmi: 2.347
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u6s0
+  ids: ',aka2026yxgmzw,us7000u6s0,'
+  sources: ',ak,us,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 83
+  dmin: 1.752
+  rms: 1
+  gap: 163
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 167 km SSE of King Cove, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -161.1537
+    - 53.7164
+    - 10
+  depth: 10
+content_hash: 582a91f26a48678a2ef097197643aed231b041fb03801d1c87041f7a217a61ef

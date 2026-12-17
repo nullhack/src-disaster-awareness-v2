@@ -1,0 +1,47 @@
+schema: 2
+id: b9e4a75946b65656badfa71e8728e107
+source: USGS
+source_id: us6000ud5i
+incident_type: Earthquake
+name: Earthquake M4.6 Kuqa, China 2026-11-24
+report_date: '2026-11-24'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Xinjiang Uygur Zizhiqu
+  locality: Kuqa
+raw_fields:
+  mag: 4.6
+  place: 30 km NW of Kuqa, China
+  time: 1795506019355
+  updated: 1797519489040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud5i
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ud5i.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ud5i
+  ids: ',us6000ud5i,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 28
+  dmin: 2.745
+  rms: 1.11
+  gap: 108
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 30 km NW of Kuqa, China
+  geometry:
+    type: Point
+    coordinates:
+    - 82.6534
+    - 41.8902
+    - 10
+  depth: 10
+content_hash: a9e5525b2eb6ef7243ab7a105589a823e7f12a249785150fb774eb300559f9ee

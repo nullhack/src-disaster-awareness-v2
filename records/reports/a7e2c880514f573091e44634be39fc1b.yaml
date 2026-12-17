@@ -1,0 +1,47 @@
+schema: 2
+id: a7e2c880514f573091e44634be39fc1b
+source: USGS
+source_id: us6000uejp
+incident_type: Earthquake
+name: Earthquake M4.5 Cilacap, Indonesia 2026-11-23
+report_date: '2026-11-23'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Yogyakarta
+  locality: Cilacap
+raw_fields:
+  mag: 4.5
+  place: 56 km SSE of Cilacap, Indonesia
+  time: 1795411077682
+  updated: 1797527527040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uejp
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uejp.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uejp
+  ids: ',us6000uejp,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 16
+  dmin: 4.06
+  rms: 0.82
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 56 km SSE of Cilacap, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 109.1393
+    - -8.2226
+    - 81.469
+  depth: 81.469
+content_hash: 8402a1be132be4ee754fa94c093af8e4caaed4fa035d5440d230bf949bd2d36f

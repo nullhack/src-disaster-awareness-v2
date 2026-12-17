@@ -1,0 +1,47 @@
+schema: 2
+id: 4a9ff89dcd0b575094e5359533ab888a
+source: USGS
+source_id: us7000u6rk
+incident_type: Earthquake
+name: Earthquake M5.0 Africa, South Africa 2026-12-17
+report_date: '2026-12-17'
+news_searched_at: ''
+places:
+- country_code: ZA
+  subdivision: ''
+  locality: Africa
+raw_fields:
+  mag: 5
+  place: south of Africa
+  time: 1797495527039
+  updated: 1797496571040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6rk.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u6rk
+  ids: ',us7000u6rk,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 36
+  dmin: 20.649
+  rms: 0.59
+  gap: 102
+  magType: mb
+  type: earthquake
+  title: M 5.0 - south of Africa
+  geometry:
+    type: Point
+    coordinates:
+    - 25.7779
+    - -52.726
+    - 10
+  depth: 10
+content_hash: c571b15f2f01e577c118b025822fab4ae3fa65e266f67431b39c13bd973330e3

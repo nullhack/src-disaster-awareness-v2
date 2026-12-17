@@ -1,0 +1,47 @@
+schema: 2
+id: 0df61d819c2e549a9a1bff2355796c2b
+source: USGS
+source_id: us7000u6t1
+incident_type: Earthquake
+name: Earthquake M5.1 Ruteng, Indonesia 2026-12-17
+report_date: '2026-12-17'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Timur
+  locality: Ruteng
+raw_fields:
+  mag: 5.1
+  place: 80 km N of Ruteng, Indonesia
+  time: 1797518217427
+  updated: 1797520312040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6t1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 7000u6t1
+  ids: ',us7000u6t1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 79
+  dmin: 2.917
+  rms: 0.76
+  gap: 65
+  magType: mb
+  type: earthquake
+  title: M 5.1 - 80 km N of Ruteng, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 120.3596
+    - -7.8869
+    - 13.121
+  depth: 13.121
+content_hash: 9bcd663058774ad143272632000a7a0f733d5d18941c8a7e4ace650d106db50b

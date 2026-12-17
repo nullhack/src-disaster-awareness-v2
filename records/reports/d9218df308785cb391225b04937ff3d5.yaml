@@ -1,0 +1,47 @@
+schema: 2
+id: d9218df308785cb391225b04937ff3d5
+source: USGS
+source_id: us6000uejt
+incident_type: Earthquake
+name: Earthquake M4.5 Bridgetown, Barbados 2026-11-23
+report_date: '2026-11-23'
+news_searched_at: ''
+places:
+- country_code: BB
+  subdivision: Saint Michael
+  locality: Bridgetown
+raw_fields:
+  mag: 4.5
+  place: 57 km SW of Bridgetown, Barbados
+  time: 1795415659371
+  updated: 1797530047040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uejt
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uejt.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uejt
+  ids: ',us6000uejt,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 0.587
+  rms: 0.65
+  gap: 142
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 57 km SW of Bridgetown, Barbados
+  geometry:
+    type: Point
+    coordinates:
+    - -60.0302
+    - 12.776
+    - 60.234
+  depth: 60.234
+content_hash: b64562ce0b61611accdefd0856788a5f4ecbacc1c84fd0fcfdf8c36a3daf8b06

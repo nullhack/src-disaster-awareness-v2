@@ -1,0 +1,47 @@
+schema: 2
+id: 203202dd35535e39bf69d55ed6f16e89
+source: USGS
+source_id: us6000ueup
+incident_type: Earthquake
+name: Earthquake M4.7 South Sandwich Islands region, South Georgia and the South Sandwich Islands 2026-11-24
+report_date: '2026-11-24'
+news_searched_at: ''
+places:
+- country_code: GS
+  subdivision: ''
+  locality: South Sandwich Islands region
+raw_fields:
+  mag: 4.7
+  place: South Sandwich Islands region
+  time: 1795515493790
+  updated: 1797528792040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueup
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ueup.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ueup
+  ids: ',us6000ueup,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 36
+  dmin: 5.959
+  rms: 0.56
+  gap: 112
+  magType: mb
+  type: earthquake
+  title: M 4.7 - South Sandwich Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -26.4089
+    - -55.6143
+    - 10
+  depth: 10
+content_hash: 63cecb4ebd47e3f8f7bdff722fcc49d624eae4f296f4614aa9ccac71ebc9921d
