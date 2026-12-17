@@ -1,0 +1,65 @@
+schema: 2
+id: b9dd69450b4c53679348e49518a76bd3
+source: GDACS
+source_id: '1582966'
+incident_type: Earthquake
+name: Earthquake M4.9 Russia 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.9M, Depth:10km) in Russia 16/12/2026 23:36 UTC, 3 thousand in 100km.
+  description: On 12/16/2026 11:36:59 PM, an earthquake occurred in Russia potentially affecting 3 thousand in 100km. The earthquake had Magnitude 4.9M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1752915_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1582966
+  pubDate: Thu, 17 Dec 2026 00:07:39 GMT
+  dateadded: Thu, 17 Dec 2026 00:07:39 GMT
+  datemodified: Thu, 17 Dec 2026 00:17:08 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 16 Dec 2026 23:36:59 GMT
+  todate: Wed, 16 Dec 2026 23:36:59 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1582966
+  guid_isPermaLink: 'false'
+  geo_lat: 59.4585
+  geo_long: 163.9458
+  bbox: 159.9458 167.9458 55.4585 63.4585
+  point: 59.4585 163.9458
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1582966/cap_1582966.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1582966'
+  episodeid: '1752915'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.9M, Depth:10km
+  severity_unit: M
+  severity_value: '4.9'
+  population: 3 thousand in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '3244'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 65af5f818455cfacb7b2ec301bad1953a7fb048ed7187efd8518cda0ea3dc385

@@ -1,0 +1,47 @@
+schema: 2
+id: 82fa3dbaa85452c2ab3dbc30f30781a8
+source: USGS
+source_id: us6000udnu
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-11-19
+report_date: '2026-11-19'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Kermadec Islands region
+  time: 1795051007566
+  updated: 1797467992040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udnu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udnu.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000udnu
+  ids: ',us6000udnu,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 21
+  dmin: 1.904
+  rms: 0.93
+  gap: 182
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Kermadec Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -177.8325
+    - -31.1536
+    - 10
+  depth: 10
+content_hash: fe68395886c5f9e56dd9d2e4089854c920300d97a2c823d5fdc7e11e6d245a98

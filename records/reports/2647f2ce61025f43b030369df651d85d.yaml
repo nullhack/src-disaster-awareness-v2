@@ -1,0 +1,47 @@
+schema: 2
+id: 2647f2ce61025f43b030369df651d85d
+source: USGS
+source_id: us7000u6m1
+incident_type: Earthquake
+name: Earthquake M4.9 Ossora, Russia 2026-12-16
+report_date: '2026-12-16'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: Kamchatskiy kray
+  locality: Ossora
+raw_fields:
+  mag: 4.9
+  place: 64 km NE of Ossora, Russia
+  time: 1797454167493
+  updated: 1797455521040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6m1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6m1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u6m1
+  ids: ',us7000u6m1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 61
+  dmin: 6.714
+  rms: 0.68
+  gap: 91
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 64 km NE of Ossora, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 163.9877
+    - 59.5955
+    - 10
+  depth: 10
+content_hash: 584ae5a8b253e7745d3d3d4852647f0b09f2bcaa23539d042b7b5bfbf5a27b89
