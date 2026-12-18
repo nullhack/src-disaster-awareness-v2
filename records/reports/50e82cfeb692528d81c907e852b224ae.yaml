@@ -1,0 +1,47 @@
+schema: 2
+id: 50e82cfeb692528d81c907e852b224ae
+source: USGS
+source_id: us7000u71r
+incident_type: Earthquake
+name: Earthquake M4.8 Sigatoka, Fiji 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: Kadavu
+  locality: Sigatoka
+raw_fields:
+  mag: 4.8
+  place: 296 km S of Sigatoka, Fiji
+  time: 1797588803622
+  updated: 1797596440040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u71r.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u71r
+  ids: ',us7000u71r,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 3.14
+  rms: 0.5
+  gap: 100
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 296 km S of Sigatoka, Fiji
+  geometry:
+    type: Point
+    coordinates:
+    - 177.2728
+    - -20.8146
+    - 10
+  depth: 10
+content_hash: 6675898cb5b4961a70947f4d3a16b03e8a57f788120cc45335217fbfc8f33bd1

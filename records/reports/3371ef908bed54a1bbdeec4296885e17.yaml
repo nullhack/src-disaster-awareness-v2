@@ -1,0 +1,47 @@
+schema: 2
+id: 3371ef908bed54a1bbdeec4296885e17
+source: USGS
+source_id: us7000u71v
+incident_type: Earthquake
+name: Earthquake M4.5 San Pedro de Atacama, Chile 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Antofagasta
+  locality: San Pedro de Atacama
+raw_fields:
+  mag: 4.5
+  place: 48 km SE of San Pedro de Atacama, Chile
+  time: 1797589762052
+  updated: 1797595582040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u71v
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u71v.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u71v
+  ids: ',us7000u71v,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 123
+  dmin: 0.395
+  rms: 1.06
+  gap: 47
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 48 km SE of San Pedro de Atacama, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -67.831
+    - -23.1834
+    - 119.581
+  depth: 119.581
+content_hash: 9c036b556e864bdcc657ac6d00155add9baf32373383a408c2a6ded53d4cc703

@@ -1,0 +1,65 @@
+schema: 2
+id: 24ec56036d0a5ccd8a9061ae181f9ba0
+source: GDACS
+source_id: '1583198'
+incident_type: Earthquake
+name: Earthquake M7.1 Russia 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 7.1M, Depth:79.744km) in Russia 18/12/2026 12:54 UTC, 7 thousand in MMI VI.
+  description: On 12/18/2026 12:54:45 PM, an earthquake occurred in Russia potentially affecting 7 thousand in MMI VI. The earthquake had Magnitude 7.1M, Depth:79.744km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753171_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583198
+  pubDate: Fri, 18 Dec 2026 13:07:07 GMT
+  dateadded: Fri, 18 Dec 2026 13:07:07 GMT
+  datemodified: Fri, 18 Dec 2026 14:59:09 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 18 Dec 2026 12:54:45 GMT
+  todate: Fri, 18 Dec 2026 12:54:45 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583198
+  guid_isPermaLink: 'false'
+  geo_lat: 44.0264
+  geo_long: 147.6085
+  bbox: 143.6085 151.6085 40.0264 48.0264
+  point: 44.0264 147.6085
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583198/cap_1583198.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0.09'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583198'
+  episodeid: '1753171'
+  calculationtype: tsunami
+  severity: Magnitude 7.1M, Depth:79.7km
+  severity_unit: M
+  severity_value: '7.1'
+  population: 7 thousand in MMI VI
+  population_unit: in MMI VI
+  population_value: '7449'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 369091d1c25f3d40887b7857e63531f51a436ffdda915949e10f2aea04b8b681

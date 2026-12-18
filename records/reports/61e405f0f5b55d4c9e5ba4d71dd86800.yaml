@@ -1,0 +1,47 @@
+schema: 2
+id: 61e405f0f5b55d4c9e5ba4d71dd86800
+source: USGS
+source_id: us7000u6yx
+incident_type: Earthquake
+name: Earthquake M5.9 Ende, Indonesia 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: '2026-12-18T17:43:27Z'
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Timur
+  locality: Ende
+raw_fields:
+  mag: 5.9
+  place: 76 km SSW of Ende, Indonesia
+  time: 1797577608168
+  updated: 1797587548140
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6yx
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6yx.geojson
+  felt: 2
+  cdi: 3.4
+  mmi: 3.984
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 536
+  net: us
+  code: 7000u6yx
+  ids: ',us7000u6yx,'
+  sources: ',us,'
+  types: ',dyfi,losspager,origin,phase-data,shakemap,'
+  nst: 89
+  dmin: 4.735
+  rms: 1.01
+  gap: 36
+  magType: mww
+  type: earthquake
+  title: M 5.9 - 76 km SSW of Ende, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 121.3981
+    - -9.4871
+    - 104.467
+  depth: 104.467
+content_hash: e3740db95fca8d275b5433a4aef513fd76d6120e15dc2f91c47896be071fa37e

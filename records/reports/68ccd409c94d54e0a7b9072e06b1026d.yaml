@@ -1,0 +1,65 @@
+schema: 2
+id: 68ccd409c94d54e0a7b9072e06b1026d
+source: GDACS
+source_id: '1583181'
+incident_type: Earthquake
+name: Earthquake M4.9 Temotu, Vanuatu 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Temotu
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.9M, Depth:10km) in Vanuatu 18/12/2026 08:57 UTC, No people affected in 100km.
+  description: On 12/18/2026 8:57:58 AM, an earthquake occurred in Vanuatu potentially affecting No people affected in 100km. The earthquake had Magnitude 4.9M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753149_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583181
+  pubDate: Fri, 18 Dec 2026 09:17:02 GMT
+  dateadded: Fri, 18 Dec 2026 09:17:02 GMT
+  datemodified: Fri, 18 Dec 2026 09:17:02 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 18 Dec 2026 08:57:58 GMT
+  todate: Fri, 18 Dec 2026 08:57:58 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583181
+  guid_isPermaLink: 'false'
+  geo_lat: -12.3537
+  geo_long: 165.7096
+  bbox: 161.7096 169.7096 -16.3537 -8.3537
+  point: -12.3537 165.7096
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583181/cap_1583181.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583181'
+  episodeid: '1753149'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.9M, Depth:10km
+  severity_unit: M
+  severity_value: '4.9'
+  population: Few people affected in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '398'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: VUT
+  country: Vanuatu
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 778d914da3ffb291740895a05beed28079cac8516b0862f747dfdf3bd8a179c1

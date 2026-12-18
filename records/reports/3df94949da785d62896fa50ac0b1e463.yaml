@@ -1,0 +1,47 @@
+schema: 2
+id: 3df94949da785d62896fa50ac0b1e463
+source: USGS
+source_id: us7000u727
+incident_type: Earthquake
+name: Earthquake M7.1 Hokkaido, Japan 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: '2026-12-18T17:43:27Z'
+places:
+- country_code: JP
+  subdivision: Hokkaido
+  locality: Hokkaido
+raw_fields:
+  mag: 7.1
+  place: East of Hokkaido, Japan
+  time: 1797598485853
+  updated: 1797611434024
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u727.geojson
+  felt: 35
+  cdi: 6
+  mmi: 6.622
+  alert: yellow
+  status: reviewed
+  tsunami: 1
+  sig: 797
+  net: us
+  code: 7000u727
+  ids: ',attq8rv9,us7000u727,'
+  sources: ',at,us,'
+  types: ',dyfi,earthquake-name,general-text,ground-failure,impact-link,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 132
+  dmin: 3.618
+  rms: 0.91
+  gap: 36
+  magType: mww
+  type: earthquake
+  title: M 7.1 - East of Hokkaido, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 147.6085
+    - 44.0264
+    - 79.744
+  depth: 79.744
+content_hash: 81239aed0abed55d9cee9372f3feb71c1e3bbadb457d9b3d217e9e4a229fb59f
