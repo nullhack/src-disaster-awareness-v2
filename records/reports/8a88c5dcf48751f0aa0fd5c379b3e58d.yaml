@@ -1,0 +1,47 @@
+schema: 2
+id: 8a88c5dcf48751f0aa0fd5c379b3e58d
+source: USGS
+source_id: us6000udhb
+incident_type: Earthquake
+name: Earthquake M4.5 Itháki, Greece 2026-11-25
+report_date: '2026-11-25'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Ionía Nísia
+  locality: Itháki
+raw_fields:
+  mag: 4.5
+  place: 6 km WSW of Itháki, Greece
+  time: 1795630078654
+  updated: 1797535701040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000udhb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000udhb.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000udhb
+  ids: ',us6000udhb,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 80
+  dmin: 1.486
+  rms: 0.8
+  gap: 84
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 6 km WSW of Itháki, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 20.6457
+    - 38.3441
+    - 41.804
+  depth: 41.804
+content_hash: 1426a170742abc02a84ce8678c92206e2f8dc198cba3e4f0d4d61c1a32883a10

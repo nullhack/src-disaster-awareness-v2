@@ -1,0 +1,47 @@
+schema: 2
+id: c19e4c82e2a0556d9cfe7239e19bd274
+source: USGS
+source_id: aka2026ynckye
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-11
+report_date: '2026-12-11'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: 235 km W of Adak, Alaska
+  time: 1797027986063
+  updated: 1797548065848
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynckye
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ynckye.geojson
+  felt: null
+  cdi: null
+  mmi: 4.431
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: ak
+  code: a2026ynckye
+  ids: ',aka2026ynckye,'
+  sources: ',ak,'
+  types: ',origin,phase-data,shakemap,'
+  nst: 70
+  dmin: 0.4
+  rms: 1.4
+  gap: 168
+  magType: ml
+  type: earthquake
+  title: M 4.7 - 235 km W of Adak, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -179.989
+    - 51.509
+    - 5
+  depth: 5
+content_hash: 4705901df148fa169c794e6bc39afc40d92455fad9e1f5bfcac8a06fc9771a13

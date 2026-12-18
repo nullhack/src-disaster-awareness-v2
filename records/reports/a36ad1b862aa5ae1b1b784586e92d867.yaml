@@ -1,0 +1,47 @@
+schema: 2
+id: a36ad1b862aa5ae1b1b784586e92d867
+source: USGS
+source_id: us7000u6xp
+incident_type: Earthquake
+name: Earthquake M4.5 Ambon, Timor-Leste 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Lautém
+  locality: Ambon
+raw_fields:
+  mag: 4.5
+  place: 277 km SSW of Ambon, Indonesia
+  time: 1797558056707
+  updated: 1797559105040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6xp
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6xp.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6xp
+  ids: ',us7000u6xp,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 13
+  dmin: 7.33
+  rms: 1.01
+  gap: 173
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 277 km SSW of Ambon, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 127.0568
+    - -5.932
+    - 10
+  depth: 10
+content_hash: e9d6a5e68ef6b1023f2e6e29f8d04ee8d817b3886d916d7491c3bd5414994c9e

@@ -1,0 +1,47 @@
+schema: 2
+id: 47268f76a56a56828338098eba71efc1
+source: USGS
+source_id: us6000ud9h
+incident_type: Earthquake
+name: Earthquake M4.6 Kushima, Japan 2026-11-24
+report_date: '2026-11-24'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Kagoshima
+  locality: Kushima
+raw_fields:
+  mag: 4.6
+  place: 47 km SSE of Kushima, Japan
+  time: 1795538447144
+  updated: 1797533001040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud9h
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ud9h.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ud9h
+  ids: ',us6000ud9h,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 97
+  dmin: 0.932
+  rms: 0.77
+  gap: 96
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 47 km SSE of Kushima, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 131.4186
+    - 31.0822
+    - 49.863
+  depth: 49.863
+content_hash: 29d61a757fbb9522ae972afd3576e66f85def6a832032a8369b0b8d7539e2b53

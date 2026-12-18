@@ -1,0 +1,47 @@
+schema: 2
+id: b5b846b0ebfb54d4ba1bd808252ce44a
+source: USGS
+source_id: usd001616m
+incident_type: Earthquake
+name: Earthquake M4.8 South Sandwich Islands region, South Georgia and the South Sandwich Islands 2026-12-17
+report_date: '2026-12-17'
+news_searched_at: ''
+places:
+- country_code: GS
+  subdivision: ''
+  locality: South Sandwich Islands region
+raw_fields:
+  mag: 4.8
+  place: South Sandwich Islands region
+  time: 1797533840125
+  updated: 1797535678040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/usd001616m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: d001616m
+  ids: ',usd001616m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 50
+  dmin: 7.591
+  rms: 0.62
+  gap: 89
+  magType: mb
+  type: earthquake
+  title: M 4.8 - South Sandwich Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - -25.6355
+    - -58.9473
+    - 103.648
+  depth: 103.648
+content_hash: 0be8de09e38d9a53193aa5ccaf61c29dbffa6cc7c88aac2b2d9a3d63586e41eb
