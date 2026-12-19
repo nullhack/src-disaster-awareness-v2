@@ -1,0 +1,47 @@
+schema: 2
+id: 1c7e46e78d9a5c7b8f39f8ce4169efcd
+source: USGS
+source_id: us7000u78b
+incident_type: Earthquake
+name: Earthquake M5.3 Champerico, Guatemala 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Retalhuleu
+  locality: Champerico
+raw_fields:
+  mag: 5.3
+  place: 45 km SSE of Champerico, Guatemala
+  time: 1797653551922
+  updated: 1797657033792
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u78b.geojson
+  felt: 5
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 434
+  net: us
+  code: 7000u78b
+  ids: ',us7000u78b,'
+  sources: ',us,'
+  types: ',dyfi,moment-tensor,origin,phase-data,'
+  nst: 60
+  dmin: 1.985
+  rms: 1.55
+  gap: 159
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 45 km SSE of Champerico, Guatemala
+  geometry:
+    type: Point
+    coordinates:
+    - -91.8242
+    - 13.8943
+    - 35
+  depth: 35
+content_hash: b890dc895fc27650f68664f46a0215be2bb1dad769698ef69ba4c48c6a084fd6

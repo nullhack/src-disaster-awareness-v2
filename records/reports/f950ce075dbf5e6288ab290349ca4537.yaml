@@ -1,0 +1,47 @@
+schema: 2
+id: f950ce075dbf5e6288ab290349ca4537
+source: USGS
+source_id: us7000u74t
+incident_type: Earthquake
+name: Earthquake M4.5 Gorontalo, Indonesia 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Gorontalo
+  locality: Gorontalo
+raw_fields:
+  mag: 4.5
+  place: 123 km WSW of Gorontalo, Indonesia
+  time: 1797617002303
+  updated: 1797618262040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u74t.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u74t
+  ids: ',us7000u74t,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 61
+  dmin: 5.691
+  rms: 0.83
+  gap: 69
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 123 km WSW of Gorontalo, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 121.9855
+    - 0.256
+    - 193.271
+  depth: 193.271
+content_hash: 20363ff268925f8fac1cb86b861b33f2295bc78c3cff5e3a9bb43c9f8796bcda

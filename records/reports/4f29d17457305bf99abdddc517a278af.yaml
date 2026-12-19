@@ -1,0 +1,47 @@
+schema: 2
+id: 4f29d17457305bf99abdddc517a278af
+source: USGS
+source_id: us7000u76p
+incident_type: Earthquake
+name: Earthquake M5.6 Saipan, United States 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: '2026-12-19T05:11:45Z'
+places:
+- country_code: US
+  subdivision: Northern Mariana Islands
+  locality: Saipan
+raw_fields:
+  mag: 5.6
+  place: 244 km N of Saipan, Northern Mariana Islands
+  time: 1797632892078
+  updated: 1797655104857
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76p
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u76p.geojson
+  felt: 1
+  cdi: 2.2
+  mmi: 3.357
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 483
+  net: us
+  code: 7000u76p
+  ids: ',us7000u76p,'
+  sources: ',us,'
+  types: ',dyfi,event-sequence,losspager,oaf,origin,phase-data,shakemap,'
+  nst: 98
+  dmin: 2.169
+  rms: 1.18
+  gap: 58
+  magType: mb
+  type: earthquake
+  title: M 5.6 - 244 km N of Saipan, Northern Mariana Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 145.9585
+    - 17.4092
+    - 112.588
+  depth: 112.588
+content_hash: 090865e50577fcc703cb937f4948d546cd1a6f0a836d49cc9aa3e1370842de01

@@ -1,0 +1,47 @@
+schema: 2
+id: 4a7859c31f1455aa95f6b945fe48ed26
+source: USGS
+source_id: us7000u72q
+incident_type: Earthquake
+name: Earthquake M4.5 Ha, Bhutan 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: BT
+  subdivision: Haa
+  locality: Ha
+raw_fields:
+  mag: 4.5
+  place: 11 km SW of Ha, Bhutan
+  time: 1797603633848
+  updated: 1797626595040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72q
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u72q.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u72q
+  ids: ',us7000u72q,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 37
+  dmin: 8
+  rms: 0.63
+  gap: 94
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 11 km SW of Ha, Bhutan
+  geometry:
+    type: Point
+    coordinates:
+    - 89.2048
+    - 27.3048
+    - 10
+  depth: 10
+content_hash: c8ac8ae434b9a06580da2779b9f0d363e0a3ed359e3451a44aaf99f9c74fb0ec

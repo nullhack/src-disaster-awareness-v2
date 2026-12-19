@@ -1,0 +1,47 @@
+schema: 2
+id: 286cb99b6e4858dfa5d5cb67b434f650
+source: USGS
+source_id: us7000u76d
+incident_type: Earthquake
+name: Earthquake M5.0 Puerto Madero, Guatemala 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: San Marcos
+  locality: Puerto Madero
+raw_fields:
+  mag: 5
+  place: 57 km WSW of Puerto Madero, Mexico
+  time: 1797631883794
+  updated: 1797632990040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u76d
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u76d.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u76d
+  ids: ',us7000u76d,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 74
+  dmin: 1.88
+  rms: 0.99
+  gap: 144
+  magType: mww
+  type: earthquake
+  title: M 5.0 - 57 km WSW of Puerto Madero, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -92.9272
+    - 14.553
+    - 86.06
+  depth: 86.06
+content_hash: 45a4909dc34aa24774047e84de9bf4d314d3eed6261802ebc310284a0263625f

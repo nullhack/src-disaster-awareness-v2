@@ -1,0 +1,47 @@
+schema: 2
+id: a3e6325af49c5896bcefa563e3bf7610
+source: USGS
+source_id: us7000u789
+incident_type: Earthquake
+name: Earthquake M4.6 Nyaungdon, Myanmar 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: MM
+  subdivision: Ayeyarwady
+  locality: Nyaungdon
+raw_fields:
+  mag: 4.6
+  place: 16 km S of Nyaungdon, Burma (Myanmar)
+  time: 1797652835529
+  updated: 1797653784040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u789.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u789
+  ids: ',us7000u789,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 3.25
+  rms: 0.52
+  gap: 99
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)
+  geometry:
+    type: Point
+    coordinates:
+    - 95.6609
+    - 16.9002
+    - 10
+  depth: 10
+content_hash: 32242456f25cbdedced4a81348e7c07d0f4b1097bbcb556da4ef209f8c7a9d92

@@ -1,0 +1,47 @@
+schema: 2
+id: ac2148a20e8e5bb58f60409fdc191065
+source: USGS
+source_id: us7000u72r
+incident_type: Earthquake
+name: Earthquake M4.5 San Antonio de los Cobres, Argentina 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: San Antonio de los Cobres
+raw_fields:
+  mag: 4.5
+  place: 90 km WNW of San Antonio de los Cobres, Argentina
+  time: 1797603858411
+  updated: 1797627525040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72r
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u72r.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u72r
+  ids: ',us7000u72r,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 33
+  dmin: 1.323
+  rms: 0.68
+  gap: 35
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 90 km WNW of San Antonio de los Cobres, Argentina
+  geometry:
+    type: Point
+    coordinates:
+    - -67.1044
+    - -23.8365
+    - 179.254
+  depth: 179.254
+content_hash: 810f70a1cbe015c92b582b4d30ee4aaad5be12c888fb6c448d1f8a73991aeb34

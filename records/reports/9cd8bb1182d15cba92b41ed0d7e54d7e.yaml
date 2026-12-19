@@ -1,0 +1,47 @@
+schema: 2
+id: 9cd8bb1182d15cba92b41ed0d7e54d7e
+source: USGS
+source_id: us7000u775
+incident_type: Earthquake
+name: Earthquake M5.0 Ocean 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5
+  place: central Mid-Atlantic Ridge
+  time: 1797634813875
+  updated: 1797636732040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u775
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u775.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u775
+  ids: ',us7000u775,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 64
+  dmin: 11.678
+  rms: 0.91
+  gap: 49
+  magType: mb
+  type: earthquake
+  title: M 5.0 - central Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -26.4298
+    - 1.0695
+    - 10
+  depth: 10
+content_hash: eb9774ed351ed0060a1e0d8f3efa9470e8f2949d5f290d8afc9043e74aed4ed0

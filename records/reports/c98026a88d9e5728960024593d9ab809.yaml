@@ -1,0 +1,47 @@
+schema: 2
+id: c98026a88d9e5728960024593d9ab809
+source: USGS
+source_id: us7000u77a
+incident_type: Earthquake
+name: Earthquake M4.9 Charikar, Afghanistan 2026-12-18
+report_date: '2026-12-18'
+news_searched_at: ''
+places:
+- country_code: AF
+  subdivision: Parwān
+  locality: Charikar
+raw_fields:
+  mag: 4.9
+  place: 17 km WSW of Charikar, Afghanistan
+  time: 1797636092707
+  updated: 1797643510340
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u77a
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u77a.geojson
+  felt: 7
+  cdi: 5.7
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 373
+  net: us
+  code: 7000u77a
+  ids: ',us7000u77a,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 54
+  dmin: 3.763
+  rms: 1.24
+  gap: 52
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 17 km WSW of Charikar, Afghanistan
+  geometry:
+    type: Point
+    coordinates:
+    - 69.0005
+    - 34.9484
+    - 10
+  depth: 10
+content_hash: 5cf5e258d390aadb397d2983778dee6d63302f9b7ae34a0928c57e1fbfafbce0
