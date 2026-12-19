@@ -1,0 +1,47 @@
+schema: 2
+id: e62b242f392053599c43ef6a22559e0e
+source: USGS
+source_id: us7000u79f
+incident_type: Earthquake
+name: Earthquake M4.6 Astypálaia, Greece 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Nótio Aigaío
+  locality: Astypálaia
+raw_fields:
+  mag: 4.6
+  place: 43 km SE of Astypálaia, Greece
+  time: 1797669045439
+  updated: 1797672256040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u79f.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u79f
+  ids: ',us7000u79f,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 195
+  dmin: 0.819
+  rms: 0.62
+  gap: 50
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 43 km SE of Astypálaia, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 26.6955
+    - 36.2756
+    - 127.872
+  depth: 127.872
+content_hash: 5bd107ef0b5bed4b54c73db11cee543ee8754c0250fde972ce2595eba8230e3c

@@ -1,0 +1,47 @@
+schema: 2
+id: 7f63027cadee55019f92f92abf1e67bc
+source: USGS
+source_id: us7000u79d
+incident_type: Earthquake
+name: Earthquake M4.5 Kimbe, Papua New Guinea 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: East New Britain
+  locality: Kimbe
+raw_fields:
+  mag: 4.5
+  place: 170 km ESE of Kimbe, Papua New Guinea
+  time: 1797668579141
+  updated: 1797675988040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u79d.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u79d
+  ids: ',us7000u79d,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 2.071
+  rms: 0.36
+  gap: 166
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 170 km ESE of Kimbe, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 151.5398
+    - -6.181
+    - 10
+  depth: 10
+content_hash: 6d6649bf3aa365914f91b485cd736c3a3ebcd4df5ebb686beae7572641a6c005

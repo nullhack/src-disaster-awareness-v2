@@ -4,9 +4,9 @@ status: active
 display_name: Earthquake M5.7 Ocean 2026-12-16
 slug: earthquake-m5-7-ocean-2026-12-16
 incident_type: Earthquake
-country_code: ''
-country_name: Global
-region: Global
+country_code: JP
+country_name: Japan
+region: Asia
 first_seen: '2026-12-16'
 event_date: '2026-12-16'
 last_verified_update: '2026-12-17'
@@ -26,8 +26,11 @@ external_keys:
 - source: USGS
   source_id: us7000u6me
   report_id: 078c127f6bbf5d20872857589d5b70bb
+- source: USGS
+  source_id: us7000u6fx
+  report_id: 877e994db1c655c299f66595493e0187
 coverage_counts:
-  reports: 1
+  reports: 2
   news: 1
   logs: 0
   official_sources: 1

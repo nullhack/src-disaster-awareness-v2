@@ -1,0 +1,47 @@
+schema: 2
+id: de9006890c225e1dae24fdc8352da1be
+source: USGS
+source_id: us7000u7ac
+incident_type: Earthquake
+name: Earthquake M4.5 Jurm, Afghanistan 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: AF
+  subdivision: Badakhshān
+  locality: Jurm
+raw_fields:
+  mag: 4.5
+  place: 45 km S of Jurm, Afghanistan
+  time: 1797689638751
+  updated: 1797692597040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7ac.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7ac
+  ids: ',us7000u7ac,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 124
+  dmin: 2.242
+  rms: 0.81
+  gap: 31
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 45 km S of Jurm, Afghanistan
+  geometry:
+    type: Point
+    coordinates:
+    - 70.8944
+    - 36.46
+    - 210.61
+  depth: 210.61
+content_hash: ecc229abf91b6d893e9c26ca8ee1bf1b7b90e33423a0a612d322033dc92ffe2e

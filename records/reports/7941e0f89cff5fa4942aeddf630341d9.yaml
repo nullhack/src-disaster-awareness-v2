@@ -1,0 +1,47 @@
+schema: 2
+id: 7941e0f89cff5fa4942aeddf630341d9
+source: USGS
+source_id: us6000ugrr
+incident_type: Earthquake
+name: Earthquake M4.5 Mungaa, Tanzania 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: TZ
+  subdivision: Singida
+  locality: Mungaa
+raw_fields:
+  mag: 4.5
+  place: 28 km ENE of Mungaa, Tanzania
+  time: 1796020567084
+  updated: 1797684529040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugrr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugrr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugrr
+  ids: ',us6000ugrr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 12
+  dmin: 3.853
+  rms: 0.57
+  gap: 151
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 28 km ENE of Mungaa, Tanzania
+  geometry:
+    type: Point
+    coordinates:
+    - 35.1292
+    - -4.9041
+    - 10
+  depth: 10
+content_hash: ddabbfe2b802ab60bfa1105c723071a21e95e8ffcf1b703e68003afe6590fa3e
