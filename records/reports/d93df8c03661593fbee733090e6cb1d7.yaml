@@ -1,0 +1,47 @@
+schema: 2
+id: d93df8c03661593fbee733090e6cb1d7
+source: USGS
+source_id: us7000u7bx
+incident_type: Earthquake
+name: Earthquake M4.7 Port-Vila, Vanuatu 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Shéfa
+  locality: Port-Vila
+raw_fields:
+  mag: 4.7
+  place: 57 km SW of Port-Vila, Vanuatu
+  time: 1797718673262
+  updated: 1797721380040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7bx.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u7bx
+  ids: ',us7000u7bx,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 30
+  dmin: 4.219
+  rms: 0.7
+  gap: 99
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 57 km SW of Port-Vila, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 167.9554
+    - -18.1242
+    - 35
+  depth: 35
+content_hash: dc958092b7ec70c16877f613b9a9598fad7bac1444656c6443a5147ccfe89701

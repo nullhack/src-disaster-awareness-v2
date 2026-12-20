@@ -1,0 +1,65 @@
+schema: 2
+id: be4d7e45a97a5b1fa11be288c703bccb
+source: GDACS
+source_id: '1583418'
+incident_type: Earthquake
+name: Earthquake M4.7 Russia 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.7M, Depth:61.97km) in Russia 19/12/2026 20:53 UTC, Few people affected in 100km.
+  description: On 12/19/2026 8:53:19 PM, an earthquake occurred in Russia potentially affecting Few people affected in 100km. The earthquake had Magnitude 4.7M, Depth:61.97km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753418_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583418
+  pubDate: Sat, 19 Dec 2026 21:15:40 GMT
+  dateadded: Sat, 19 Dec 2026 21:15:40 GMT
+  datemodified: Sat, 19 Dec 2026 21:33:33 GMT
+  iscurrent: 'true'
+  fromdate: Sat, 19 Dec 2026 20:53:19 GMT
+  todate: Sat, 19 Dec 2026 20:53:19 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583418
+  guid_isPermaLink: 'false'
+  geo_lat: 49.1678
+  geo_long: 155.1675
+  bbox: 151.1675 159.1675 45.1678 53.1678
+  point: 49.1678 155.1675
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583418/cap_1583418.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583418'
+  episodeid: '1753418'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.7M, Depth:62km
+  severity_unit: M
+  severity_value: '4.7'
+  population: Few people affected in MMI>=III
+  population_unit: in MMI>=III
+  population_value: '318'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: c1baacf8404f06a9d31e081a276e14a97cb80bc25950e9126dbbcde3985e76b7

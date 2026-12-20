@@ -1,0 +1,65 @@
+schema: 2
+id: a1cd7c89c841500591b295b03f61531a
+source: GDACS
+source_id: '1583419'
+incident_type: Earthquake
+name: Earthquake M5.8 Van, Türkiye 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: '2026-12-20T04:59:16Z'
+places:
+- country_code: TR
+  subdivision: Van
+  locality: ''
+raw_fields:
+  title: Orange earthquake (Magnitude 5.8M, Depth:10km) in Turkey 19/12/2026 21:36 UTC, 50 thousand (in MMI>=VII).
+  description: On 12/19/2026 9:36:22 PM, an earthquake occurred in Turkey potentially affecting 50 thousand (in MMI>=VII). The earthquake had Magnitude 5.8M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753424_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583419
+  pubDate: Sat, 19 Dec 2026 21:57:25 GMT
+  dateadded: Sat, 19 Dec 2026 21:57:25 GMT
+  datemodified: Sun, 20 Dec 2026 00:02:35 GMT
+  iscurrent: 'true'
+  fromdate: Sat, 19 Dec 2026 21:36:22 GMT
+  todate: Sat, 19 Dec 2026 21:36:22 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ2
+  guid: EQ1583419
+  guid_isPermaLink: 'false'
+  geo_lat: 38.91
+  geo_long: 43.7259
+  bbox: 39.7259 47.7259 34.91 42.91
+  point: 38.91 43.7259
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583419/cap_1583419.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Orange/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Orange
+  alertscore: '1.39463021774616'
+  episodealertlevel: Orange
+  episodealertscore: '2'
+  eventname: ''
+  eventid: '1583419'
+  episodeid: '1753424'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.8M, Depth:10km
+  severity_unit: M
+  severity_value: '5.8'
+  population: 50 thousand (in MMI>=VII)
+  population_unit: (in MMI>=VII)
+  population_value: '53552'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: TUR
+  country: Turkey
+  glide: EQ-2026-000221-TUR
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 0d7caf7474f76a5eeb417e0ef0a45269f5d7a91839dbb2fe46474cbcf68dab74

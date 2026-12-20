@@ -1,0 +1,47 @@
+schema: 2
+id: f239aefa3dc054ffbac017328771200d
+source: USGS
+source_id: us7000u7cg
+incident_type: Earthquake
+name: Earthquake M4.8 Guisa, Cuba 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: CU
+  subdivision: Santiago de Cuba
+  locality: Guisa
+raw_fields:
+  mag: 4.8
+  place: 43 km S of Guisa, Cuba
+  time: 1797726764682
+  updated: 1797733574495
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7cg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7cg.geojson
+  felt: 5
+  cdi: 3.8
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 356
+  net: us
+  code: 7000u7cg
+  ids: ',us7000u7cg,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 74
+  dmin: 1.415
+  rms: 0.8
+  gap: 59
+  magType: mww
+  type: earthquake
+  title: M 4.8 - 43 km S of Guisa, Cuba
+  geometry:
+    type: Point
+    coordinates:
+    - -76.6138
+    - 19.8674
+    - 10
+  depth: 10
+content_hash: b3347ab9a4fc96ac2e4c08587c50ce01af688ff63a44fd8fcae5683b8d7ed055

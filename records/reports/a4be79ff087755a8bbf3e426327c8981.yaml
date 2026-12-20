@@ -1,0 +1,47 @@
+schema: 2
+id: a4be79ff087755a8bbf3e426327c8981
+source: USGS
+source_id: us7000u7bn
+incident_type: Earthquake
+name: Earthquake M5.8 Erciş, Türkiye 2026-12-19
+report_date: '2026-12-19'
+news_searched_at: '2026-12-20T04:59:16Z'
+places:
+- country_code: TR
+  subdivision: Van
+  locality: Erciş
+raw_fields:
+  mag: 5.8
+  place: 34 km ESE of Erciş, Turkey
+  time: 1797716182332
+  updated: 1797742518186
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7bn.geojson
+  felt: 12
+  cdi: 4.2
+  mmi: 7.962
+  alert: yellow
+  status: reviewed
+  tsunami: 0
+  sig: 655
+  net: us
+  code: 7000u7bn
+  ids: ',us7000u7bn,'
+  sources: ',us,'
+  types: ',dyfi,ground-failure,losspager,origin,phase-data,shakemap,'
+  nst: 78
+  dmin: 0.793
+  rms: 0.77
+  gap: 54
+  magType: mww
+  type: earthquake
+  title: M 5.8 - 34 km ESE of Erciş, Turkey
+  geometry:
+    type: Point
+    coordinates:
+    - 43.7259
+    - 38.91
+    - 10
+  depth: 10
+content_hash: db96070d9c7930e7eabb3c3adb1e08f356301c9f463db37c62a726198b88301a

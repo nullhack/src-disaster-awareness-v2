@@ -1,0 +1,47 @@
+schema: 2
+id: b38c104a2e30532a930f36a6dbdcd9c4
+source: USGS
+source_id: us7000u7d7
+incident_type: Earthquake
+name: Earthquake M4.5 Shūsh, Iran 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: IR
+  subdivision: Khūzestān
+  locality: Shūsh
+raw_fields:
+  mag: 4.5
+  place: 15 km SSE of Shūsh, Iran
+  time: 1797738891634
+  updated: 1797740134040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7d7
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7d7.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7d7
+  ids: ',us7000u7d7,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 38
+  dmin: 7.568
+  rms: 0.81
+  gap: 103
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 15 km SSE of Shūsh, Iran
+  geometry:
+    type: Point
+    coordinates:
+    - 48.2911
+    - 32.0558
+    - 10
+  depth: 10
+content_hash: 0285f235ddb6892e288cade58aa48261995fe428ce6467d65df56b1191f349f3

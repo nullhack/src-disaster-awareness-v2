@@ -1,0 +1,47 @@
+schema: 2
+id: 56741ffa6bf25ea1aca8694fce830676
+source: USGS
+source_id: us7000u7da
+incident_type: Earthquake
+name: Earthquake M4.9 Southwest Indian Ridge, India 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: Southwest Indian Ridge
+raw_fields:
+  mag: 4.9
+  place: Southwest Indian Ridge
+  time: 1797739263646
+  updated: 1797740632040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7da
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7da.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u7da
+  ids: ',us7000u7da,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 11.926
+  rms: 0.6
+  gap: 84
+  magType: mww
+  type: earthquake
+  title: M 4.9 - Southwest Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 58.4951
+    - -31.247
+    - 10
+  depth: 10
+content_hash: b490830ae1abc353a1117603223765b0bdb7d019907c3751eb0e4335f9b8ac7f
