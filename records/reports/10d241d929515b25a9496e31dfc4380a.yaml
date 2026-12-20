@@ -1,0 +1,47 @@
+schema: 2
+id: 10d241d929515b25a9496e31dfc4380a
+source: USGS
+source_id: us7000u7ea
+incident_type: Earthquake
+name: Earthquake M5.4 Ocean 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.4
+  place: northern Mid-Atlantic Ridge
+  time: 1797757005246
+  updated: 1797764505793
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ea
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7ea.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u7ea
+  ids: ',us7000u7ea,'
+  sources: ',us,'
+  types: ',losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 97
+  dmin: 8.328
+  rms: 0.74
+  gap: 25
+  magType: mww
+  type: earthquake
+  title: M 5.4 - northern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -27.619
+    - 45.951
+    - 10
+  depth: 10
+content_hash: f4e3c1134ad32a84c2c039f6438d90ed0d59f11c077d00180edfaba0b3e9b768

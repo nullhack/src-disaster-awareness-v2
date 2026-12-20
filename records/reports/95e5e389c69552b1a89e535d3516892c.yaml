@@ -1,0 +1,47 @@
+schema: 2
+id: 95e5e389c69552b1a89e535d3516892c
+source: USGS
+source_id: us7000u7eh
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: southern Mid-Atlantic Ridge
+  time: 1797759855524
+  updated: 1797763300040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7eh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7eh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u7eh
+  ids: ',us7000u7eh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 29.301
+  rms: 0.34
+  gap: 98
+  magType: mb
+  type: earthquake
+  title: M 4.7 - southern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -16.2558
+    - -43.9571
+    - 10
+  depth: 10
+content_hash: 438a668b3336f359176eba09313248ca8138f86fbe4ea6719bbfd80736cb8c6b

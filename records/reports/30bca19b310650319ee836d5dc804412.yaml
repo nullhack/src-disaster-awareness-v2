@@ -1,0 +1,47 @@
+schema: 2
+id: 30bca19b310650319ee836d5dc804412
+source: USGS
+source_id: us7000u6v0
+incident_type: Earthquake
+name: Earthquake M4.5 Abepura, Indonesia 2026-12-10
+report_date: '2026-12-10'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Papua
+  locality: Abepura
+raw_fields:
+  mag: 4.5
+  place: 188 km W of Abepura, Indonesia
+  time: 1796888549993
+  updated: 1797751447040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6v0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u6v0.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u6v0
+  ids: ',us7000u6v0,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 1.752
+  rms: 0.76
+  gap: 71
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 188 km W of Abepura, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 138.9592
+    - -2.2998
+    - 43.006
+  depth: 43.006
+content_hash: d81fe0b0fb20aeb175309a80a89290b121c9aeffbff0bbc645a50d55c809bd47

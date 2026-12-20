@@ -1,0 +1,47 @@
+schema: 2
+id: 1c80f5b6a7f8527b949053a86898f9a5
+source: USGS
+source_id: us7000u7f6
+incident_type: Earthquake
+name: Earthquake M5.2 Neiafu, Tonga 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Vava'u
+  locality: Neiafu
+raw_fields:
+  mag: 5.2
+  place: 185 km NE of Neiafu, Tonga
+  time: 1797772165881
+  updated: 1797773372040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7f6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u7f6
+  ids: ',us7000u7f6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 2.92
+  rms: 0.77
+  gap: 70
+  magType: mww
+  type: earthquake
+  title: M 5.2 - 185 km NE of Neiafu, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -172.5998
+    - -17.6194
+    - 10
+  depth: 10
+content_hash: 04842b0c744945729d4f7c2ad7b2c381c07dc2c3e53dc070f66aabae7462fe99

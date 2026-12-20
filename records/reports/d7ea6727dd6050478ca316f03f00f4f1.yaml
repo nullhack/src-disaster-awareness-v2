@@ -1,0 +1,47 @@
+schema: 2
+id: d7ea6727dd6050478ca316f03f00f4f1
+source: USGS
+source_id: us7000u7ep
+incident_type: Earthquake
+name: Earthquake M4.7 Madang, Papua New Guinea 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Madang
+  locality: Madang
+raw_fields:
+  mag: 4.7
+  place: 60 km E of Madang, Papua New Guinea
+  time: 1797763222785
+  updated: 1797769350040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ep
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7ep.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u7ep
+  ids: ',us7000u7ep,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 3.347
+  rms: 0.78
+  gap: 74
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 60 km E of Madang, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 146.3345
+    - -5.2479
+    - 143.923
+  depth: 143.923
+content_hash: 93e7b2f7b1dfd12a7093945f12e2f02918b1f7e2d680785ecfd113a785e5d0bd

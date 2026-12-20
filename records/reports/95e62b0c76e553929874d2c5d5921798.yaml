@@ -1,0 +1,47 @@
+schema: 2
+id: 95e62b0c76e553929874d2c5d5921798
+source: USGS
+source_id: us7000u7e2
+incident_type: Earthquake
+name: Earthquake M4.9 Ocean 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.9
+  place: southeast of Easter Island
+  time: 1797753670839
+  updated: 1797754607040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7e2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7e2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u7e2
+  ids: ',us7000u7e2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 22.951
+  rms: 1.08
+  gap: 114
+  magType: mb
+  type: earthquake
+  title: M 4.9 - southeast of Easter Island
+  geometry:
+    type: Point
+    coordinates:
+    - -100.3591
+    - -36.1957
+    - 10
+  depth: 10
+content_hash: dca914863723b8a5fe16fde0f8dc584613aed9c67d65af6e843fe9b74aa9442d
