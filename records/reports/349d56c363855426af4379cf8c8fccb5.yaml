@@ -1,0 +1,47 @@
+schema: 2
+id: 349d56c363855426af4379cf8c8fccb5
+source: USGS
+source_id: us7000u7lr
+incident_type: Earthquake
+name: Earthquake M4.5 Ōfunato, Japan 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Iwate
+  locality: Ōfunato
+raw_fields:
+  mag: 4.5
+  place: 20 km SE of Ōfunato, Japan
+  time: 1797858954068
+  updated: 1797866843040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7lr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7lr
+  ids: ',us7000u7lr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 1.941
+  rms: 0.96
+  gap: 190
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 20 km SE of Ōfunato, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 141.9074
+    - 38.9596
+    - 56.682
+  depth: 56.682
+content_hash: 5a119100182993d604aaaf2b88e7f83673cd3dceccd89b2fa9fd2dbb5b1febfa

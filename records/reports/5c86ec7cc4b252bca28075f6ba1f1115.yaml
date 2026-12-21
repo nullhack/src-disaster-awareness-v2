@@ -1,0 +1,47 @@
+schema: 2
+id: 5c86ec7cc4b252bca28075f6ba1f1115
+source: USGS
+source_id: us7000u7nf
+incident_type: Earthquake
+name: Earthquake M4.6 Dampit, Indonesia 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Jawa Timur
+  locality: Dampit
+raw_fields:
+  mag: 4.6
+  place: 136 km S of Dampit, Indonesia
+  time: 1797872202307
+  updated: 1797882380040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7nf.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u7nf
+  ids: ',us7000u7nf,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 35
+  dmin: 7.151
+  rms: 0.68
+  gap: 127
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 136 km S of Dampit, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 112.8761
+    - -9.4352
+    - 35
+  depth: 35
+content_hash: 09c07141f933af3c8695c454b35f53425ece97ee2d6351046724cf6b45297c17

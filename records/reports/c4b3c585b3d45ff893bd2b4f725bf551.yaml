@@ -1,0 +1,47 @@
+schema: 2
+id: c4b3c585b3d45ff893bd2b4f725bf551
+source: USGS
+source_id: us7000u7lg
+incident_type: Earthquake
+name: Earthquake M5.3 Erciş, Türkiye 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: TR
+  subdivision: Van
+  locality: Erciş
+raw_fields:
+  mag: 5.3
+  place: 32 km ESE of Erciş, Turkey
+  time: 1797856837432
+  updated: 1797859039040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7lg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7lg.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 7000u7lg
+  ids: ',us7000u7lg,'
+  sources: ',us,'
+  types: ',moment-tensor,origin,phase-data,'
+  nst: 74
+  dmin: 0.735
+  rms: 0.88
+  gap: 58
+  magType: mb
+  type: earthquake
+  title: M 5.3 - 32 km ESE of Erciş, Turkey
+  geometry:
+    type: Point
+    coordinates:
+    - 43.6766
+    - 38.866
+    - 10
+  depth: 10
+content_hash: 211290f1b8e5148a2c3aec95d820eb1879e4edad55c038471da5142f603787de

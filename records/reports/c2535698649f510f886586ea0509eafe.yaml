@@ -1,0 +1,47 @@
+schema: 2
+id: c2535698649f510f886586ea0509eafe
+source: USGS
+source_id: us7000u7qu
+incident_type: Earthquake
+name: Earthquake M5.5 Ocean 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: '2026-12-21T21:03:37Z'
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.5
+  place: 54 km W of Atka, Alaska
+  time: 1797886024311
+  updated: 1797886898040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7qu.geojson
+  felt: null
+  cdi: null
+  mmi: 3.295
+  alert: null
+  status: reviewed
+  tsunami: 1
+  sig: 465
+  net: us
+  code: 7000u7qu
+  ids: ',attqexqh,aka2026zfliol,us7000u7qu,'
+  sources: ',at,ak,us,'
+  types: ',impact-link,origin,phase-data,shakemap,'
+  nst: 115
+  dmin: 0.484
+  rms: 1.36
+  gap: 95
+  magType: mb
+  type: earthquake
+  title: M 5.5 - 54 km W of Atka, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - -174.9995
+    - 52.2169
+    - 118.503
+  depth: 118.503
+content_hash: d10b619e5223ebceb5766a69af2ffcf522a56951bf21b69429c89954c7a00549

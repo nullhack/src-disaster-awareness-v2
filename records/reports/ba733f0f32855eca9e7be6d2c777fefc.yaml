@@ -1,0 +1,47 @@
+schema: 2
+id: ba733f0f32855eca9e7be6d2c777fefc
+source: USGS
+source_id: us7000u7n8
+incident_type: Earthquake
+name: Earthquake M4.9 Liuli, Malawi 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: MW
+  subdivision: Northern Region
+  locality: Liuli
+raw_fields:
+  mag: 4.9
+  place: 28 km W of Liuli, Tanzania
+  time: 1797871985186
+  updated: 1797873172040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7n8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7n8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u7n8
+  ids: ',us7000u7n8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 38
+  dmin: 7.314
+  rms: 0.67
+  gap: 53
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 28 km W of Liuli, Tanzania
+  geometry:
+    type: Point
+    coordinates:
+    - 34.3729
+    - -11.1023
+    - 10
+  depth: 10
+content_hash: a41ae069723affc63f58fdbf7eaa9cef4001ffaa0a704c44c40e236a98298b7e

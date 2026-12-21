@@ -1,0 +1,47 @@
+schema: 2
+id: 076555ba71bc5f15b36edb2b40344a87
+source: USGS
+source_id: us7000u7kb
+incident_type: Earthquake
+name: Earthquake M5.0 La Cocha, Argentina 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Tucumán
+  locality: La Cocha
+raw_fields:
+  mag: 5
+  place: 8 km NE of La Cocha, Argentina
+  time: 1797837791957
+  updated: 1797882070954
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7kb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7kb.geojson
+  felt: 3
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 386
+  net: us
+  code: 7000u7kb
+  ids: ',us7000u7kb,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 109
+  dmin: 4.297
+  rms: 0.89
+  gap: 57
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 8 km NE of La Cocha, Argentina
+  geometry:
+    type: Point
+    coordinates:
+    - -65.5325
+    - -27.7143
+    - 10
+  depth: 10
+content_hash: 77beb245a7c63fa0d8a1d606443b8346448de4ba6f1379e0e1f654a41416de07
