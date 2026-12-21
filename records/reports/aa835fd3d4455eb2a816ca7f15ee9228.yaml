@@ -1,0 +1,47 @@
+schema: 2
+id: aa835fd3d4455eb2a816ca7f15ee9228
+source: USGS
+source_id: us7000u7j0
+incident_type: Earthquake
+name: Earthquake M4.5 Finschhafen, Papua New Guinea 2026-12-21
+report_date: '2026-12-21'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: Morobe
+  locality: Finschhafen
+raw_fields:
+  mag: 4.5
+  place: 85 km SSW of Finschhafen, Papua New Guinea
+  time: 1797826260728
+  updated: 1797830652040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7j0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7j0.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7j0
+  ids: ',us7000u7j0,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 2.145
+  rms: 0.9
+  gap: 154
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 85 km SSW of Finschhafen, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 147.6117
+    - -7.2934
+    - 46.888
+  depth: 46.888
+content_hash: 456700f65342acfd2ca880a7c65f572dffad2e06cd20ac7c6bb3ec3e1b5e74e0

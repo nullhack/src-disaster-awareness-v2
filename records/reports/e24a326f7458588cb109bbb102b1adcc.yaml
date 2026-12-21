@@ -1,0 +1,47 @@
+schema: 2
+id: e24a326f7458588cb109bbb102b1adcc
+source: USGS
+source_id: us7000u7fm
+incident_type: Earthquake
+name: Earthquake M4.5 El Aguilar, Argentina 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: El Aguilar
+raw_fields:
+  mag: 4.5
+  place: 101 km W of El Aguilar, Argentina
+  time: 1797777663591
+  updated: 1797802833040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fm
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7fm.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7fm
+  ids: ',us7000u7fm,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 1.424
+  rms: 0.79
+  gap: 71
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 101 km W of El Aguilar, Argentina
+  geometry:
+    type: Point
+    coordinates:
+    - -66.6695
+    - -23.2648
+    - 203.268
+  depth: 203.268
+content_hash: 3bcff54c9c2ac95ffdba88ce90510c9b35c580854cf02818ed698b9f5cacedec

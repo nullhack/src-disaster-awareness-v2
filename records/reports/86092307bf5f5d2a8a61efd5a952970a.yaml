@@ -1,0 +1,47 @@
+schema: 2
+id: 86092307bf5f5d2a8a61efd5a952970a
+source: USGS
+source_id: us7000u7fl
+incident_type: Earthquake
+name: Earthquake M4.6 Kūh Sefīd, Iran 2026-12-20
+report_date: '2026-12-20'
+news_searched_at: ''
+places:
+- country_code: IR
+  subdivision: Hormozgān
+  locality: Kūh Sefīd
+raw_fields:
+  mag: 4.6
+  place: 117 km SSE of Kūh Sefīd, Iran
+  time: 1797777423001
+  updated: 1797801704040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7fl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7fl.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u7fl
+  ids: ',us7000u7fl,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 70
+  dmin: 3.453
+  rms: 0.91
+  gap: 78
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 117 km SSE of Kūh Sefīd, Iran
+  geometry:
+    type: Point
+    coordinates:
+    - 57.2327
+    - 28.2863
+    - 10
+  depth: 10
+content_hash: 56e113e32b39b54a207a4759c0f9ea55f91cc21fcb371cc36c3c213f6674b4aa

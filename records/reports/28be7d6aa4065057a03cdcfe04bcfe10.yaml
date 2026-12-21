@@ -1,0 +1,47 @@
+schema: 2
+id: 28be7d6aa4065057a03cdcfe04bcfe10
+source: USGS
+source_id: us6000ugra
+incident_type: Earthquake
+name: Earthquake M4.5 the Fiji Islands, Fiji 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: ''
+  locality: the Fiji Islands
+raw_fields:
+  mag: 4.5
+  place: south of the Fiji Islands
+  time: 1796009119204
+  updated: 1797828367040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugra
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugra.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugra
+  ids: ',us6000ugra,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 22
+  dmin: 5.702
+  rms: 0.54
+  gap: 99
+  magType: mb
+  type: earthquake
+  title: M 4.5 - south of the Fiji Islands
+  geometry:
+    type: Point
+    coordinates:
+    - -179.7234
+    - -23.7516
+    - 510.356
+  depth: 510.356
+content_hash: ae5a50baad39a89ac5a8e1b4a6fbe5eeebc3ea962215ee863aec88a1a95df455
