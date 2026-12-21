@@ -108,6 +108,10 @@ def _resolve_alpha2(raw: str) -> str:
     return _ALIAS_MAP.get(raw.upper(), "")
 
 
+def country_code_from_name(name: str) -> str:
+    return _resolve_alpha2((name or "").strip())
+
+
 def scan_countries(text: str) -> list[tuple[str, str]]:
 
     out: list[tuple[str, str]] = []

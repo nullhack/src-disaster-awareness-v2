@@ -57,7 +57,7 @@ The v2 pipeline uses the same source adapters and decision logic as v1:
 - **Official reports** — USGS (M5.5+ for news monitoring), GDACS (Orange/Red for news monitoring), WHO disease outbreak news, and ERCC daily maps.
 - **News search** — DuckDuckGo candidates are filtered by the DSPy relevance classifier. Reports searched in the last 3 days are skipped; active incidents are repolled. Selected articles are fetched and normalized.
 - **Logs** — unsummarized incident news is summarized only when it passes the minimum-news threshold and the DSPy update check. All news in the batch is linked to the log for provenance.
-- **Submissions** — GitHub issues are fetched, classified, and either imported or sent to `submission-review` for a maintainer decision.
+- **Submissions** — GitHub issues are fetched, classified, and either imported or sent to `submission-review` for a maintainer decision. Unlabeled submissions opened from the public site are claimed automatically.
 
 Run locally with an OpenRouter key:
 
@@ -82,7 +82,7 @@ The model is configured once in `config.toml`:
 
 ```toml
 [openrouter]
-model = "openrouter/deepseek/deepseek-v4.1-flash-1017"
+model = "openrouter/deepseek/deepseek-v4.1-flash-1214"
 ```
 
 For GitHub Actions, add `OPENROUTER_API_KEY` as a repository secret. Scheduled updates still ingest official reports when the secret is absent; news search and log generation are skipped until it is set.
@@ -107,7 +107,7 @@ Use `--force` to replace an existing `records/` and `links/` tree. The migration
 Data workflows call `pages.yml` as a reusable workflow after they push to `data`:
 
 - `update-data` runs twice a day: official ingestion, news search, repoll, then log generation.
-- `process-submissions` runs three times a day and when a maintainer adds `submission-approved` to an issue.
+- `process-submissions` runs three times a day, when a new issue is opened, and when a maintainer adds `submission-approved` to an issue.
 
 Both write to the `data` branch under the shared `data-update` concurrency group, so they cannot race each other.
 

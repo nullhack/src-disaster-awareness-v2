@@ -18,6 +18,7 @@ from dataclasses import dataclass
 from datetime import UTC, datetime
 from urllib.parse import urlparse
 
+from ._countries import country_code_from_name
 from .ai.openrouter import OpenRouterDigester
 from .fetchers import fetch_article
 from .gh_issues import add_label, close, comment, remove_label
@@ -52,6 +53,17 @@ _CATEGORY_HINTS: tuple[tuple[str, str], ...] = (
     ("other", "Other"),
 )
 _MONITORING_LABELS = ("monitoring-request", "monitoring-applied", "monitoring-rejected")
+SITE_SUBMISSION_MARKER = "Submitted from the public site"
+_DISPOSITION_LABELS = frozenset(
+    {
+        PENDING_LABEL,
+        REVIEW_LABEL,
+        APPROVED_LABEL,
+        IMPORTED_LABEL,
+        REJECTED_LABEL,
+        *_MONITORING_LABELS,
+    }
+)
 
 
 @dataclass(frozen=True)
@@ -101,6 +113,45 @@ def _list_approved_issues() -> list[dict]:
     return _list_issues(APPROVED_LABEL, (IMPORTED_LABEL, REJECTED_LABEL, *_MONITORING_LABELS))
 
 
+def _issue_labels(issue: dict) -> set[str]:
+    labels = issue.get("labels") or []
+    return {str(label.get("name") or "") if isinstance(label, dict) else str(label) for label in labels}
+
+
+def _is_unclaimed_site_submission(issue: dict) -> bool:
+    if _issue_labels(issue) & _DISPOSITION_LABELS:
+        return False
+    return SITE_SUBMISSION_MARKER in str(issue.get("body") or "")
+
+
+def _claim_unlabeled_site_submissions() -> list[dict]:
+    out = _gh(
+        [
+            "issue",
+            "list",
+            "--state",
+            "open",
+            "--json",
+            "number,title,body,author,createdAt,url,labels",
+            "--limit",
+            "100",
+        ]
+    )
+    issues = json.loads(out) if out.strip() else []
+    claimed: list[dict] = []
+    for issue in issues:
+        if not _is_unclaimed_site_submission(issue):
+            continue
+        number = int(issue["number"])
+        try:
+            add_label(number, PENDING_LABEL)
+        except RuntimeError as exc:
+            logger.warning("issue %s: could not add %s label: %s", number, PENDING_LABEL, exc)
+            continue
+        claimed.append(issue)
+    return claimed
+
+
 def _extract_url(body: str) -> str | None:
     tokens = body.replace("<", " ").replace(">", " ").split()
     for token in tokens:
@@ -137,7 +188,13 @@ def _clean_hint(value: str) -> str:
 
 
 def _parse_country_hint(value: str) -> str:
-    match = re.search(r"\b([A-Z]{2})\b", _clean_hint(value))
+    cleaned = _clean_hint(value)
+    if not cleaned:
+        return ""
+    code = country_code_from_name(cleaned)
+    if code:
+        return code
+    match = re.search(r"\b([A-Z]{2})\b", cleaned)
     return match.group(1).upper() if match else ""
 
 
@@ -342,6 +399,11 @@ def main() -> int:
     manual_keys = _existing_manual_keys(writer)
 
     pending = _list_pending_issues()
+    claimed = _claim_unlabeled_site_submissions()
+    if claimed:
+        logger.info("claimed %d unlabeled site submission(s)", len(claimed))
+        pending_numbers = {int(issue["number"]) for issue in pending}
+        pending.extend(issue for issue in claimed if int(issue["number"]) not in pending_numbers)
     approved = _list_approved_issues()
     work = [(issue, False) for issue in pending]
     seen = {issue["number"] for issue in pending}
