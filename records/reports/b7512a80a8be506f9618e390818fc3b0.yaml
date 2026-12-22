@@ -1,0 +1,47 @@
+schema: 2
+id: b7512a80a8be506f9618e390818fc3b0
+source: USGS
+source_id: us7000u7uc
+incident_type: Earthquake
+name: Earthquake M4.9 Carahue, Chile 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: La Araucanía
+  locality: Carahue
+raw_fields:
+  mag: 4.9
+  place: 41 km WSW of Carahue, Chile
+  time: 1797918170246
+  updated: 1797920137040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7uc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7uc.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u7uc
+  ids: ',us7000u7uc,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 43
+  dmin: 0.177
+  rms: 0.99
+  gap: 139
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 41 km WSW of Carahue, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -73.5616
+    - -38.9123
+    - 34.867
+  depth: 34.867
+content_hash: de09bbfb48a933bcdc1eb87d4348bb7484b0a9c16e31b5ef26a37ddee002e98a

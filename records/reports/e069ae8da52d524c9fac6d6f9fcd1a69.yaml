@@ -1,0 +1,47 @@
+schema: 2
+id: e069ae8da52d524c9fac6d6f9fcd1a69
+source: USGS
+source_id: us7000u7tf
+incident_type: Earthquake
+name: Earthquake M4.9 Vilyuchinsk, Russia 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Vilyuchinsk
+raw_fields:
+  mag: 4.9
+  place: 176 km SE of Vilyuchinsk, Russia
+  time: 1797902179029
+  updated: 1797903032040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7tf
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7tf.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u7tf
+  ids: ',us7000u7tf,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 65
+  dmin: 2.027
+  rms: 1.31
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 176 km SE of Vilyuchinsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 160.2466
+    - 51.8132
+    - 23.278
+  depth: 23.278
+content_hash: 5f99e500e05e43a814dd740bbf2264fe39601693015c9069b2d5c5bffd482a47
