@@ -1,0 +1,47 @@
+schema: 2
+id: b514127aab79578e9679a737ac2a7a04
+source: USGS
+source_id: attpauwe
+incident_type: Earthquake
+name: Earthquake M5.5 Ocean 2026-11-30
+report_date: '2026-11-30'
+news_searched_at: '2026-12-22T19:19:48Z'
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.5
+  place: 274 km SSE of Attu Station, Alaska
+  time: 1796016110000
+  updated: 1797956070334
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/attpauwe
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/attpauwe.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: automatic
+  tsunami: 1
+  sig: 465
+  net: at
+  code: tpauwe
+  ids: ',attpauwe,'
+  sources: ',at,'
+  types: ',impact-link,oaf,origin,'
+  nst: 47
+  dmin: 0.01616968
+  rms: 1.02
+  gap: 87
+  magType: mb
+  type: earthquake
+  title: M 5.5 - 274 km SSE of Attu Station, Alaska
+  geometry:
+    type: Point
+    coordinates:
+    - 175.409
+    - 50.798
+    - 31
+  depth: 31
+content_hash: 7b9839fc1b7e27e0dae0503effa6639f0f8e74b4613e37dde6c989c5b40575b6

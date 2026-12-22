@@ -1,0 +1,47 @@
+schema: 2
+id: 4983b7422f5f531a82ea72ac62abc56c
+source: USGS
+source_id: us7000u7v7
+incident_type: Earthquake
+name: Earthquake M5.0 Bandar Lampung, Indonesia 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Lampung
+  locality: Bandar Lampung
+raw_fields:
+  mag: 5
+  place: 111 km SW of Bandar Lampung, Indonesia
+  time: 1797931813456
+  updated: 1797933469040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7v7
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7v7.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u7v7
+  ids: ',us7000u7v7,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 85
+  dmin: 4.533
+  rms: 1.1
+  gap: 54
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 111 km SW of Bandar Lampung, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 104.4741
+    - -6.0516
+    - 30.82
+  depth: 30.82
+content_hash: 3418da69c523c9b95b75f4301838cfb593365ee272e3b36494e9451f6da1021d

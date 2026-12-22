@@ -1,0 +1,47 @@
+schema: 2
+id: f048ffc0532552ed99c6171be15701ac
+source: USGS
+source_id: us7000u7x8
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Carlsberg Ridge
+  time: 1797957479594
+  updated: 1797960350040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7x8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u7x8
+  ids: ',us7000u7x8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 5.694
+  rms: 0.67
+  gap: 68
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Carlsberg Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 67.6018
+    - -1.3491
+    - 10
+  depth: 10
+content_hash: 77c28c5b1ac8c933b827f4559210acc74349bb19323205458cceb7c27a2974c5

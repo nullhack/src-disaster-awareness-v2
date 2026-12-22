@@ -1,0 +1,47 @@
+schema: 2
+id: d8667b632d47509d8f62d1eb6e7d3036
+source: USGS
+source_id: us7000u7xj
+incident_type: Earthquake
+name: Earthquake M5.4 Akureyri, Iceland 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: IS
+  subdivision: Ásahreppur
+  locality: Akureyri
+raw_fields:
+  mag: 5.4
+  place: 120 km S of Akureyri, Iceland
+  time: 1797961411332
+  updated: 1797962896420
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7xj.geojson
+  felt: null
+  cdi: null
+  mmi: 7.46
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u7xj
+  ids: ',us7000u7xj,'
+  sources: ',us,'
+  types: ',ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 167
+  dmin: 1.526
+  rms: 0.96
+  gap: 45
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 120 km S of Akureyri, Iceland
+  geometry:
+    type: Point
+    coordinates:
+    - -17.7905
+    - 64.6137
+    - 10
+  depth: 10
+content_hash: 1f5589a455fe0e3ec04ea32e11d0f353328195ee0e324214eaa04bf7043a9c8d

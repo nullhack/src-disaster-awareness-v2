@@ -1,0 +1,65 @@
+schema: 2
+id: 8c19bbe79d5f5d61bfc000473b663bf5
+source: GDACS
+source_id: '1583886'
+incident_type: Earthquake
+name: Earthquake M5.4 Asahreppur, Iceland 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: IS
+  subdivision: Ásahreppur
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.4M, Depth:10km) in Iceland 22/12/2026 17:43 UTC, Few people affected in MMI>=V.
+  description: On 12/22/2026 5:43:31 PM, an earthquake occurred in Iceland potentially affecting Few people affected in MMI>=V. The earthquake had Magnitude 5.4M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753931_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583886
+  pubDate: Tue, 22 Dec 2026 18:02:20 GMT
+  dateadded: Tue, 22 Dec 2026 18:02:20 GMT
+  datemodified: Tue, 22 Dec 2026 18:06:45 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 22 Dec 2026 17:43:31 GMT
+  todate: Tue, 22 Dec 2026 17:43:31 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583886
+  guid_isPermaLink: 'false'
+  geo_lat: 64.6137
+  geo_long: -17.7905
+  bbox: -21.7905 -13.7905 60.6137 68.6137
+  point: 64.6137 -17.7905
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583886/cap_1583886.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0.01'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583886'
+  episodeid: '1753931'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.4M, Depth:10km
+  severity_unit: M
+  severity_value: '5.4'
+  population: Few people affected in MMI>=V
+  population_unit: in MMI>=V
+  population_value: '65'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ISL
+  country: Iceland
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: d84d425added95ab5a0019adc184857d3e10cb3d3355a55a06efec963a2f34a5

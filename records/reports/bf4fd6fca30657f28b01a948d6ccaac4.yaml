@@ -1,0 +1,47 @@
+schema: 2
+id: bf4fd6fca30657f28b01a948d6ccaac4
+source: USGS
+source_id: us7000u7x6
+incident_type: Earthquake
+name: Earthquake M4.8 Agrón, Spain 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: ES
+  subdivision: Granada
+  locality: Agrón
+raw_fields:
+  mag: 4.8
+  place: 2 km WNW of Agrón, Spain
+  time: 1797957155699
+  updated: 1797966220719
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7x6.geojson
+  felt: 10
+  cdi: 3.9
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 358
+  net: us
+  code: 7000u7x6
+  ids: ',us7000u7x6,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 156
+  dmin: 2.531
+  rms: 0.8
+  gap: 67
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 2 km WNW of Agrón, Spain
+  geometry:
+    type: Point
+    coordinates:
+    - -3.8537
+    - 37.0406
+    - 7.412
+  depth: 7.412
+content_hash: 5b840091001a19705820de7cb98b8ff84fbbce7eaff72c8ea73e50e5fc2950d4

@@ -1,0 +1,47 @@
+schema: 2
+id: a95c4db2da6853eaa5125644c93a73de
+source: USGS
+source_id: us7000u656
+incident_type: Earthquake
+name: Earthquake M4.5 Ruteng, Indonesia 2026-12-07
+report_date: '2026-12-07'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Nusa Tenggara Timur
+  locality: Ruteng
+raw_fields:
+  mag: 4.5
+  place: 38 km NW of Ruteng, Indonesia
+  time: 1796655073924
+  updated: 1797960012040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u656
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u656.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u656
+  ids: ',us7000u656,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 3.33
+  rms: 0.92
+  gap: 120
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 38 km NW of Ruteng, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 120.2723
+    - -8.3254
+    - 10
+  depth: 10
+content_hash: 135c854fa9e2ace8552c40a699c38e36a42c48ad4906152fb54cc1c24078a81d

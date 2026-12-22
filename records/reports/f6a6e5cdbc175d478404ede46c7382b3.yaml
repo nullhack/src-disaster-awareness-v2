@@ -1,0 +1,47 @@
+schema: 2
+id: f6a6e5cdbc175d478404ede46c7382b3
+source: USGS
+source_id: us7000u7w9
+incident_type: Earthquake
+name: Earthquake M4.5 Kandrian, Papua New Guinea 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: PG
+  subdivision: West New Britain
+  locality: Kandrian
+raw_fields:
+  mag: 4.5
+  place: 46 km SW of Kandrian, Papua New Guinea
+  time: 1797951629682
+  updated: 1797954836040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7w9.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7w9
+  ids: ',us7000u7w9,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 3.539
+  rms: 0.99
+  gap: 115
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 46 km SW of Kandrian, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 149.3026
+    - -6.5535
+    - 68.056
+  depth: 68.056
+content_hash: 55b59382c15dbd24335f1beffb0d8783c00ce82f8937c3ab6df0146c9c8643f7

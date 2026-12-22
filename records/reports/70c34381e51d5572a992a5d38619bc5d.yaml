@@ -1,0 +1,65 @@
+schema: 2
+id: 70c34381e51d5572a992a5d38619bc5d
+source: GDACS
+source_id: '1583879'
+incident_type: Earthquake
+name: Earthquake M4.8 Granada, Spain 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: ES
+  subdivision: Granada
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.8M, Depth:7.412km) in Spain 22/12/2026 16:32 UTC, 2.7 million in 100km.
+  description: On 12/22/2026 4:32:35 PM, an earthquake occurred in Spain potentially affecting 2.7 million in 100km. The earthquake had Magnitude 4.8M, Depth:7.412km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753927_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583879
+  pubDate: Tue, 22 Dec 2026 17:18:45 GMT
+  dateadded: Tue, 22 Dec 2026 17:18:45 GMT
+  datemodified: Tue, 22 Dec 2026 17:18:45 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 22 Dec 2026 16:32:35 GMT
+  todate: Tue, 22 Dec 2026 16:32:35 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583879
+  guid_isPermaLink: 'false'
+  geo_lat: 37.0406
+  geo_long: -3.8537
+  bbox: -7.8537 0.1463 33.0406 41.0406
+  point: 37.0406 -3.8537
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583879/cap_1583879.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583879'
+  episodeid: '1753927'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.8M, Depth:7.4km
+  severity_unit: M
+  severity_value: '4.8'
+  population: 5 thousand in MMI V
+  population_unit: in MMI V
+  population_value: '5391'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ESP
+  country: Spain
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: eeb1eadbdf10490cb24eafd32cee90f4622eb9bd4a91c2f45bfa34d268a7e77c
