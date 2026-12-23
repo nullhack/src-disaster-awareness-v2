@@ -1,0 +1,65 @@
+schema: 2
+id: 2b13d696750d5087af4e7b4ff21f019f
+source: GDACS
+source_id: '1583919'
+incident_type: Earthquake
+name: Earthquake M4.7 Jujuy, Argentina 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.7M, Depth:266.679km) in Argentina 23/12/2026 00:05 UTC, 110 thousand in 100km.
+  description: On 12/23/2026 12:05:05 AM, an earthquake occurred in Argentina potentially affecting 110 thousand in 100km. The earthquake had Magnitude 4.7M, Depth:266.679km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1753998_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583919
+  pubDate: Wed, 23 Dec 2026 05:10:25 GMT
+  dateadded: Wed, 23 Dec 2026 05:10:25 GMT
+  datemodified: Wed, 23 Dec 2026 05:10:25 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 23 Dec 2026 00:05:05 GMT
+  todate: Wed, 23 Dec 2026 00:05:05 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583919
+  guid_isPermaLink: 'false'
+  geo_lat: -22.3661
+  geo_long: -66.1691
+  bbox: -70.1691 -62.1691 -26.3661 -18.3661
+  point: -22.3661 -66.1691
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583919/cap_1583919.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583919'
+  episodeid: '1753998'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.7M, Depth:266.7km
+  severity_unit: M
+  severity_value: '4.7'
+  population: 130 thousand in MMI>=I
+  population_unit: in MMI>=I
+  population_value: '129952'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: ARG
+  country: Argentina
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: fb9366a7299858cd1d4e476be5e2d26a3951e9c9f4d2ca131547de56fd0c8e4b

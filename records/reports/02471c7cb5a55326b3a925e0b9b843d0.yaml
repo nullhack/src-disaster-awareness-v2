@@ -1,0 +1,47 @@
+schema: 2
+id: 02471c7cb5a55326b3a925e0b9b843d0
+source: USGS
+source_id: us7000u7wz
+incident_type: Earthquake
+name: Earthquake M4.5 Ocean 2026-12-15
+report_date: '2026-12-15'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.5
+  place: south of the Kermadec Islands
+  time: 1797371699602
+  updated: 1797991321040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7wz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7wz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7wz
+  ids: ',us7000u7wz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 22
+  dmin: 5.274
+  rms: 0.69
+  gap: 226
+  magType: mb
+  type: earthquake
+  title: M 4.5 - south of the Kermadec Islands
+  geometry:
+    type: Point
+    coordinates:
+    - -178.7017
+    - -32.8777
+    - 35
+  depth: 35
+content_hash: 2b7486cea55cba86f9fa5da5503f4f1b15e842d85e5053d4139fff279dec328c

@@ -1,0 +1,47 @@
+schema: 2
+id: 3b17e88c1af45c3f92a8cab29527b209
+source: USGS
+source_id: us7000u7y1
+incident_type: Earthquake
+name: Earthquake M4.7 Santa Genoveva de Docordó, Colombia 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: CO
+  subdivision: Valle del Cauca
+  locality: Santa Genoveva de Docordó
+raw_fields:
+  mag: 4.7
+  place: 152 km WSW of Santa Genoveva de Docordó, Colombia
+  time: 1797969301062
+  updated: 1797973354040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7y1.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u7y1
+  ids: ',us7000u7y1,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 2.596
+  rms: 0.81
+  gap: 128
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 152 km WSW of Santa Genoveva de Docordó, Colombia
+  geometry:
+    type: Point
+    coordinates:
+    - -78.6952
+    - 3.902
+    - 10
+  depth: 10
+content_hash: 8d8ee5dbda75911dbb855982e1ec2cba448b76f2eec750341b70edd3320c6479

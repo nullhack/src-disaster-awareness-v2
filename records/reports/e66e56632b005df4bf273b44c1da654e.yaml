@@ -1,0 +1,65 @@
+schema: 2
+id: e66e56632b005df4bf273b44c1da654e
+source: GDACS
+source_id: '1583930'
+incident_type: Earthquake
+name: Earthquake M4.7 Los Santos, Panama 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: PA
+  subdivision: Los Santos
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.7M, Depth:10km) in Panama 23/12/2026 00:45 UTC, 300 thousand in 100km.
+  description: On 12/23/2026 12:45:13 AM, an earthquake occurred in Panama potentially affecting 300 thousand in 100km. The earthquake had Magnitude 4.7M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754000_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583930
+  pubDate: Wed, 23 Dec 2026 05:24:22 GMT
+  dateadded: Wed, 23 Dec 2026 05:24:22 GMT
+  datemodified: Wed, 23 Dec 2026 05:24:22 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 23 Dec 2026 00:45:13 GMT
+  todate: Wed, 23 Dec 2026 00:45:13 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583930
+  guid_isPermaLink: 'false'
+  geo_lat: 7.406
+  geo_long: -80.3572
+  bbox: -84.3572 -76.3572 3.406 11.406
+  point: 7.406 -80.3572
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583930/cap_1583930.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583930'
+  episodeid: '1754000'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.7M, Depth:10km
+  severity_unit: M
+  severity_value: '4.7'
+  population: 3 thousand in MMI>=V
+  population_unit: in MMI>=V
+  population_value: '3268'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: PAN
+  country: Panama
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: e4a0432e749e4f606db016a57f3849da3bac9dc0a96e04e718f18a98c6a1bd89

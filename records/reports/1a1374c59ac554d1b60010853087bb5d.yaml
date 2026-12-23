@@ -1,0 +1,47 @@
+schema: 2
+id: 1a1374c59ac554d1b60010853087bb5d
+source: USGS
+source_id: us7000u804
+incident_type: Earthquake
+name: Earthquake M4.7 El Cacao, Panama 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: PA
+  subdivision: Los Santos
+  locality: El Cacao
+raw_fields:
+  mag: 4.7
+  place: 7 km SE of El Cacao, Panama
+  time: 1797986713918
+  updated: 1798003272040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u804
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u804.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u804
+  ids: ',us7000u804,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 1.823
+  rms: 0.93
+  gap: 150
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 7 km SE of El Cacao, Panama
+  geometry:
+    type: Point
+    coordinates:
+    - -80.3572
+    - 7.406
+    - 10
+  depth: 10
+content_hash: 2c86ab9c71b57bc0c8d857c889769b314b8bc22cae9b7fd004a1867c9bb3a855

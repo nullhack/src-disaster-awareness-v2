@@ -1,0 +1,47 @@
+schema: 2
+id: 05264227f2295fa79e1a6bb7895b14b8
+source: USGS
+source_id: us7000u7t6
+incident_type: Earthquake
+name: Earthquake M4.5 Nagqu, China 2026-12-22
+report_date: '2026-12-22'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Xizang Zizhiqu
+  locality: Nagqu
+raw_fields:
+  mag: 4.5
+  place: 178 km NE of Nagqu, China
+  time: 1797898396262
+  updated: 1797982190040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7t6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u7t6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u7t6
+  ids: ',us7000u7t6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 9.086
+  rms: 0.79
+  gap: 156
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 178 km NE of Nagqu, China
+  geometry:
+    type: Point
+    coordinates:
+    - 93.6104
+    - 32.3849
+    - 10
+  depth: 10
+content_hash: 09fd1773df01156e7ff379d4d78c5cba5b465f16e986658f26bfabc34157eb8b
