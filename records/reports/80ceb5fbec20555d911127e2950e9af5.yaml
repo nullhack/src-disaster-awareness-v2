@@ -1,0 +1,65 @@
+schema: 2
+id: 80ceb5fbec20555d911127e2950e9af5
+source: GDACS
+source_id: '1583994'
+incident_type: Earthquake
+name: Earthquake M4.5 Russia 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:10km) in Russia 23/12/2026 12:02 UTC, 7 thousand in 100km.
+  description: On 12/23/2026 12:02:52 PM, an earthquake occurred in Russia potentially affecting 7 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754049_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1583994
+  pubDate: Wed, 23 Dec 2026 12:19:20 GMT
+  dateadded: Wed, 23 Dec 2026 12:19:20 GMT
+  datemodified: Wed, 23 Dec 2026 12:43:02 GMT
+  iscurrent: 'true'
+  fromdate: Wed, 23 Dec 2026 12:02:52 GMT
+  todate: Wed, 23 Dec 2026 12:02:52 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1583994
+  guid_isPermaLink: 'false'
+  geo_lat: 59.5424
+  geo_long: 143.6868
+  bbox: 139.6868 147.6868 55.5424 63.5424
+  point: 59.5424 143.6868
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1583994/cap_1583994.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1583994'
+  episodeid: '1754049'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:10km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 1 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '1327'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 9791446f0d677008887fd9f826038c7222b3f64899596f8b36f0d19206c85832

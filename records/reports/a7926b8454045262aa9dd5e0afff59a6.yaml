@@ -1,0 +1,47 @@
+schema: 2
+id: a7926b8454045262aa9dd5e0afff59a6
+source: USGS
+source_id: us7000u820
+incident_type: Earthquake
+name: Earthquake M4.6 La Tirana, Chile 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Tarapacá
+  locality: La Tirana
+raw_fields:
+  mag: 4.6
+  place: 99 km E of La Tirana, Chile
+  time: 1798017072351
+  updated: 1798024422602
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u820
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u820.geojson
+  felt: 1
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u820
+  ids: ',us7000u820,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 33
+  dmin: 0.45
+  rms: 1.23
+  gap: 66
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 99 km E of La Tirana, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -68.7062
+    - -20.3034
+    - 122.837
+  depth: 122.837
+content_hash: fc3e22e6ec69674aaf72d50f68182fbc01736ca556f6906c3028bf9a2df74fba

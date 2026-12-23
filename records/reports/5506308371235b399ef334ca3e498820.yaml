@@ -1,0 +1,47 @@
+schema: 2
+id: 5506308371235b399ef334ca3e498820
+source: USGS
+source_id: us6000ugzt
+incident_type: Earthquake
+name: Earthquake M4.6 Tinogboc, Philippines 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Romblon
+  locality: Tinogboc
+raw_fields:
+  mag: 4.6
+  place: 6 km ENE of Tinogboc, Philippines
+  time: 1796136619077
+  updated: 1798047254040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzt
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugzt.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 6000ugzt
+  ids: ',us6000ugzt,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 40
+  dmin: 11.233
+  rms: 0.7
+  gap: 106
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 6 km ENE of Tinogboc, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 121.4656
+    - 12.0343
+    - 10
+  depth: 10
+content_hash: 794ae50c56a6fdfc3b1867bd6e5159faa422c8f290e6b3ba07fecbb533ca039a

@@ -1,0 +1,47 @@
+schema: 2
+id: dc1411b7b5595151853214f4dbebf770
+source: USGS
+source_id: us7000u82k
+incident_type: Earthquake
+name: Earthquake M4.5 Okhotsk, Russia 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Okhotsk
+raw_fields:
+  mag: 4.5
+  place: 33 km NE of Okhotsk, Russia
+  time: 1798027372275
+  updated: 1798028326040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82k
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u82k.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u82k
+  ids: ',us7000u82k,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 3.605
+  rms: 0.66
+  gap: 59
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 33 km NE of Okhotsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 143.6868
+    - 59.5424
+    - 10
+  depth: 10
+content_hash: 4bbc8c7edda66f33a976b28012361b6d763ba39312c65d5bd721df5420f6b803

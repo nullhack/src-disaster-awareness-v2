@@ -1,0 +1,47 @@
+schema: 2
+id: 55dcda0cd2cf5f65a69ca07d29612768
+source: USGS
+source_id: us7000u83i
+incident_type: Earthquake
+name: Earthquake M4.9 Copiapó, Chile 2026-12-23
+report_date: '2026-12-23'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Atacama
+  locality: Copiapó
+raw_fields:
+  mag: 4.9
+  place: 71 km SSE of Copiapó, Chile
+  time: 1798041424809
+  updated: 1798043451040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u83i
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u83i.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u83i
+  ids: ',us7000u83i,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 108
+  dmin: 0.662
+  rms: 0.81
+  gap: 63
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 71 km SSE of Copiapó, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -70.026
+    - -27.9537
+    - 89.38
+  depth: 89.38
+content_hash: 5ba60ac96f0d60f7336fa76a6ad6050414288a13d3b898005afc4fece8862157
