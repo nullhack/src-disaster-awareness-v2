@@ -1,0 +1,47 @@
+schema: 2
+id: 769aeb5574855eaebdcffc2e0525ddc1
+source: USGS
+source_id: us7000u89s
+incident_type: Earthquake
+name: Earthquake M4.8 Netrakona, Bangladesh 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: BD
+  subdivision: Netrakona
+  locality: Netrakona
+raw_fields:
+  mag: 4.8
+  place: 15 km NNE of Netrakona, Bangladesh
+  time: 1798089795754
+  updated: 1798092093524
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89s
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u89s.geojson
+  felt: 29
+  cdi: 4.3
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 367
+  net: us
+  code: 7000u89s
+  ids: ',us7000u89s,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 32
+  dmin: 5.371
+  rms: 0.93
+  gap: 95
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 15 km NNE of Netrakona, Bangladesh
+  geometry:
+    type: Point
+    coordinates:
+    - 90.7791
+    - 25.0111
+    - 10
+  depth: 10
+content_hash: dc5f7c13e023248a0dfe564376822dfdfbb1a291122c1e016e2118f8aa928dfb

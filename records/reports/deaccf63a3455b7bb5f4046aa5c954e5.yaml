@@ -1,0 +1,47 @@
+schema: 2
+id: deaccf63a3455b7bb5f4046aa5c954e5
+source: USGS
+source_id: us7000u890
+incident_type: Earthquake
+name: Earthquake M4.6 Amahai, Indonesia 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku
+  locality: Amahai
+raw_fields:
+  mag: 4.6
+  place: 254 km SSE of Amahai, Indonesia
+  time: 1798077851887
+  updated: 1798079329040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u890
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u890.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u890
+  ids: ',us7000u890,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 7.436
+  rms: 0.93
+  gap: 143
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 254 km SSE of Amahai, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 129.7653
+    - -5.4834
+    - 187.454
+  depth: 187.454
+content_hash: ab8eaf635e01b1b7439e1145f695963a24bd49eeff09552a47b798e546e2b64a

@@ -1,0 +1,47 @@
+schema: 2
+id: 9965b71ff356555eb8076a6e6ae87741
+source: USGS
+source_id: us7000u89g
+incident_type: Earthquake
+name: Earthquake M5.1 Shinmachi, Japan 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Chiba
+  locality: Shinmachi
+raw_fields:
+  mag: 5.1
+  place: 88 km SE of Shinmachi, Japan
+  time: 1798085189632
+  updated: 1798087953968
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u89g.geojson
+  felt: 1
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 7000u89g
+  ids: ',us7000u89g,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 56
+  dmin: 3.001
+  rms: 1.28
+  gap: 121
+  magType: mb
+  type: earthquake
+  title: M 5.1 - 88 km SE of Shinmachi, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 141.0788
+    - 34.6553
+    - 42.351
+  depth: 42.351
+content_hash: fe927b594de678db8227092dcb48d110482ac1f2156d22ce59da8c04a4c7d251

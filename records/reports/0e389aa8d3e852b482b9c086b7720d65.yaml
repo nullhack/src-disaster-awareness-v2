@@ -1,0 +1,47 @@
+schema: 2
+id: 0e389aa8d3e852b482b9c086b7720d65
+source: USGS
+source_id: us6000ugzy
+incident_type: Earthquake
+name: Earthquake M4.5 Ikungi, Tanzania 2026-12-01
+report_date: '2026-12-01'
+news_searched_at: ''
+places:
+- country_code: TZ
+  subdivision: Singida
+  locality: Ikungi
+raw_fields:
+  mag: 4.5
+  place: 26 km SE of Ikungi, Tanzania
+  time: 1796142412335
+  updated: 1798055312040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugzy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ugzy.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ugzy
+  ids: ',us6000ugzy,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 4.289
+  rms: 0.38
+  gap: 88
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 26 km SE of Ikungi, Tanzania
+  geometry:
+    type: Point
+    coordinates:
+    - 34.9178
+    - -5.3238
+    - 10
+  depth: 10
+content_hash: ed47be0ed1ee8b9dd68104fa3a8038f1c43f37d3aef6d88bbb982e457f2e65fe

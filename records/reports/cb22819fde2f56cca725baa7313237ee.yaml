@@ -1,0 +1,47 @@
+schema: 2
+id: cb22819fde2f56cca725baa7313237ee
+source: USGS
+source_id: us7000u88z
+incident_type: Earthquake
+name: Earthquake M4.5 Ōzu, Japan 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Ehime
+  locality: Ōzu
+raw_fields:
+  mag: 4.5
+  place: 9 km WNW of Ōzu, Japan
+  time: 1798077345185
+  updated: 1798078679040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u88z
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u88z.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u88z
+  ids: ',us7000u88z,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 29
+  dmin: 1.198
+  rms: 0.91
+  gap: 97
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 9 km WNW of Ōzu, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 132.461
+    - 33.5463
+    - 48.282
+  depth: 48.282
+content_hash: 2052be69a80d861a7325df2aaa54f649a6a527ba48db8ac7d649baec5043be2d
