@@ -1,0 +1,47 @@
+schema: 2
+id: 601a81e34c1858a8ae3c758f99768c81
+source: USGS
+source_id: us7000u89z
+incident_type: Earthquake
+name: Earthquake M5.4 Ocean 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.4
+  place: Pacific-Antarctic Ridge
+  time: 1798091715373
+  updated: 1798099248984
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u89z
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u89z.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u89z
+  ids: ',us7000u89z,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 51
+  dmin: 27.434
+  rms: 0.81
+  gap: 105
+  magType: mb
+  type: earthquake
+  title: M 5.4 - Pacific-Antarctic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -141.7883
+    - -56.6385
+    - 10
+  depth: 10
+content_hash: 2beef8c40e60759f8a9194b8ce438d0f6fa53eeba7a350ae41f44cec663b34c0

@@ -1,0 +1,47 @@
+schema: 2
+id: e6ab8edf221052f7a623f5aadf55a98e
+source: USGS
+source_id: us7000u8c3
+incident_type: Earthquake
+name: Earthquake M5.0 Dharamsala, India 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: Himāchal Pradesh
+  locality: Dharamsala
+raw_fields:
+  mag: 5
+  place: 17 km NNE of Dharamsala, India
+  time: 1798129433844
+  updated: 1798135838666
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8c3.geojson
+  felt: 38
+  cdi: 4.2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 401
+  net: us
+  code: 7000u8c3
+  ids: ',us7000u8c3,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 75
+  dmin: 2.918
+  rms: 1.03
+  gap: 44
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 17 km NNE of Dharamsala, India
+  geometry:
+    type: Point
+    coordinates:
+    - 76.39
+    - 32.3667
+    - 10
+  depth: 10
+content_hash: 39e19bf94acd05d4ccf820a5616cb03c45f95d4c87db998fe03722252522f216

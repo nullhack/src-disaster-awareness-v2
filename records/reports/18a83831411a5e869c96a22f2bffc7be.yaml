@@ -1,0 +1,47 @@
+schema: 2
+id: 18a83831411a5e869c96a22f2bffc7be
+source: USGS
+source_id: us7000u8bk
+incident_type: Earthquake
+name: Earthquake M5.3 Pondaguitan, Philippines 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Davao Occidental
+  locality: Pondaguitan
+raw_fields:
+  mag: 5.3
+  place: 76 km SSE of Pondaguitan, Philippines
+  time: 1798123032397
+  updated: 1798134555226
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bk
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8bk.geojson
+  felt: 6
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 434
+  net: us
+  code: 7000u8bk
+  ids: ',us7000u8bk,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 102
+  dmin: 1.565
+  rms: 1.1
+  gap: 45
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 76 km SSE of Pondaguitan, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.344
+    - 5.6923
+    - 114.925
+  depth: 114.925
+content_hash: ec3c454ce9ef539f9382880d92e43c582de1eb3c390f13f05a2a2ac722082abe

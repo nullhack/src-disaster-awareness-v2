@@ -1,0 +1,47 @@
+schema: 2
+id: 98405de8c0f5540597b7faeb657a457b
+source: USGS
+source_id: us7000u8a6
+incident_type: Earthquake
+name: Earthquake M4.7 Santiago Tepextla, Mexico 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Guerrero
+  locality: Santiago Tepextla
+raw_fields:
+  mag: 4.7
+  place: 13 km SSW of Santiago Tepextla, Mexico
+  time: 1798095837071
+  updated: 1798120555670
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8a6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8a6.geojson
+  felt: 1
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u8a6
+  ids: ',us7000u8a6,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 40
+  dmin: 1.329
+  rms: 0.87
+  gap: 207
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 13 km SSW of Santiago Tepextla, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -98.5026
+    - 16.228
+    - 10
+  depth: 10
+content_hash: d6d590dd04efd74cd5c75a611f1946b57ee92d15f73eef24a1c88a21a7405206

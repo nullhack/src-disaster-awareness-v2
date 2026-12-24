@@ -1,0 +1,47 @@
+schema: 2
+id: 7ee5716446815198856e9c928de11b92
+source: USGS
+source_id: us7000u8ac
+incident_type: Earthquake
+name: Earthquake M4.5 Puerto Ocopa, Peru 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Junín
+  locality: Puerto Ocopa
+raw_fields:
+  mag: 4.5
+  place: 83 km ENE of Puerto Ocopa, Peru
+  time: 1798098046161
+  updated: 1798100727040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ac
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8ac.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8ac
+  ids: ',us7000u8ac,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 3.354
+  rms: 0.75
+  gap: 76
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 83 km ENE of Puerto Ocopa, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -73.6635
+    - -10.7401
+    - 121.268
+  depth: 121.268
+content_hash: f0b950895fb71a476d8ec3cf00d6f03d910d052dabe8123c50370c1cd4eaaf64
