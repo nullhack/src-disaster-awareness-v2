@@ -1,0 +1,47 @@
+schema: 2
+id: 5c0d692038d959a0a85211180dbbde1a
+source: USGS
+source_id: us7000u8i2
+incident_type: Earthquake
+name: Earthquake M4.9 Puerto Madero, Guatemala 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Retalhuleu
+  locality: Puerto Madero
+raw_fields:
+  mag: 4.9
+  place: 135 km SW of Puerto Madero, Mexico
+  time: 1798211896354
+  updated: 1798213737040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8i2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u8i2
+  ids: ',us7000u8i2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 40
+  dmin: 2.698
+  rms: 0.98
+  gap: 215
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 135 km SW of Puerto Madero, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -93.2365
+    - 13.787
+    - 10
+  depth: 10
+content_hash: f691feaf7d5dafd981b5fcca83260075837c097cd8bf565594eee6721abf9c60

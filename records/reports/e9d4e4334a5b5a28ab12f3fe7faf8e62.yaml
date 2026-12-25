@@ -1,0 +1,65 @@
+schema: 2
+id: e9d4e4334a5b5a28ab12f3fe7faf8e62
+source: GDACS
+source_id: '1584288'
+incident_type: Earthquake
+name: Earthquake M5.1 Central, Solomon Islands 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Central
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 5.1M, Depth:10km) in Solomon Islands 25/12/2026 09:16 UTC, 20 thousand in 100km.
+  description: On 12/25/2026 9:16:36 AM, an earthquake occurred in Solomon Islands potentially affecting 20 thousand in 100km. The earthquake had Magnitude 5.1M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754379_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584288
+  pubDate: Fri, 25 Dec 2026 09:34:52 GMT
+  dateadded: Fri, 25 Dec 2026 09:34:52 GMT
+  datemodified: Fri, 25 Dec 2026 09:56:42 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 25 Dec 2026 09:16:36 GMT
+  todate: Fri, 25 Dec 2026 09:16:36 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1584288
+  guid_isPermaLink: 'false'
+  geo_lat: -8.9773
+  geo_long: 158.1527
+  bbox: 154.1527 162.1527 -12.9773 -4.9773
+  point: -8.9773 158.1527
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1584288/cap_1584288.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1584288'
+  episodeid: '1754379'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.1M, Depth:10km
+  severity_unit: M
+  severity_value: '5.1'
+  population: 10 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '10798'
+  vulnerability: ''
+  vulnerability_value: '2.43510595252034'
+  iso3: SLB
+  country: Solomon Islands
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 030f022176ef2c25eb6ae356470c2118c41942b98a6ed3a9c0382a6d157b70bd
