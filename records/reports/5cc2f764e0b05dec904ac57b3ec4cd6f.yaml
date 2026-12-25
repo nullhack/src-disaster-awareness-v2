@@ -1,0 +1,47 @@
+schema: 2
+id: 5cc2f764e0b05dec904ac57b3ec4cd6f
+source: USGS
+source_id: us7000u8bl
+incident_type: Earthquake
+name: Earthquake M4.5 San Clemente, Chile 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Maule
+  locality: San Clemente
+raw_fields:
+  mag: 4.5
+  place: 17 km ENE of San Clemente, Chile
+  time: 1798123311035
+  updated: 1798141883040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8bl.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8bl
+  ids: ',us7000u8bl,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 0.294
+  rms: 0.64
+  gap: 132
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 17 km ENE of San Clemente, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -71.3057
+    - -35.4832
+    - 93.186
+  depth: 93.186
+content_hash: 9fbe5fd45873fb9cec19a50aa3c114bcfbc4beab52d4794b22a607384fcf2f02

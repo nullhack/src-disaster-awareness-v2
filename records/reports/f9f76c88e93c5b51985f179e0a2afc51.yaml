@@ -1,0 +1,47 @@
+schema: 2
+id: f9f76c88e93c5b51985f179e0a2afc51
+source: USGS
+source_id: us7000u8bu
+incident_type: Earthquake
+name: Earthquake M4.5 western Indian-Antarctic Ridge, India 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: western Indian-Antarctic Ridge
+raw_fields:
+  mag: 4.5
+  place: western Indian-Antarctic Ridge
+  time: 1798125917666
+  updated: 1798142905040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8bu.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8bu
+  ids: ',us7000u8bu,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 15
+  dmin: 17.911
+  rms: 0.73
+  gap: 152
+  magType: mb
+  type: earthquake
+  title: M 4.5 - western Indian-Antarctic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 125.5391
+    - -49.758
+    - 10
+  depth: 10
+content_hash: f8f819aec4e896ae64a240c9e61ca077557e31ba23e04113f05362fecea42df2

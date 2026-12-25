@@ -1,0 +1,47 @@
+schema: 2
+id: 8fc50672d0c15ddda23cf71f573c381a
+source: USGS
+source_id: us7000u8ek
+incident_type: Earthquake
+name: Earthquake M4.8 Orkney, South Africa 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: ''
+places:
+- country_code: ZA
+  subdivision: North-West
+  locality: Orkney
+raw_fields:
+  mag: 4.8
+  place: 17 km WSW of Orkney, South Africa
+  time: 1798166829136
+  updated: 1798176143568
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8ek.geojson
+  felt: 8
+  cdi: 4.5
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 358
+  net: us
+  code: 7000u8ek
+  ids: ',us7000u8ek,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 39
+  dmin: 1.912
+  rms: 0.77
+  gap: 53
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 17 km WSW of Orkney, South Africa
+  geometry:
+    type: Point
+    coordinates:
+    - 26.5181
+    - -27.0567
+    - 10
+  depth: 10
+content_hash: 2fef63520cfc5beb238e92f8ac6af5fe1470d4d7eac7120e0e2581584b57871a

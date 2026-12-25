@@ -1,0 +1,47 @@
+schema: 2
+id: 3b698ee746b0524887326a782f6d3335
+source: USGS
+source_id: us7000u8dl
+incident_type: Earthquake
+name: Earthquake M4.8 Yamato, Japan 2026-12-24
+report_date: '2026-12-24'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Kanagawa
+  locality: Yamato
+raw_fields:
+  mag: 4.8
+  place: 2 km S of Yamato, Japan
+  time: 1798153223005
+  updated: 1798177175609
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8dl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8dl.geojson
+  felt: 8
+  cdi: 2.7
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 357
+  net: us
+  code: 7000u8dl
+  ids: ',us7000u8dl,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 43
+  dmin: 1.485
+  rms: 0.45
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 2 km S of Yamato, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 139.4503
+    - 35.4465
+    - 106.938
+  depth: 106.938
+content_hash: 95528fc967a8b4c12050a4cf959efa4f257dcbcf8818526c23d599c3d0679f60
