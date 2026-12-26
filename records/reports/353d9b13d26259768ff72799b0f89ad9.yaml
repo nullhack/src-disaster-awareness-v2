@@ -1,0 +1,47 @@
+schema: 2
+id: 353d9b13d26259768ff72799b0f89ad9
+source: USGS
+source_id: us7000u8ly
+incident_type: Earthquake
+name: Earthquake M4.6 Gizo, Solomon Islands 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Central
+  locality: Gizo
+raw_fields:
+  mag: 4.6
+  place: 183 km SE of Gizo, Solomon Islands
+  time: 1798261502791
+  updated: 1798269563040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ly
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8ly.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8ly
+  ids: ',us7000u8ly,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 17
+  dmin: 1.913
+  rms: 0.22
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 183 km SE of Gizo, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 158.0181
+    - -9.2832
+    - 10
+  depth: 10
+content_hash: a486ee0287bc91a3eaffbeb6df587835146e7214b6e5e6d7c4174548b5a5183c

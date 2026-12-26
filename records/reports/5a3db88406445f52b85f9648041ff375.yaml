@@ -1,0 +1,65 @@
+schema: 2
+id: 5a3db88406445f52b85f9648041ff375
+source: GDACS
+source_id: '1584449'
+incident_type: Earthquake
+name: Earthquake M5.1 China 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: '2026-12-26T17:40:42Z'
+places:
+- country_code: CN
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Orange earthquake (Magnitude 5.1M, Depth:10km) in China 26/12/2026 08:58 UTC, 20 million in 100km.
+  description: On 12/26/2026 8:58:07 AM, an earthquake occurred in China potentially affecting 20 million in 100km. The earthquake had Magnitude 5.1M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754545_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584449
+  pubDate: Sat, 26 Dec 2026 09:18:16 GMT
+  dateadded: Sat, 26 Dec 2026 09:18:16 GMT
+  datemodified: Sat, 26 Dec 2026 10:02:30 GMT
+  iscurrent: 'true'
+  fromdate: Sat, 26 Dec 2026 08:58:07 GMT
+  todate: Sat, 26 Dec 2026 08:58:07 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ2
+  guid: EQ1584449
+  guid_isPermaLink: 'false'
+  geo_lat: 29.0843
+  geo_long: 105.6369
+  bbox: 101.6369 109.6369 25.0843 33.0843
+  point: 29.0843 105.6369
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1584449/cap_1584449.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Orange/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Orange
+  alertscore: '1.03196737251049'
+  episodealertlevel: Orange
+  episodealertscore: '2'
+  eventname: ''
+  eventid: '1584449'
+  episodeid: '1754545'
+  calculationtype: earthquakeonly
+  severity: Magnitude 5.1M, Depth:10km
+  severity_unit: M
+  severity_value: '5.1'
+  population: 220 thousand in MMI VI
+  population_unit: in MMI VI
+  population_value: '219542'
+  vulnerability: ''
+  vulnerability_value: '1.34753404409685'
+  iso3: CHN
+  country: China
+  glide: EQ-2026-000228-CHN
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 4556d4a5dd50e4f04477c4e3a22384d62058f597cb1de93c76aa8d2a9bb63e99

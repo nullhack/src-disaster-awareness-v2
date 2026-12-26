@@ -1,0 +1,47 @@
+schema: 2
+id: 0377dbb587265bfda13453a0756974ff
+source: USGS
+source_id: us7000u8mi
+incident_type: Earthquake
+name: Earthquake M4.9 Mid-Indian Ridge, India 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: Mid-Indian Ridge
+raw_fields:
+  mag: 4.9
+  place: Mid-Indian Ridge
+  time: 1798270899381
+  updated: 1798272516040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mi
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8mi.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u8mi
+  ids: ',us7000u8mi,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 39
+  dmin: 44.68
+  rms: 0.37
+  gap: 85
+  magType: mb
+  type: earthquake
+  title: M 4.9 - Mid-Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 74.3125
+    - -28.5982
+    - 10
+  depth: 10
+content_hash: 95724b228bab61cc8c3222e326e92ae3120f295404cb34e303f271b06d9e1fa7

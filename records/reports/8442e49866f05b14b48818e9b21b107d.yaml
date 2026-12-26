@@ -1,0 +1,47 @@
+schema: 2
+id: 8442e49866f05b14b48818e9b21b107d
+source: USGS
+source_id: us7000u8mn
+incident_type: Earthquake
+name: Earthquake M4.6 Chamba, India 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: Himāchal Pradesh
+  locality: Chamba
+raw_fields:
+  mag: 4.6
+  place: 49 km NNE of Chamba, India
+  time: 1798275365974
+  updated: 1798277542040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8mn.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8mn
+  ids: ',us7000u8mn,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 34
+  dmin: 2.722
+  rms: 0.68
+  gap: 211
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 49 km NNE of Chamba, India
+  geometry:
+    type: Point
+    coordinates:
+    - 76.4055
+    - 32.9365
+    - 21.843
+  depth: 21.843
+content_hash: 4bd9cc650f10c13213352c822071c62f2d5ef1defe3b570202596ae7ad765353

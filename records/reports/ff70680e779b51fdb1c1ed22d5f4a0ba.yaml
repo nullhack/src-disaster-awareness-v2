@@ -1,0 +1,47 @@
+schema: 2
+id: ff70680e779b51fdb1c1ed22d5f4a0ba
+source: USGS
+source_id: us7000u8mq
+incident_type: Earthquake
+name: Earthquake M5.1 Yunjin, China 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Chongqing Shi
+  locality: Yunjin
+raw_fields:
+  mag: 5.1
+  place: 0 km WNW of Yunjin, China
+  time: 1798275487116
+  updated: 1798292062047
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8mq.geojson
+  felt: 5
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 401
+  net: us
+  code: 7000u8mq
+  ids: ',us7000u8mq,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 60
+  dmin: 7.044
+  rms: 0.6
+  gap: 48
+  magType: mb
+  type: earthquake
+  title: M 5.1 - 0 km WNW of Yunjin, China
+  geometry:
+    type: Point
+    coordinates:
+    - 105.6369
+    - 29.0843
+    - 10
+  depth: 10
+content_hash: 3e8c7984ee78ade031a0ee5e66ee5885241df89368c3da4e143cf1e6eb6e54a0

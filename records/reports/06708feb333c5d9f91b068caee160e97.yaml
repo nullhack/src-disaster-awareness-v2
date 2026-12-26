@@ -1,0 +1,47 @@
+schema: 2
+id: 06708feb333c5d9f91b068caee160e97
+source: USGS
+source_id: us7000u8nl
+incident_type: Earthquake
+name: Earthquake M5.0 Diego de Almagro, Chile 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Atacama
+  locality: Diego de Almagro
+raw_fields:
+  mag: 5
+  place: 77 km WNW of Diego de Almagro, Chile
+  time: 1798297052650
+  updated: 1798300510757
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8nl.geojson
+  felt: 2
+  cdi: 3.4
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u8nl
+  ids: ',us7000u8nl,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 48
+  dmin: 0.208
+  rms: 0.87
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 77 km WNW of Diego de Almagro, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -70.8028
+    - -26.248
+    - 34.676
+  depth: 34.676
+content_hash: e39883f5660d97cb43afbbe27ce32434f2d1f44abc6a36f2efdc14342e825ce6
