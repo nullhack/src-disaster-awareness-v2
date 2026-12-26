@@ -1,0 +1,47 @@
+schema: 2
+id: f7d09152f73e5d8da5da406e06b3b8ba
+source: USGS
+source_id: us7000u5mc
+incident_type: Earthquake
+name: Earthquake M4.5 Lata, Solomon Islands 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Temotu
+  locality: Lata
+raw_fields:
+  mag: 4.5
+  place: 33 km SSW of Lata, Solomon Islands
+  time: 1796445448904
+  updated: 1798250624040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5mc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5mc.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5mc
+  ids: ',us7000u5mc,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 5.8
+  rms: 0.51
+  gap: 149
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 33 km SSW of Lata, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 165.6342
+    - -10.977
+    - 57.303
+  depth: 57.303
+content_hash: 226095dea78918eddbc454d023a2770f02f7a44a698f533fb01a0fd718b76d91

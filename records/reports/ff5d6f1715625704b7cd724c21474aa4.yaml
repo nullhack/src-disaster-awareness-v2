@@ -1,0 +1,47 @@
+schema: 2
+id: ff5d6f1715625704b7cd724c21474aa4
+source: USGS
+source_id: us7000u8hq
+incident_type: Earthquake
+name: Earthquake M4.5 Kyzyl-Eshme, Kyrgyzstan 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: ''
+places:
+- country_code: KG
+  subdivision: Osh
+  locality: Kyzyl-Eshme
+raw_fields:
+  mag: 4.5
+  place: 74 km E of Kyzyl-Eshme, Kyrgyzstan
+  time: 1798210002817
+  updated: 1798231677040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8hq.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8hq
+  ids: ',us7000u8hq,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 26
+  dmin: 0.955
+  rms: 1.25
+  gap: 136
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan
+  geometry:
+    type: Point
+    coordinates:
+    - 73.1362
+    - 39.5516
+    - 10
+  depth: 10
+content_hash: addbe628df3829d3daf45c082613168900fe65ca1b8ad499399da6b25f2709d2

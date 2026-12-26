@@ -1,0 +1,47 @@
+schema: 2
+id: 74c6a5d7ad8d50d295c701ca63fc7df8
+source: USGS
+source_id: us6000ufuh
+incident_type: Earthquake
+name: Earthquake M4.7 Yonakuni, Taiwan 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: TW
+  subdivision: Yilan
+  locality: Yonakuni
+raw_fields:
+  mag: 4.7
+  place: 43 km NNW of Yonakuni, Japan
+  time: 1796438069743
+  updated: 1798239326040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufuh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufuh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000ufuh
+  ids: ',us6000ufuh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 0.397
+  rms: 0.93
+  gap: 83
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 43 km NNW of Yonakuni, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 122.7991
+    - 24.8164
+    - 10
+  depth: 10
+content_hash: 349ac38d390ce61faf7874072d220fcf2220ebe4bb08b8af2281cb53b61eb081

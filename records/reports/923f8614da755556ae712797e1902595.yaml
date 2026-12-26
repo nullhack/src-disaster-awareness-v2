@@ -1,0 +1,47 @@
+schema: 2
+id: 923f8614da755556ae712797e1902595
+source: USGS
+source_id: us6000ufvv
+incident_type: Earthquake
+name: Earthquake M4.5 Cabodiongan, Philippines 2026-12-05
+report_date: '2026-12-05'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Northern Samar
+  locality: Cabodiongan
+raw_fields:
+  mag: 4.5
+  place: 58 km NNW of Cabodiongan, Philippines
+  time: 1796443217143
+  updated: 1798248298040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufvv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufvv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ufvv
+  ids: ',us6000ufvv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 16.412
+  rms: 0.69
+  gap: 131
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 58 km NNW of Cabodiongan, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 124.8461
+    - 13.1564
+    - 35
+  depth: 35
+content_hash: 6ad37cc7119896a62837d2b1c97abdccaccc860b534e030a5d83bbb4f67f2eb9

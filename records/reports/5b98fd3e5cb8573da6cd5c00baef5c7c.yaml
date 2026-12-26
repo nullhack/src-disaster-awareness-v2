@@ -1,0 +1,47 @@
+schema: 2
+id: 5b98fd3e5cb8573da6cd5c00baef5c7c
+source: USGS
+source_id: us7000u8jv
+incident_type: Earthquake
+name: Earthquake M5.5 Palu, Indonesia 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: '2026-12-26T05:53:38Z'
+places:
+- country_code: ID
+  subdivision: Sulawesi
+  locality: Palu
+raw_fields:
+  mag: 5.5
+  place: 199 km N of Palu, Indonesia
+  time: 1798235543612
+  updated: 1798243243386
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8jv.geojson
+  felt: null
+  cdi: null
+  mmi: 4.533
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 465
+  net: us
+  code: 7000u8jv
+  ids: ',us7000u8jv,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 64
+  dmin: 5.871
+  rms: 0.89
+  gap: 56
+  magType: mb
+  type: earthquake
+  title: M 5.5 - 199 km N of Palu, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 119.93
+    - 0.8933
+    - 35
+  depth: 35
+content_hash: bcb8719fa64ee8275c0f9b4d05adc7a85cc6b29d98646710087d96ae056db46e
