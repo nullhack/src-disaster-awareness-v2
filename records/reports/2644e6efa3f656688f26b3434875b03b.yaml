@@ -1,0 +1,47 @@
+schema: 2
+id: 2644e6efa3f656688f26b3434875b03b
+source: USGS
+source_id: us7000u5n6
+incident_type: Earthquake
+name: Earthquake M4.5 Port-Olry, Vanuatu 2026-12-06
+report_date: '2026-12-06'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Sanma
+  locality: Port-Olry
+raw_fields:
+  mag: 4.5
+  place: 56 km NNW of Port-Olry, Vanuatu
+  time: 1796531756362
+  updated: 1798330454040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5n6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5n6.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5n6
+  ids: ',us7000u5n6,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 24
+  dmin: 6.373
+  rms: 0.92
+  gap: 142
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 56 km NNW of Port-Olry, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 166.7935
+    - -14.6088
+    - 64.539
+  depth: 64.539
+content_hash: 1afa165fbc63600b5de10b146ceca94f32a554a8b9342afca0eafa09b4d83281

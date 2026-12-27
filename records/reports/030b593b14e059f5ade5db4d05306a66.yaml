@@ -1,0 +1,47 @@
+schema: 2
+id: 030b593b14e059f5ade5db4d05306a66
+source: USGS
+source_id: us7000u8qf
+incident_type: Earthquake
+name: Earthquake M4.6 Kuril’sk, Russia 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Kuril’sk
+raw_fields:
+  mag: 4.6
+  place: 250 km E of Kuril’sk, Russia
+  time: 1798324290477
+  updated: 1798343117040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qf
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8qf.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8qf
+  ids: ',us7000u8qf,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 41
+  dmin: 6.054
+  rms: 0.59
+  gap: 154
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 250 km E of Kuril’sk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 151.0622
+    - 45.1512
+    - 10
+  depth: 10
+content_hash: 518c3c8edeb78ee8695f64c06c71e072a71437609306e9a4e17de47444f6ada5

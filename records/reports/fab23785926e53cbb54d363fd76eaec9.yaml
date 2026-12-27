@@ -1,0 +1,47 @@
+schema: 2
+id: fab23785926e53cbb54d363fd76eaec9
+source: USGS
+source_id: us7000u8ry
+incident_type: Earthquake
+name: Earthquake M4.5 Tual, Indonesia 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Maluku
+  locality: Tual
+raw_fields:
+  mag: 4.5
+  place: 235 km WSW of Tual, Indonesia
+  time: 1798346996998
+  updated: 1798348007040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8ry.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8ry
+  ids: ',us7000u8ry,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 6.682
+  rms: 0.89
+  gap: 104
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 235 km WSW of Tual, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 130.6849
+    - -6.1334
+    - 118.62
+  depth: 118.62
+content_hash: ab8c461edfe7bb1b73af9f1db8d6f67899c9af26a31e92f60c1ffa652f29128b

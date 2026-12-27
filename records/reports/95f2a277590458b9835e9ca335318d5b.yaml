@@ -1,0 +1,47 @@
+schema: 2
+id: 95f2a277590458b9835e9ca335318d5b
+source: USGS
+source_id: us7000u8kr
+incident_type: Earthquake
+name: Earthquake M4.5 Tuapejat, Indonesia 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: Sumatera Barat
+  locality: Tuapejat
+raw_fields:
+  mag: 4.5
+  place: 105 km WSW of Tuapejat, Indonesia
+  time: 1798244722141
+  updated: 1798333591040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8kr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8kr.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8kr
+  ids: ',us7000u8kr,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 6.57
+  rms: 0.49
+  gap: 148
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 105 km WSW of Tuapejat, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 98.6835
+    - -2.2964
+    - 10
+  depth: 10
+content_hash: 152fb2208718b696cbaa172d352e40168775e96dbb6ea1f526f9e69be2249c76
