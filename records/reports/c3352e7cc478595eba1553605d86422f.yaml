@@ -1,0 +1,47 @@
+schema: 2
+id: c3352e7cc478595eba1553605d86422f
+source: USGS
+source_id: us7000u8tg
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: Reykjanes Ridge
+  time: 1798370868593
+  updated: 1798374385040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8tg.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u8tg
+  ids: ',us7000u8tg,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 45
+  dmin: 14.956
+  rms: 0.99
+  gap: 132
+  magType: mb
+  type: earthquake
+  title: M 4.7 - Reykjanes Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -32.8488
+    - 57.8537
+    - 10
+  depth: 10
+content_hash: 8b855103c12db5635fe5f1b242a9dc91b0941f47df51d23b9a3f53569d2837dc

@@ -1,0 +1,47 @@
+schema: 2
+id: 063299b8e51752b2bb85529d860b2e3d
+source: USGS
+source_id: us7000u8uh
+incident_type: Earthquake
+name: Earthquake M4.5 Maleyevsk, Kazakhstan 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: KZ
+  subdivision: Shyghys Qazaqstan oblysy
+  locality: Maleyevsk
+raw_fields:
+  mag: 4.5
+  place: 68 km ESE of Maleyevsk, Kazakhstan
+  time: 1798379947547
+  updated: 1798385950040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8uh.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8uh
+  ids: ',us7000u8uh,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 2.146
+  rms: 0.94
+  gap: 103
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 68 km ESE of Maleyevsk, Kazakhstan
+  geometry:
+    type: Point
+    coordinates:
+    - 85.1826
+    - 49.5963
+    - 29.806
+  depth: 29.806
+content_hash: f077b82e6c1ba640ca51a2b81513bdfd1ec4683b484f2f4332396a8b064f741c

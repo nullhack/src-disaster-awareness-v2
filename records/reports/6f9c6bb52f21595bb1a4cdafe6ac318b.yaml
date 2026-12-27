@@ -1,0 +1,47 @@
+schema: 2
+id: 6f9c6bb52f21595bb1a4cdafe6ac318b
+source: USGS
+source_id: us7000u8tw
+incident_type: Earthquake
+name: Earthquake M4.6 Southwest Indian Ridge, India 2026-12-25
+report_date: '2026-12-25'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: Southwest Indian Ridge
+raw_fields:
+  mag: 4.6
+  place: Southwest Indian Ridge
+  time: 1798208109656
+  updated: 1798376526040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tw
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8tw.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8tw
+  ids: ',us7000u8tw,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 31
+  dmin: 15.877
+  rms: 0.79
+  gap: 93
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Southwest Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 58.5633
+    - -31.2039
+    - 10
+  depth: 10
+content_hash: 93cc98279aa1047f9a9363949517ddbe4ad81f161a94c69ce864acfb16e62919

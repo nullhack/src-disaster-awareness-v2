@@ -1,0 +1,47 @@
+schema: 2
+id: 33c778ba0d0b5480b5fc72ab7413dc88
+source: USGS
+source_id: us7000u8tj
+incident_type: Earthquake
+name: Earthquake M5.0 Ocean 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5
+  place: Reykjanes Ridge
+  time: 1798372042498
+  updated: 1798373246040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8tj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u8tj
+  ids: ',us7000u8tj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 64
+  dmin: 8.937
+  rms: 1.09
+  gap: 50
+  magType: mww
+  type: earthquake
+  title: M 5.0 - Reykjanes Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -32.7721
+    - 57.7208
+    - 10
+  depth: 10
+content_hash: d7ab9cf898e53a9f6b3760ab152726dedb06eb6b7de4e6270dd33f6b55e72ea9
