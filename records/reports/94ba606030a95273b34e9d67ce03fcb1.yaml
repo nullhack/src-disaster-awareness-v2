@@ -1,0 +1,47 @@
+schema: 2
+id: 94ba606030a95273b34e9d67ce03fcb1
+source: USGS
+source_id: us7000u8zi
+incident_type: Earthquake
+name: Earthquake M4.8 Georgetown, Saint Helena 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: SH
+  subdivision: Ascension
+  locality: Georgetown
+raw_fields:
+  mag: 4.8
+  place: 90 km SE of Georgetown, Saint Helena
+  time: 1798407243242
+  updated: 1798493966040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zi
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8zi.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u8zi
+  ids: ',us7000u8zi,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 14
+  dmin: 0.781
+  rms: 0.35
+  gap: 92
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 90 km SE of Georgetown, Saint Helena
+  geometry:
+    type: Point
+    coordinates:
+    - -13.8803
+    - -8.5565
+    - 10
+  depth: 10
+content_hash: b82da6aa287ccfce7dccf51cde5e2bf538c208806166f4be8c40f41822437d3d

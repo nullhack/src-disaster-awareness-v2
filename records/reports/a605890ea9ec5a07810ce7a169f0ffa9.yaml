@@ -1,0 +1,47 @@
+schema: 2
+id: a605890ea9ec5a07810ce7a169f0ffa9
+source: USGS
+source_id: us7000u928
+incident_type: Earthquake
+name: Earthquake M5.3 Acajutla, El Salvador 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: SV
+  subdivision: Sonsonate
+  locality: Acajutla
+raw_fields:
+  mag: 5.3
+  place: 86 km SSW of Acajutla, El Salvador
+  time: 1798487294766
+  updated: 1798494805755
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u928.geojson
+  felt: 3
+  cdi: 2.7
+  mmi: 3.768
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 433
+  net: us
+  code: 7000u928
+  ids: ',us7000u928,'
+  sources: ',us,'
+  types: ',dyfi,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 92
+  dmin: 1.036
+  rms: 1.41
+  gap: 86
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 86 km SSW of Acajutla, El Salvador
+  geometry:
+    type: Point
+    coordinates:
+    - -90.1782
+    - 12.8949
+    - 26.168
+  depth: 26.168
+content_hash: 6f2db15d2b40a43705f81be3211a8ca57e0f82ede12dd096a3162c3ed983b6d1

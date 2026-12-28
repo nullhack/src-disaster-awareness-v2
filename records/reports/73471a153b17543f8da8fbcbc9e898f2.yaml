@@ -1,0 +1,47 @@
+schema: 2
+id: 73471a153b17543f8da8fbcbc9e898f2
+source: USGS
+source_id: us7000u90m
+incident_type: Earthquake
+name: Earthquake M4.9 Fiji region, Fiji 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: Lau
+  locality: Fiji region
+raw_fields:
+  mag: 4.9
+  place: Fiji region
+  time: 1798467923613
+  updated: 1798468884040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u90m.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u90m
+  ids: ',us7000u90m,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 71
+  dmin: 4.643
+  rms: 0.85
+  gap: 102
+  magType: mb
+  type: earthquake
+  title: M 4.9 - Fiji region
+  geometry:
+    type: Point
+    coordinates:
+    - -178.5066
+    - -21.0791
+    - 535.469
+  depth: 535.469
+content_hash: 10c0da15e6360e2fdc549dfdd8c4e81971d0274bb8c0343fe24139075c5fc792

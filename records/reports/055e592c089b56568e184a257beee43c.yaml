@@ -1,0 +1,65 @@
+schema: 2
+id: 055e592c089b56568e184a257beee43c
+source: GDACS
+source_id: '1584754'
+incident_type: Earthquake
+name: Earthquake M4.5 Coquimbo, Chile 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Coquimbo
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:50.372km) in Chile 28/12/2026 07:21 UTC, 700 thousand in 100km.
+  description: On 12/28/2026 7:21:05 AM, an earthquake occurred in Chile potentially affecting 700 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:50.372km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754887_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584754
+  pubDate: Mon, 28 Dec 2026 07:39:52 GMT
+  dateadded: Mon, 28 Dec 2026 07:39:52 GMT
+  datemodified: Mon, 28 Dec 2026 08:01:25 GMT
+  iscurrent: 'true'
+  fromdate: Mon, 28 Dec 2026 07:21:05 GMT
+  todate: Mon, 28 Dec 2026 07:21:05 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1584754
+  guid_isPermaLink: 'false'
+  geo_lat: -29.7404
+  geo_long: -71.4942
+  bbox: -75.4942 -67.4942 -33.7404 -25.7404
+  point: -29.7404 -71.4942
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1584754/cap_1584754.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1584754'
+  episodeid: '1754887'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:50.4km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 460 thousand in MMI III
+  population_unit: in MMI III
+  population_value: '464217'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: CHL
+  country: Chile
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: fc8ae1173343c28174992285d9ee703be7cddfc518f66ad9331cc384642eb8d1

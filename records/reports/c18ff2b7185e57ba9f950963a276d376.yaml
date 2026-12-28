@@ -1,0 +1,47 @@
+schema: 2
+id: c18ff2b7185e57ba9f950963a276d376
+source: USGS
+source_id: us7000u8z2
+incident_type: Earthquake
+name: Earthquake M4.5 Coquimbo, Chile 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Coquimbo
+  locality: Coquimbo
+raw_fields:
+  mag: 4.5
+  place: 27 km NNW of Coquimbo, Chile
+  time: 1798442465135
+  updated: 1798458625330
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8z2.geojson
+  felt: 2
+  cdi: 3.1
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u8z2
+  ids: ',us7000u8z2,'
+  sources: ',us,'
+  types: ',dyfi,moment-tensor,origin,phase-data,'
+  nst: 44
+  dmin: 0.285
+  rms: 0.89
+  gap: 137
+  magType: mwr
+  type: earthquake
+  title: M 4.5 - 27 km NNW of Coquimbo, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -71.4942
+    - -29.7404
+    - 50.372
+  depth: 50.372
+content_hash: dbc68afb1e2c36a604e2096f15384c92e63cb430ccd403787c4a31d5dbadb81b

@@ -1,0 +1,47 @@
+schema: 2
+id: 54698602c643549a9d93e96a22c02492
+source: USGS
+source_id: us7000u921
+incident_type: Earthquake
+name: Earthquake M4.7 Caluula, Somalia 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: SO
+  subdivision: Bari
+  locality: Caluula
+raw_fields:
+  mag: 4.7
+  place: 153 km NNW of Caluula, Somalia
+  time: 1798486101711
+  updated: 1798487025040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u921.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u921
+  ids: ',us7000u921,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 43
+  dmin: 5.905
+  rms: 0.53
+  gap: 106
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 153 km NNW of Caluula, Somalia
+  geometry:
+    type: Point
+    coordinates:
+    - 50.3283
+    - 13.291
+    - 10
+  depth: 10
+content_hash: 72cf93bd8bcef5d760beddee2c4f0afea16c0a2d5cf909aa430c64d198c232ba
