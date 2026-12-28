@@ -1,0 +1,47 @@
+schema: 2
+id: 50815a1cc4d35f10a558a07519ef389e
+source: USGS
+source_id: us7000u8wt
+incident_type: Earthquake
+name: Earthquake M5.0 Ashkāsham, Afghanistan 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: AF
+  subdivision: Badakhshān
+  locality: Ashkāsham
+raw_fields:
+  mag: 5
+  place: 31 km SW of Ashkāsham, Afghanistan
+  time: 1798409498834
+  updated: 1798420649000
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8wt.geojson
+  felt: 4
+  cdi: 2.5
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 386
+  net: us
+  code: 7000u8wt
+  ids: ',us7000u8wt,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 104
+  dmin: 2.994
+  rms: 0.82
+  gap: 23
+  magType: mb
+  type: earthquake
+  title: M 5.0 - 31 km SW of Ashkāsham, Afghanistan
+  geometry:
+    type: Point
+    coordinates:
+    - 71.2612
+    - 36.5095
+    - 223.919
+  depth: 223.919
+content_hash: 770bada392ed0a1e05d59f0556c798da11e2877edd507685d8cc707a2d788a3e

@@ -1,0 +1,47 @@
+schema: 2
+id: 4e7231b002ed5f839fc21951ef473e59
+source: USGS
+source_id: us7000u8wl
+incident_type: Earthquake
+name: Earthquake M5.8 Kavieng, Papua New Guinea 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: '2026-12-28T06:30:46Z'
+places:
+- country_code: PG
+  subdivision: Manus
+  locality: Kavieng
+raw_fields:
+  mag: 5.8
+  place: 234 km WSW of Kavieng, Papua New Guinea
+  time: 1798407813640
+  updated: 1798415309990
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8wl.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 518
+  net: us
+  code: 7000u8wl
+  ids: ',us7000u8wl,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 50
+  dmin: 2.106
+  rms: 0.47
+  gap: 100
+  magType: mww
+  type: earthquake
+  title: M 5.8 - 234 km WSW of Kavieng, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 148.8987
+    - -3.5039
+    - 10
+  depth: 10
+content_hash: 96aea224ea07205a0886909777244ae7ee9a3a83b6b6d0873a87096cc0f5dbe7

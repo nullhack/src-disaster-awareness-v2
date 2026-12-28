@@ -1,0 +1,65 @@
+schema: 2
+id: 42b8f90edd1e5e72926af02ac8017d69
+source: GDACS
+source_id: '1584512'
+incident_type: Earthquake
+name: Earthquake M4.5 Indonesia 2026-12-26
+report_date: '2026-12-26'
+news_searched_at: ''
+places:
+- country_code: ID
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:10km) in Indonesia 26/12/2026 00:25 UTC, 10 thousand in 100km.
+  description: On 12/26/2026 12:25:22 AM, an earthquake occurred in Indonesia potentially affecting 10 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1754809_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1584512
+  pubDate: Sun, 27 Dec 2026 22:24:36 GMT
+  dateadded: Sun, 27 Dec 2026 22:24:36 GMT
+  datemodified: Sun, 27 Dec 2026 22:24:36 GMT
+  iscurrent: 'true'
+  fromdate: Sat, 26 Dec 2026 00:25:22 GMT
+  todate: Sat, 26 Dec 2026 00:25:22 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1584512
+  guid_isPermaLink: 'false'
+  geo_lat: -2.2964
+  geo_long: 98.6835
+  bbox: 94.6835 102.6835 -6.2964 1.7036
+  point: -2.2964 98.6835
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1584512/cap_1584512.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1584512'
+  episodeid: '1754809'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:10km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 20 thousand in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '18642'
+  vulnerability: ''
+  vulnerability_value: '1.62113293717696'
+  iso3: IDN
+  country: Indonesia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 2a7cc29d13a88c1fa741bcf7d3ba364681f926f99cc3474a8f1c699da1f675ad

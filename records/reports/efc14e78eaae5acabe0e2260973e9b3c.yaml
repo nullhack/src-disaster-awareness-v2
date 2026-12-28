@@ -1,0 +1,47 @@
+schema: 2
+id: efc14e78eaae5acabe0e2260973e9b3c
+source: USGS
+source_id: us7000u8wr
+incident_type: Earthquake
+name: Earthquake M5.3 Fry, Greece 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Kríti
+  locality: Fry
+raw_fields:
+  mag: 5.3
+  place: 43 km NW of Fry, Greece
+  time: 1798409046382
+  updated: 1798438429182
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8wr.geojson
+  felt: 1
+  cdi: 4.1
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 433
+  net: us
+  code: 7000u8wr
+  ids: ',us7000u8wr,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 87
+  dmin: 0.523
+  rms: 0.59
+  gap: 47
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 43 km NW of Fry, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 26.53
+    - 35.644
+    - 10
+  depth: 10
+content_hash: 7ad99e8a24cfc166559a8319a64514b8916d6f442564d1cffd5bed7ca656cb6a

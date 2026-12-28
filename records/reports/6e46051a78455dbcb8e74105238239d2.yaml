@@ -1,0 +1,47 @@
+schema: 2
+id: 6e46051a78455dbcb8e74105238239d2
+source: USGS
+source_id: us7000u8y2
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: Chagos Archipelago region
+  time: 1798421834901
+  updated: 1798423536040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8y2.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8y2
+  ids: ',us7000u8y2,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 47
+  dmin: 4.231
+  rms: 0.72
+  gap: 116
+  magType: mb
+  type: earthquake
+  title: M 4.6 - Chagos Archipelago region
+  geometry:
+    type: Point
+    coordinates:
+    - 68.7262
+    - -5.3502
+    - 10
+  depth: 10
+content_hash: 99245f1cabf50f809e60680025b0d98ed1b8e16bf6c4cc4272418dd6a550228f

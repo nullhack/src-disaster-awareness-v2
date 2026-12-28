@@ -1,0 +1,47 @@
+schema: 2
+id: 2f4f9349dd295272b5784c82cff05a1f
+source: USGS
+source_id: us7000u8wj
+incident_type: Earthquake
+name: Earthquake M5.8 Lorengau, Papua New Guinea 2026-12-27
+report_date: '2026-12-27'
+news_searched_at: '2026-12-28T06:30:46Z'
+places:
+- country_code: PG
+  subdivision: Manus
+  locality: Lorengau
+raw_fields:
+  mag: 5.8
+  place: 211 km SE of Lorengau, Papua New Guinea
+  time: 1798406959544
+  updated: 1798414593739
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8wj.geojson
+  felt: null
+  cdi: null
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 518
+  net: us
+  code: 7000u8wj
+  ids: ',us7000u8wj,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 84
+  dmin: 1.823
+  rms: 0.65
+  gap: 75
+  magType: mww
+  type: earthquake
+  title: M 5.8 - 211 km SE of Lorengau, Papua New Guinea
+  geometry:
+    type: Point
+    coordinates:
+    - 148.6842
+    - -3.3174
+    - 10
+  depth: 10
+content_hash: bba9b9053d8549a6ea6cad4b1860003a4416fe88df9d6be90c80f17445ac38dd

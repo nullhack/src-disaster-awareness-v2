@@ -1,0 +1,47 @@
+schema: 2
+id: de7b574bdad15dc9927068d49897d839
+source: USGS
+source_id: us7000u8y8
+incident_type: Earthquake
+name: Earthquake M4.6 Apongo, Peru 2026-12-28
+report_date: '2026-12-28'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Ayacucho
+  locality: Apongo
+raw_fields:
+  mag: 4.6
+  place: 24 km WSW of Apongo, Peru
+  time: 1798423839402
+  updated: 1798425511040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u8y8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u8y8
+  ids: ',us7000u8y8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 52
+  dmin: 3.363
+  rms: 0.79
+  gap: 128
+  magType: mww
+  type: earthquake
+  title: M 4.6 - 24 km WSW of Apongo, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -74.1448
+    - -14.0998
+    - 84.579
+  depth: 84.579
+content_hash: 94b0508e922239d511a189939643479ca8d0b869dc96bfaba5bb9abe7f99c934
