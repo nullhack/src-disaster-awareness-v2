@@ -1,0 +1,47 @@
+schema: 2
+id: 77be20f74f81589380de180f694c2971
+source: USGS
+source_id: us6000uf4w
+incident_type: Earthquake
+name: Earthquake M4.5 Hicks Bay, New Zealand 2026-12-02
+report_date: '2026-12-02'
+news_searched_at: ''
+places:
+- country_code: NZ
+  subdivision: Bay of Plenty
+  locality: Hicks Bay
+raw_fields:
+  mag: 4.5
+  place: 61 km WNW of Hicks Bay, New Zealand
+  time: 1796234380110
+  updated: 1798561381040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf4w
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uf4w.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uf4w
+  ids: ',us6000uf4w,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 30
+  dmin: 0.557
+  rms: 1.25
+  gap: 135
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 61 km WNW of Hicks Bay, New Zealand
+  geometry:
+    type: Point
+    coordinates:
+    - 177.6151
+    - -37.4897
+    - 96.888
+  depth: 96.888
+content_hash: b12463ee1716546fe0f1c70e65635f3c6a873cfa3dc17803f173be76c5c525dc

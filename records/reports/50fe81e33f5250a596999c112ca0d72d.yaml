@@ -1,0 +1,47 @@
+schema: 2
+id: 50fe81e33f5250a596999c112ca0d72d
+source: USGS
+source_id: us6000uhi8
+incident_type: Earthquake
+name: Earthquake M4.7 Ocean 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.7
+  place: Easter Island region
+  time: 1796377978042
+  updated: 1798533058040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhi8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhi8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 6000uhi8
+  ids: ',us6000uhi8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 3.513
+  rms: 0.59
+  gap: 160
+  magType: mb
+  type: earthquake
+  title: M 4.7 - Easter Island region
+  geometry:
+    type: Point
+    coordinates:
+    - -111.7715
+    - -30.0175
+    - 10
+  depth: 10
+content_hash: f7fbd010dda3b2861fb1712a4781da6e8c6d12cff88a580494f3db04d6fa5dab

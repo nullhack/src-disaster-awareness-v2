@@ -1,0 +1,47 @@
+schema: 2
+id: e6dfe04ed44c53c9a4a2b6588b6c8000
+source: USGS
+source_id: us7000u97g
+incident_type: Earthquake
+name: Earthquake M5.3 ‘Ohonua, Tonga 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: '''Eua'
+  locality: ‘Ohonua
+raw_fields:
+  mag: 5.3
+  place: 48 km E of ‘Ohonua, Tonga
+  time: 1798550261976
+  updated: 1798551531040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u97g.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 432
+  net: us
+  code: 7000u97g
+  ids: ',us7000u97g,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 36
+  dmin: 7.864
+  rms: 0.76
+  gap: 142
+  magType: mww
+  type: earthquake
+  title: M 5.3 - 48 km E of ‘Ohonua, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -174.4942
+    - -21.3759
+    - 10
+  depth: 10
+content_hash: 2a7a457e3de33f65d88956a684115289f4794423a6a6b3024b97154ca4d2e3f1

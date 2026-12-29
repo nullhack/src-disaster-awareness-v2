@@ -1,0 +1,47 @@
+schema: 2
+id: 4f784a6331ca5cc5b81febed06c08f8b
+source: USGS
+source_id: us7000u96k
+incident_type: Earthquake
+name: Earthquake M4.6 Severo-Kuril’sk, Russia 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Severo-Kuril’sk
+raw_fields:
+  mag: 4.6
+  place: 167 km SSW of Severo-Kuril’sk, Russia
+  time: 1798534751106
+  updated: 1798536700040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u96k.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u96k
+  ids: ',us7000u96k,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 28
+  dmin: 4.122
+  rms: 0.87
+  gap: 193
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 167 km SSW of Severo-Kuril’sk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 155.5883
+    - 49.2113
+    - 35
+  depth: 35
+content_hash: fdafd3eef4cf4d7c73604272fea9e5e2ad185afac62419eb35915f609afe19ea

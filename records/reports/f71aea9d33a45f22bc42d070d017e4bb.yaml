@@ -1,0 +1,47 @@
+schema: 2
+id: f71aea9d33a45f22bc42d070d017e4bb
+source: USGS
+source_id: us7000u96g
+incident_type: Earthquake
+name: Earthquake M4.6 Cepitá, Colombia 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: CO
+  subdivision: Santander
+  locality: Cepitá
+raw_fields:
+  mag: 4.6
+  place: 6 km NNW of Cepitá, Colombia
+  time: 1798534221234
+  updated: 1798545408808
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u96g.geojson
+  felt: 1
+  cdi: 2.5
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u96g
+  ids: ',us7000u96g,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 40
+  dmin: 0.91
+  rms: 1.03
+  gap: 133
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 6 km NNW of Cepitá, Colombia
+  geometry:
+    type: Point
+    coordinates:
+    - -72.9947
+    - 6.8046
+    - 142.952
+  depth: 142.952
+content_hash: 8d9fe6dafb99208b7fa0a1962d619e40c61092c8a99a1cca25ef607cddafe545

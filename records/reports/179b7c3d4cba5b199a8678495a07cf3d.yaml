@@ -1,0 +1,47 @@
+schema: 2
+id: 179b7c3d4cba5b199a8678495a07cf3d
+source: USGS
+source_id: us6000ufka
+incident_type: Earthquake
+name: Earthquake M4.5 Mazo Cruz, Peru 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: PE
+  subdivision: Tacna
+  locality: Mazo Cruz
+raw_fields:
+  mag: 4.5
+  place: 10 km E of Mazo Cruz, Peru
+  time: 1796366095498
+  updated: 1798552997040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufka
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000ufka.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000ufka
+  ids: ',us6000ufka,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 30
+  dmin: 0.87
+  rms: 1.23
+  gap: 115
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 10 km E of Mazo Cruz, Peru
+  geometry:
+    type: Point
+    coordinates:
+    - -69.6151
+    - -16.7245
+    - 204.924
+  depth: 204.924
+content_hash: c3371863caff196e91bfcfbecd76ed80e531a776373b91ad6c684c7f829481c1

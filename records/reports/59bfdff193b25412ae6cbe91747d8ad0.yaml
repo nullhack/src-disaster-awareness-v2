@@ -1,0 +1,47 @@
+schema: 2
+id: 59bfdff193b25412ae6cbe91747d8ad0
+source: USGS
+source_id: us6000uhib
+incident_type: Earthquake
+name: Earthquake M4.5 D'Entrecasteaux Islands region, Solomon Islands 2026-12-04
+report_date: '2026-12-04'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Western
+  locality: D'Entrecasteaux Islands region
+raw_fields:
+  mag: 4.5
+  place: D'Entrecasteaux Islands region
+  time: 1796380102440
+  updated: 1798540801040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us6000uhib
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us6000uhib.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 6000uhib
+  ids: ',us6000uhib,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 20
+  dmin: 5.253
+  rms: 0.8
+  gap: 92
+  magType: mb
+  type: earthquake
+  title: M 4.5 - D'Entrecasteaux Islands region
+  geometry:
+    type: Point
+    coordinates:
+    - 154.6315
+    - -9.7232
+    - 10
+  depth: 10
+content_hash: 8be90a8b5579611cc4a125ed1204f9bbfb4f3836f75f4d1cb366ece7bdab0008

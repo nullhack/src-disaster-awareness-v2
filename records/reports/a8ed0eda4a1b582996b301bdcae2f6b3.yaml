@@ -1,0 +1,65 @@
+schema: 2
+id: a8ed0eda4a1b582996b301bdcae2f6b3
+source: GDACS
+source_id: '1585053'
+incident_type: Earthquake
+name: Earthquake M4.5 Japan 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:10km) in Japan 29/12/2026 16:03 UTC, No people affected in 100km.
+  description: On 12/29/2026 4:03:36 PM, an earthquake occurred in Japan potentially affecting No people affected in 100km. The earthquake had Magnitude 4.5M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1755210_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585053
+  pubDate: Tue, 29 Dec 2026 16:56:05 GMT
+  dateadded: Tue, 29 Dec 2026 16:56:05 GMT
+  datemodified: Tue, 29 Dec 2026 16:56:05 GMT
+  iscurrent: 'true'
+  fromdate: Tue, 29 Dec 2026 16:03:36 GMT
+  todate: Tue, 29 Dec 2026 16:03:36 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1585053
+  guid_isPermaLink: 'false'
+  geo_lat: 27.4162
+  geo_long: 142.87
+  bbox: 138.87 146.87 23.4162 31.4162
+  point: 27.4162 142.87
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1585053/cap_1585053.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1585053'
+  episodeid: '1755210'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:10km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 2 thousand in MMI>=II
+  population_unit: in MMI>=II
+  population_value: '2235'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: JPN
+  country: Japan
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 72aa83049ee51d51e0c49cd59166807f3ad56b2f1408047adfa2d07190c0e428
