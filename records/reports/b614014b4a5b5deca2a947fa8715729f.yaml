@@ -1,0 +1,47 @@
+schema: 2
+id: b614014b4a5b5deca2a947fa8715729f
+source: USGS
+source_id: us7000u94w
+incident_type: Earthquake
+name: Earthquake M5.0 Ocean 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5
+  place: southern Mid-Atlantic Ridge
+  time: 1798519577367
+  updated: 1798520575040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u94w.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 385
+  net: us
+  code: 7000u94w
+  ids: ',us7000u94w,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 46
+  dmin: 6.261
+  rms: 0.66
+  gap: 69
+  magType: mb
+  type: earthquake
+  title: M 5.0 - southern Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -13.7961
+    - -14.2084
+    - 10
+  depth: 10
+content_hash: aaf731ac80d16fec34cfcb090dfc40adc5da67e1048284713221b2d76e4ea4e9
