@@ -1,0 +1,47 @@
+schema: 2
+id: 627bd0eb91f85fc3bf5831c171ab8435
+source: USGS
+source_id: us7000u9ah
+incident_type: Earthquake
+name: Earthquake M5.1 Aomori, Japan 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: Aomori
+  locality: Aomori
+raw_fields:
+  mag: 5.1
+  place: 13 km SSE of Aomori, Japan
+  time: 1798596849215
+  updated: 1798597652040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9ah.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 7000u9ah
+  ids: ',us7000u9ah,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 76
+  dmin: 0.196
+  rms: 1.05
+  gap: 85
+  magType: mww
+  type: earthquake
+  title: M 5.1 - 13 km SSE of Aomori, Japan
+  geometry:
+    type: Point
+    coordinates:
+    - 140.8193
+    - 40.7188
+    - 10.321
+  depth: 10.321
+content_hash: 671842f87ddeae1ac3edc4878a857b176f0516c90aae4d646f2b57ad33fae86f
