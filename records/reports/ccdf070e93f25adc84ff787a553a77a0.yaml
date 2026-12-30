@@ -1,0 +1,47 @@
+schema: 2
+id: ccdf070e93f25adc84ff787a553a77a0
+source: USGS
+source_id: us7000u984
+incident_type: Earthquake
+name: Earthquake M4.5 Bonin Islands, Japan 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: JP
+  subdivision: ''
+  locality: Bonin Islands
+raw_fields:
+  mag: 4.5
+  place: Bonin Islands, Japan region
+  time: 1798563545709
+  updated: 1798645328040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u984
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u984.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u984
+  ids: ',us7000u984,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 9.35
+  rms: 0.66
+  gap: 170
+  magType: mb
+  type: earthquake
+  title: M 4.5 - Bonin Islands, Japan region
+  geometry:
+    type: Point
+    coordinates:
+    - 142.8073
+    - 27.3816
+    - 20.068
+  depth: 20.068
+content_hash: 5311fee30bd66c1054a35cc40a8a820b323cc39fd6c49aed9b982127704958e4

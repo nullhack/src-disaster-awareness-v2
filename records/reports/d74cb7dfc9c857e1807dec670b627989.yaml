@@ -1,0 +1,47 @@
+schema: 2
+id: d74cb7dfc9c857e1807dec670b627989
+source: USGS
+source_id: us7000u95d
+incident_type: Earthquake
+name: Earthquake M4.5 Aksu, Kyrgyzstan 2026-12-29
+report_date: '2026-12-29'
+news_searched_at: ''
+places:
+- country_code: KG
+  subdivision: Ysyk-Köl
+  locality: Aksu
+raw_fields:
+  mag: 4.5
+  place: 93 km WNW of Aksu, China
+  time: 1798523661787
+  updated: 1798619112040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u95d.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u95d
+  ids: ',us7000u95d,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 42
+  dmin: 1.83
+  rms: 1.05
+  gap: 150
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 93 km WNW of Aksu, China
+  geometry:
+    type: Point
+    coordinates:
+    - 79.2497
+    - 41.5054
+    - 10
+  depth: 10
+content_hash: 2f6d9c947f21b2979d3aa5401749aa6c4e9bc521f609e182fafff9eb092fc86d

@@ -1,0 +1,47 @@
+schema: 2
+id: df75494de3e459d0b73edd06f430708c
+source: USGS
+source_id: us7000u9ec
+incident_type: Earthquake
+name: Earthquake M4.8 Neiafu, Tonga 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Vava'u
+  locality: Neiafu
+raw_fields:
+  mag: 4.8
+  place: 232 km ENE of Neiafu, Tonga
+  time: 1798654982959
+  updated: 1798657851040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9ec.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u9ec
+  ids: ',us7000u9ec,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 18
+  dmin: 2.541
+  rms: 1.02
+  gap: 96
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 232 km ENE of Neiafu, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -172.0961
+    - -17.577
+    - 10
+  depth: 10
+content_hash: 127d65b4b8527c2357f06ae552fa3bb1a8313a9fb5f5558bfa0a568e3824ca24

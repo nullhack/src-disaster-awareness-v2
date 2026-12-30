@@ -1,0 +1,47 @@
+schema: 2
+id: 2506992c7c0255368ce7e83db08c1cd8
+source: USGS
+source_id: us7000u9df
+incident_type: Earthquake
+name: Earthquake M4.6 Palaióchora, Greece 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Kríti
+  locality: Palaióchora
+raw_fields:
+  mag: 4.6
+  place: 28 km S of Palaióchora, Greece
+  time: 1798644418186
+  updated: 1798645984040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9df.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9df
+  ids: ',us7000u9df,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 84
+  dmin: 1.051
+  rms: 0.96
+  gap: 73
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 28 km S of Palaióchora, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 23.6644
+    - 34.9781
+    - 52.553
+  depth: 52.553
+content_hash: 22c9dd72df8dcda57d3ffdb16b04f338d5ba0bebe0127aea22599f71aaf2731b

@@ -1,0 +1,47 @@
+schema: 2
+id: 1cf8ee263b6358b982077f797ad240a2
+source: USGS
+source_id: us7000u9d9
+incident_type: Earthquake
+name: Earthquake M4.6 Cortes, Philippines 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: PH
+  subdivision: Caraga (Region XIII)
+  locality: Cortes
+raw_fields:
+  mag: 4.6
+  place: 11 km N of Cortes, Philippines
+  time: 1798639867320
+  updated: 1798644757040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9d9.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9d9
+  ids: ',us7000u9d9,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 69
+  dmin: 2.38
+  rms: 0.85
+  gap: 82
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 11 km N of Cortes, Philippines
+  geometry:
+    type: Point
+    coordinates:
+    - 126.1867
+    - 9.3879
+    - 78.414
+  depth: 78.414
+content_hash: 878339d377899c698be36adc5cdbfd561ff15719b903699ec473c5d596c6e3bb

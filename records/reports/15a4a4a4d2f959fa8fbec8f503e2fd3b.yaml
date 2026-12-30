@@ -1,0 +1,47 @@
+schema: 2
+id: 15a4a4a4d2f959fa8fbec8f503e2fd3b
+source: USGS
+source_id: us7000u9d2
+incident_type: Earthquake
+name: Earthquake M6.0 San Antonio de los Cobres, Argentina 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: '2026-12-30T19:30:57Z'
+places:
+- country_code: AR
+  subdivision: Jujuy
+  locality: San Antonio de los Cobres
+raw_fields:
+  mag: 6
+  place: 50 km WNW of San Antonio de los Cobres, Argentina
+  time: 1798636121538
+  updated: 1798657162239
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9d2.geojson
+  felt: 5
+  cdi: 2.7
+  mmi: 3.863
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 555
+  net: us
+  code: 7000u9d2
+  ids: ',us7000u9d2,'
+  sources: ',us,'
+  types: ',dyfi,ground-failure,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 79
+  dmin: 1.671
+  rms: 1.01
+  gap: 39
+  magType: mww
+  type: earthquake
+  title: M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina
+  geometry:
+    type: Point
+    coordinates:
+    - -66.7402
+    - -23.9806
+    - 186.875
+  depth: 186.875
+content_hash: 15396502dce10164b643eb71cd866a4e09cc6797a2f4af7cb5914c647c20c821
