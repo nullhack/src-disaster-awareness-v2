@@ -1,0 +1,47 @@
+schema: 2
+id: ddd87d9270785f8383bf08310ccfff01
+source: USGS
+source_id: us7000u9hn
+incident_type: Earthquake
+name: Earthquake M4.6 Levuka, Fiji 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: Lau
+  locality: Levuka
+raw_fields:
+  mag: 4.6
+  place: 273 km E of Levuka, Fiji
+  time: 1798677372002
+  updated: 1798684190040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9hn.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9hn
+  ids: ',us7000u9hn,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 33
+  dmin: 2.827
+  rms: 0.91
+  gap: 167
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 273 km E of Levuka, Fiji
+  geometry:
+    type: Point
+    coordinates:
+    - -178.1052
+    - -17.9585
+    - 626.047
+  depth: 626.047
+content_hash: 204137c9312e4f7ea40fb5e1c7afe5e0afc3bbe66406e17b27151fd38cc5f336

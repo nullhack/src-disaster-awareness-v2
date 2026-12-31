@@ -7,10 +7,10 @@ incident_type: Earthquake
 country_code: ID
 country_name: Indonesia
 region: Asia
-first_seen: '2026-12-25'
+first_seen: '2026-12-06'
 event_date: '2026-12-25'
 last_verified_update: '2026-12-29'
-latest_coverage_at: '2026-12-29'
+latest_coverage_at: '2026-12-31'
 status_changed_at: '2026-12-26'
 summary: Reports describe a magnitude 5.5 earthquake striking Indonesia’s Sulawesi region early Saturday, December 26, at 5:52 a.m. local time (9:52 p.m. GMT Friday), according to EMSC. One report described a magnitude 5.8 quake in the Sulawesi Sea late on December 25 while noting the USGS put it at 5.5, and another placed a 5.5 quake in the Makassar Strait at a depth of 35 km according to India’s National Centre for Seismology. Preliminary reports mentioned no deaths or injuries.
 summary_updated: '2026-12-29'
@@ -28,9 +28,12 @@ external_keys:
 - source: USGS
   source_id: us7000u8jv
   report_id: 5b98fd3e5cb8573da6cd5c00baef5c7c
+- source: USGS
+  source_id: us7000u9hv
+  report_id: 6bc07f045a575832909ea37a786cd326
 coverage_counts:
-  reports: 1
-  news: 13
+  reports: 2
+  news: 25
   logs: 2
   official_sources: 1
 created_at: '2026-12-26T05:53:38Z'

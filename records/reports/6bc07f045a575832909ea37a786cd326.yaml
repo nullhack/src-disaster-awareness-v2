@@ -1,0 +1,47 @@
+schema: 2
+id: 6bc07f045a575832909ea37a786cd326
+source: USGS
+source_id: us7000u9hv
+incident_type: Earthquake
+name: Earthquake M6.0 Boyolangu, Indonesia 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: '2026-12-31T06:20:06Z'
+places:
+- country_code: ID
+  subdivision: Jawa Timur
+  locality: Boyolangu
+raw_fields:
+  mag: 6
+  place: 144 km S of Boyolangu, Indonesia
+  time: 1798683420127
+  updated: 1798695388143
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9hv.geojson
+  felt: 47
+  cdi: 4.6
+  mmi: 0
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 575
+  net: us
+  code: 7000u9hv
+  ids: ',us7000u9hv,'
+  sources: ',us,'
+  types: ',dyfi,losspager,moment-tensor,origin,phase-data,shakemap,'
+  nst: 162
+  dmin: 6.131
+  rms: 0.76
+  gap: 17
+  magType: mww
+  type: earthquake
+  title: M 6.0 - 144 km S of Boyolangu, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 111.8264
+    - -9.4194
+    - 67
+  depth: 67
+content_hash: 1ed3e61982f62226d7fd40e6a5e658334242d8ed96695e81a512b3031ebc5250

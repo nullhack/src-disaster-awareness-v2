@@ -1,0 +1,47 @@
+schema: 2
+id: 8b9fe998f4ac58889cdf41a37e62878b
+source: USGS
+source_id: us7000u9ey
+incident_type: Earthquake
+name: Earthquake M5.1 Ocean 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 5.1
+  place: South Indian Ocean
+  time: 1798660610098
+  updated: 1798661714040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9ey.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 7000u9ey
+  ids: ',us7000u9ey,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 128
+  dmin: 8.364
+  rms: 0.67
+  gap: 41
+  magType: mb
+  type: earthquake
+  title: M 5.1 - South Indian Ocean
+  geometry:
+    type: Point
+    coordinates:
+    - 88.2862
+    - -12.6749
+    - 10
+  depth: 10
+content_hash: cb232a1c69a524236aed10ded4b3852fffc5695a8c15f4f78edb5d5b54d72711

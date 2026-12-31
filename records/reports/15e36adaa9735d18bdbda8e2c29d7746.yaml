@@ -1,0 +1,47 @@
+schema: 2
+id: 15e36adaa9735d18bdbda8e2c29d7746
+source: USGS
+source_id: us7000u9f6
+incident_type: Earthquake
+name: Earthquake M5.4 Hihifo, Tonga 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Niuas
+  locality: Hihifo
+raw_fields:
+  mag: 5.4
+  place: 62 km NNE of Hihifo, Tonga
+  time: 1798662318091
+  updated: 1798669849532
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9f6.geojson
+  felt: null
+  cdi: null
+  mmi: 3.964
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u9f6
+  ids: ',us7000u9f6,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 63
+  dmin: 2.36
+  rms: 0.86
+  gap: 54
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 62 km NNE of Hihifo, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.6792
+    - -15.3972
+    - 105.919
+  depth: 105.919
+content_hash: 7e5b262f1be8426a7936b97ba52f4e165b8b5ea0befbc7d665e3a7aef28d6e5e

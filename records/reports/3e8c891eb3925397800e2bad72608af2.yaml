@@ -1,0 +1,47 @@
+schema: 2
+id: 3e8c891eb3925397800e2bad72608af2
+source: USGS
+source_id: us7000u9fv
+incident_type: Earthquake
+name: Earthquake M4.6 Ocean 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: ''
+  subdivision: ''
+  locality: Ocean
+raw_fields:
+  mag: 4.6
+  place: central Mid-Atlantic Ridge
+  time: 1798665899949
+  updated: 1798667630040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9fv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9fv
+  ids: ',us7000u9fv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 8.603
+  rms: 0.56
+  gap: 75
+  magType: mb
+  type: earthquake
+  title: M 4.6 - central Mid-Atlantic Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - -18.1903
+    - -0.1716
+    - 10
+  depth: 10
+content_hash: 66fb7271b05c174b08115cb6d788dbb9ae20bf33b077edb2989d6b2695bb00cc

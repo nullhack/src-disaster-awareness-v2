@@ -1,0 +1,47 @@
+schema: 2
+id: 170e5f34ffc656f292b684187d67f646
+source: USGS
+source_id: us7000u9fb
+incident_type: Earthquake
+name: Earthquake M4.5 Ahuehuepan, Mexico 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Guerrero
+  locality: Ahuehuepan
+raw_fields:
+  mag: 4.5
+  place: 5 km N of Ahuehuepan, Mexico
+  time: 1798663306170
+  updated: 1798681236763
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9fb.geojson
+  felt: 1
+  cdi: 2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u9fb
+  ids: ',us7000u9fb,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 87
+  dmin: 1.014
+  rms: 0.73
+  gap: 154
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 5 km N of Ahuehuepan, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -99.496
+    - 18.0594
+    - 72.831
+  depth: 72.831
+content_hash: efc1954115d0fb32a101c8b379796a5d332672ce06d730523b6a16919261d24a
