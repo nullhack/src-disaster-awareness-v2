@@ -1,0 +1,47 @@
+schema: 2
+id: 52d8905b6f7451758b9d032d997d99f8
+source: USGS
+source_id: us7000u9l8
+incident_type: Earthquake
+name: Earthquake M4.7 Lixoúri, Greece 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Ionía Nísia
+  locality: Lixoúri
+raw_fields:
+  mag: 4.7
+  place: 73 km SW of Lixoúri, Greece
+  time: 1798722165928
+  updated: 1798723231040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9l8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u9l8
+  ids: ',us7000u9l8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 66
+  dmin: 1.812
+  rms: 1.38
+  gap: 102
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 73 km SW of Lixoúri, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 19.781
+    - 37.7929
+    - 10
+  depth: 10
+content_hash: b47e7d18390ea383f9efde2f3454d9503d8399fd24e1fcf7e0e7e08e19fd1caf

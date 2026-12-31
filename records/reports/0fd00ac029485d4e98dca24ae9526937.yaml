@@ -1,0 +1,47 @@
+schema: 2
+id: 0fd00ac029485d4e98dca24ae9526937
+source: USGS
+source_id: us7000u9k0
+incident_type: Earthquake
+name: Earthquake M4.7 Flor de Cacao, Guatemala 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: GT
+  subdivision: Alta Verapaz
+  locality: Flor de Cacao
+raw_fields:
+  mag: 4.7
+  place: 23 km ESE of Flor de Cacao, Mexico
+  time: 1798699459787
+  updated: 1798701043944
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9k0.geojson
+  felt: 1
+  cdi: 2.2
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u9k0
+  ids: ',us7000u9k0,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 46
+  dmin: 1.826
+  rms: 0.58
+  gap: 117
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 23 km ESE of Flor de Cacao, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -90.2528
+    - 16.0463
+    - 10
+  depth: 10
+content_hash: 761d3479d7c212980232212c8d9644af897520711882843b5010a1901efbc482

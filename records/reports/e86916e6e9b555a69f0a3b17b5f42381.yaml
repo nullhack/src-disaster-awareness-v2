@@ -1,0 +1,65 @@
+schema: 2
+id: e86916e6e9b555a69f0a3b17b5f42381
+source: GDACS
+source_id: '1585320'
+incident_type: Earthquake
+name: Earthquake M4.6 Peloponnisos, Greece 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Pelopónnisos
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.6M, Depth:10km) in Greece 31/12/2026 04:49 UTC, 220 thousand in 100km.
+  description: On 12/31/2026 4:49:38 AM, an earthquake occurred in Greece potentially affecting 220 thousand in 100km. The earthquake had Magnitude 4.6M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1755512_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585320
+  pubDate: Thu, 31 Dec 2026 06:55:41 GMT
+  dateadded: Thu, 31 Dec 2026 06:55:41 GMT
+  datemodified: Thu, 31 Dec 2026 06:55:42 GMT
+  iscurrent: 'true'
+  fromdate: Thu, 31 Dec 2026 04:49:38 GMT
+  todate: Thu, 31 Dec 2026 04:49:38 GMT
+  durationinweek: '0'
+  year: '2026'
+  subject: EQ1
+  guid: EQ1585320
+  guid_isPermaLink: 'false'
+  geo_lat: 36.693
+  geo_long: 21.6329
+  bbox: 17.6329 25.6329 32.693 40.693
+  point: 36.693 21.6329
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1585320/cap_1585320.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1585320'
+  episodeid: '1755512'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.6M, Depth:10km
+  severity_unit: M
+  severity_value: '4.6'
+  population: 10 thousand in MMI>=IV
+  population_unit: in MMI>=IV
+  population_value: '9739'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: GRC
+  country: Greece
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 17880e455d1b2f93ca009f1eaab8abf5716c50f22a45dbdba32cc00eec1ad8e9

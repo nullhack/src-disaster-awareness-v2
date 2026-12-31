@@ -1,0 +1,47 @@
+schema: 2
+id: e7fc74a434145bfea183e6b7b20d878d
+source: USGS
+source_id: us7000u9jb
+incident_type: Earthquake
+name: Earthquake M4.6 Methóni, Greece 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: GR
+  subdivision: Pelopónnisos
+  locality: Methóni
+raw_fields:
+  mag: 4.6
+  place: 15 km SSW of Methóni, Greece
+  time: 1798692578826
+  updated: 1798699999040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9jb.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9jb
+  ids: ',us7000u9jb,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 49
+  dmin: 0.539
+  rms: 1.22
+  gap: 108
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 15 km SSW of Methóni, Greece
+  geometry:
+    type: Point
+    coordinates:
+    - 21.6329
+    - 36.693
+    - 10
+  depth: 10
+content_hash: bbf93b7e8394e88630d61bab352016b9092991e8282a58ec7948bdabd1e23c8c
