@@ -1,0 +1,47 @@
+schema: 2
+id: 5f831b7705ea5cd5a590969ab0841840
+source: USGS
+source_id: us7000u5xj
+incident_type: Earthquake
+name: Earthquake M4.5 Campo Pesquero el Colorado, Mexico 2026-12-13
+report_date: '2026-12-13'
+news_searched_at: ''
+places:
+- country_code: MX
+  subdivision: Baja California Sur
+  locality: Campo Pesquero el Colorado
+raw_fields:
+  mag: 4.5
+  place: 75 km W of Campo Pesquero el Colorado, Mexico
+  time: 1797124849007
+  updated: 1798771324040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u5xj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u5xj
+  ids: ',us7000u5xj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 2.541
+  rms: 1.39
+  gap: 174
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 75 km W of Campo Pesquero el Colorado, Mexico
+  geometry:
+    type: Point
+    coordinates:
+    - -110.0598
+    - 25.689
+    - 10
+  depth: 10
+content_hash: 8e77e9d1dd87a6ea76041f4d24ac4d94490f660bf33d15ef7ec5f629e455b14a

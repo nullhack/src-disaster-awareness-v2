@@ -1,0 +1,47 @@
+schema: 2
+id: 4d51bbc008415fd5997da541dc9b854b
+source: USGS
+source_id: us7000u9p8
+incident_type: Earthquake
+name: Earthquake M4.8 Lakatoro, Vanuatu 2026-12-31
+report_date: '2026-12-31'
+news_searched_at: ''
+places:
+- country_code: VU
+  subdivision: Malampa
+  locality: Lakatoro
+raw_fields:
+  mag: 4.8
+  place: 92 km SSE of Lakatoro, Vanuatu
+  time: 1798757262370
+  updated: 1798758929040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9p8.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 354
+  net: us
+  code: 7000u9p8
+  ids: ',us7000u9p8,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 27
+  dmin: 5.032
+  rms: 0.92
+  gap: 77
+  magType: mb
+  type: earthquake
+  title: M 4.8 - 92 km SSE of Lakatoro, Vanuatu
+  geometry:
+    type: Point
+    coordinates:
+    - 167.8677
+    - -16.8127
+    - 72.812
+  depth: 72.812
+content_hash: 145b4c2534874eef4ed58c144cfb643b1fddc1f1fc025fcb466ecd23136c5f61
