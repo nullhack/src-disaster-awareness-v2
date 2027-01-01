@@ -1,0 +1,47 @@
+schema: 2
+id: 5765b06180005a10887dfce6cfed9d05
+source: USGS
+source_id: us7000u9qy
+incident_type: Earthquake
+name: Earthquake M4.6 Houma, Fiji 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: FJ
+  subdivision: Lau
+  locality: Houma
+raw_fields:
+  mag: 4.6
+  place: 257 km WNW of Houma, Tonga
+  time: 1798791712777
+  updated: 1798792665040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9qy.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 326
+  net: us
+  code: 7000u9qy
+  ids: ',us7000u9qy,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 56
+  dmin: 4.844
+  rms: 0.89
+  gap: 50
+  magType: mb
+  type: earthquake
+  title: M 4.6 - 257 km WNW of Houma, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -177.6007
+    - -20.3165
+    - 483.218
+  depth: 483.218
+content_hash: e2642b2968f389fcbf311ffa7f7d355ada747e826e1312c7294735e183f9f75b

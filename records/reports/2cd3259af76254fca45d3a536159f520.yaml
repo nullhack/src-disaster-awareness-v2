@@ -1,0 +1,47 @@
+schema: 2
+id: 2cd3259af76254fca45d3a536159f520
+source: USGS
+source_id: us7000u9qv
+incident_type: Earthquake
+name: Earthquake M4.5 Katobu, Timor-Leste 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: TL
+  subdivision: Díli
+  locality: Katobu
+raw_fields:
+  mag: 4.5
+  place: 297 km ESE of Katobu, Indonesia
+  time: 1798790221222
+  updated: 1798793212040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9qv
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9qv.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u9qv
+  ids: ',us7000u9qv,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 26
+  dmin: 5.56
+  rms: 0.99
+  gap: 110
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 297 km ESE of Katobu, Indonesia
+  geometry:
+    type: Point
+    coordinates:
+    - 125.3039
+    - -5.5896
+    - 9.654
+  depth: 9.654
+content_hash: 9b02a5c6115fcc4b54b0d689fea7ec72d71f531726dfc276f538fe6af716cad7

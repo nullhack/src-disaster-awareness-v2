@@ -1,0 +1,47 @@
+schema: 2
+id: 477c654cbe7658b7a78455c7fe194449
+source: USGS
+source_id: us7000u9rj
+incident_type: Earthquake
+name: Earthquake M4.7 Gizo, Solomon Islands 2026-12-30
+report_date: '2026-12-30'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Central
+  locality: Gizo
+raw_fields:
+  mag: 4.7
+  place: 178 km SE of Gizo, Solomon Islands
+  time: 1798649316025
+  updated: 1798806019040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rj
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9rj.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 340
+  net: us
+  code: 7000u9rj
+  ids: ',us7000u9rj,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 19
+  dmin: 1.811
+  rms: 0.53
+  gap: 77
+  magType: mb
+  type: earthquake
+  title: M 4.7 - 178 km SE of Gizo, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 158.1595
+    - -9.0399
+    - 10
+  depth: 10
+content_hash: abba11e9bdd1908d1d6c1be389300a94ab749773f355316afa56cca6246892ef
