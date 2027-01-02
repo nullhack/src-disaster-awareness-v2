@@ -1,0 +1,47 @@
+schema: 2
+id: f093110f0aa35593a556a53d0f49610e
+source: USGS
+source_id: us7000u9t0
+incident_type: Earthquake
+name: Earthquake M5.2 Pangai, Tonga 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: TO
+  subdivision: Ha'apai
+  locality: Pangai
+raw_fields:
+  mag: 5.2
+  place: 117 km SSE of Pangai, Tonga
+  time: 1798835732406
+  updated: 1798836786040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9t0
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9t0.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 416
+  net: us
+  code: 7000u9t0
+  ids: ',us7000u9t0,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 51
+  dmin: 7.122
+  rms: 1.21
+  gap: 129
+  magType: mb
+  type: earthquake
+  title: M 5.2 - 117 km SSE of Pangai, Tonga
+  geometry:
+    type: Point
+    coordinates:
+    - -173.8909
+    - -20.7776
+    - 10
+  depth: 10
+content_hash: 9337017f3dd4bc0b4773775ba84b8bc5170952e01e364c9669bfa00fccf904dc

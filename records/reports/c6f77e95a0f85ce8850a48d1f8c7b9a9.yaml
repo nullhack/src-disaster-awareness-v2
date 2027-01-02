@@ -1,0 +1,47 @@
+schema: 2
+id: c6f77e95a0f85ce8850a48d1f8c7b9a9
+source: USGS
+source_id: us7000u9sy
+incident_type: Earthquake
+name: Earthquake M4.5 Coihueco, Chile 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: CL
+  subdivision: Ñuble
+  locality: Coihueco
+raw_fields:
+  mag: 4.5
+  place: 9 km N of Coihueco, Chile
+  time: 1798833314614
+  updated: 1798870159259
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sy
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9sy.geojson
+  felt: 2
+  cdi: 4.1
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u9sy
+  ids: ',us7000u9sy,'
+  sources: ',us,'
+  types: ',dyfi,origin,phase-data,'
+  nst: 34
+  dmin: 0.854
+  rms: 1.06
+  gap: 138
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 9 km N of Coihueco, Chile
+  geometry:
+    type: Point
+    coordinates:
+    - -71.8433
+    - -36.5458
+    - 82.156
+  depth: 82.156
+content_hash: f61d83233bab26ea17eaba61aa26a238eef20034be33d57ae689e65d6a74f7ac

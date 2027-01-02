@@ -1,0 +1,47 @@
+schema: 2
+id: fcc90111582e569a978b232621815bc6
+source: USGS
+source_id: us7000u9sx
+incident_type: Earthquake
+name: Earthquake M4.5 Vilyuchinsk, Russia 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: Vilyuchinsk
+raw_fields:
+  mag: 4.5
+  place: 92 km SE of Vilyuchinsk, Russia
+  time: 1798832621417
+  updated: 1798834591040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9sx
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9sx.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 312
+  net: us
+  code: 7000u9sx
+  ids: ',us7000u9sx,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 61
+  dmin: 1.255
+  rms: 0.79
+  gap: 129
+  magType: mb
+  type: earthquake
+  title: M 4.5 - 92 km SE of Vilyuchinsk, Russia
+  geometry:
+    type: Point
+    coordinates:
+    - 159.2178
+    - 52.2598
+    - 74.549
+  depth: 74.549
+content_hash: d7a3a44bed14a56d70492a8e8c0fc09683a504351b74f6a4a1b324d1c8b75051

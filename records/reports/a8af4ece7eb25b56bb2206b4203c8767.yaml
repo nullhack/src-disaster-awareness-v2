@@ -1,0 +1,47 @@
+schema: 2
+id: a8af4ece7eb25b56bb2206b4203c8767
+source: USGS
+source_id: us7000u9uc
+incident_type: Earthquake
+name: Earthquake M5.1 Southwest Indian Ridge, India 2027-01-02
+report_date: '2027-01-02'
+news_searched_at: ''
+places:
+- country_code: IN
+  subdivision: ''
+  locality: Southwest Indian Ridge
+raw_fields:
+  mag: 5.1
+  place: Southwest Indian Ridge
+  time: 1798864558015
+  updated: 1798865628040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9uc
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9uc.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 400
+  net: us
+  code: 7000u9uc
+  ids: ',us7000u9uc,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 25
+  dmin: 11.92
+  rms: 0.4
+  gap: 86
+  magType: mb
+  type: earthquake
+  title: M 5.1 - Southwest Indian Ridge
+  geometry:
+    type: Point
+    coordinates:
+    - 58.4697
+    - -31.2736
+    - 10
+  depth: 10
+content_hash: 17da245c1608463adcef9050946a5bcd496cabc921602f111f1fbc6198cf0448

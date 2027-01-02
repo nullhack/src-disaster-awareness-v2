@@ -1,0 +1,47 @@
+schema: 2
+id: 2fcee7f755f0573f87c72aca6bd71d6f
+source: USGS
+source_id: us7000u9td
+incident_type: Earthquake
+name: Earthquake M4.9 Oula Xiuma, China 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Qinghai Sheng
+  locality: Oula Xiuma
+raw_fields:
+  mag: 4.9
+  place: 202 km NW of Oula Xiuma, China
+  time: 1798840072440
+  updated: 1798843302040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9td
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9td.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u9td
+  ids: ',us7000u9td,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 49
+  dmin: 3.484
+  rms: 0.67
+  gap: 93
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 202 km NW of Oula Xiuma, China
+  geometry:
+    type: Point
+    coordinates:
+    - 99.4624
+    - 35.4575
+    - 10
+  depth: 10
+content_hash: 693a75a556aff88ab7ee2cd0861ebc25467be5f229491318e71acd614e5e6dbf

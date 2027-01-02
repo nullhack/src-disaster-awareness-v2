@@ -1,0 +1,47 @@
+schema: 2
+id: d062d6b135055f8ea0a321f9759341dd
+source: USGS
+source_id: us7000u9tn
+incident_type: Earthquake
+name: Earthquake M5.4 Kirakira, Solomon Islands 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: SB
+  subdivision: Makira-Ulawa
+  locality: Kirakira
+raw_fields:
+  mag: 5.4
+  place: 80 km WNW of Kirakira, Solomon Islands
+  time: 1798843413385
+  updated: 1798851035125
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tn
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9tn.geojson
+  felt: null
+  cdi: null
+  mmi: 4.22
+  alert: green
+  status: reviewed
+  tsunami: 0
+  sig: 449
+  net: us
+  code: 7000u9tn
+  ids: ',us7000u9tn,'
+  sources: ',us,'
+  types: ',losspager,origin,phase-data,shakemap,'
+  nst: 93
+  dmin: 1.484
+  rms: 0.98
+  gap: 27
+  magType: mww
+  type: earthquake
+  title: M 5.4 - 80 km WNW of Kirakira, Solomon Islands
+  geometry:
+    type: Point
+    coordinates:
+    - 161.2215
+    - -10.2383
+    - 48.88
+  depth: 48.88
+content_hash: fad81cbf792b365321cd0c2e33e752a404b79b42393061c384025798253c44e7

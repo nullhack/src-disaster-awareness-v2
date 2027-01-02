@@ -1,0 +1,65 @@
+schema: 2
+id: efa300fd7a815eccbbfefd123003888f
+source: GDACS
+source_id: '1585560'
+incident_type: Earthquake
+name: Earthquake M4.5 Russia 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: RU
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.5M, Depth:74.549km) in Russia 01/01/2027 19:43 UTC, 190 thousand in 100km.
+  description: On 1/1/2027 7:43:41 PM, an earthquake occurred in Russia potentially affecting 190 thousand in 100km. The earthquake had Magnitude 4.5M, Depth:74.549km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1755754_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585560
+  pubDate: Fri, 01 Jan 2027 20:17:42 GMT
+  dateadded: Fri, 01 Jan 2027 20:17:42 GMT
+  datemodified: Fri, 01 Jan 2027 20:23:55 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 01 Jan 2027 19:43:41 GMT
+  todate: Fri, 01 Jan 2027 19:43:41 GMT
+  durationinweek: '0'
+  year: '2027'
+  subject: EQ1
+  guid: EQ1585560
+  guid_isPermaLink: 'false'
+  geo_lat: 52.2598
+  geo_long: 159.2178
+  bbox: 155.2178 163.2178 48.2598 56.2598
+  point: 52.2598 159.2178
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1585560/cap_1585560.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1585560'
+  episodeid: '1755754'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.5M, Depth:74.5km
+  severity_unit: M
+  severity_value: '4.5'
+  population: 230 thousand in MMI III
+  population_unit: in MMI III
+  population_value: '233420'
+  vulnerability: ''
+  vulnerability_value: '1.3145341380124'
+  iso3: RUS
+  country: Russia
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 7545053411a97caca07fac4d40d59cfaf70e835719c8a4ea9a1df9addab0b718

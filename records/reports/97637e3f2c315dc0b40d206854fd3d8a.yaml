@@ -1,0 +1,47 @@
+schema: 2
+id: 97637e3f2c315dc0b40d206854fd3d8a
+source: USGS
+source_id: us7000u9tz
+incident_type: Earthquake
+name: Earthquake M4.9 Nanxi, China 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: Guizhou Sheng
+  locality: Nanxi
+raw_fields:
+  mag: 4.9
+  place: 19 km NNE of Nanxi, China
+  time: 1798847111201
+  updated: 1798849460040
+  tz: null
+  url: https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9tz
+  detail: https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000u9tz.geojson
+  felt: null
+  cdi: null
+  mmi: null
+  alert: null
+  status: reviewed
+  tsunami: 0
+  sig: 369
+  net: us
+  code: 7000u9tz
+  ids: ',us7000u9tz,'
+  sources: ',us,'
+  types: ',origin,phase-data,'
+  nst: 32
+  dmin: 7.041
+  rms: 0.61
+  gap: 87
+  magType: mb
+  type: earthquake
+  title: M 4.9 - 19 km NNE of Nanxi, China
+  geometry:
+    type: Point
+    coordinates:
+    - 105.0858
+    - 28.9925
+    - 10
+  depth: 10
+content_hash: 3cd838903c4342d932d1e6258625ca06843e544d438e4c9ff2120876ae606b34

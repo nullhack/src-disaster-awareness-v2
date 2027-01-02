@@ -1,0 +1,65 @@
+schema: 2
+id: 0abeabfd775c5fa882d208693e8fd798
+source: GDACS
+source_id: '1585584'
+incident_type: Earthquake
+name: Earthquake M4.9 China 2027-01-01
+report_date: '2027-01-01'
+news_searched_at: ''
+places:
+- country_code: CN
+  subdivision: ''
+  locality: ''
+raw_fields:
+  title: Green earthquake (Magnitude 4.9M, Depth:10km) in China 01/01/2027 23:45 UTC, 14.4 million in 100km.
+  description: On 1/1/2027 11:45:11 PM, an earthquake occurred in China potentially affecting 14.4 million in 100km. The earthquake had Magnitude 4.9M, Depth:10km.
+  enclosure: ''
+  enclosure_type: image/png
+  enclosure_length: '1'
+  enclosure_url: https://www.gdacs.org/contentdata/resources/imgtemp/gdacs/eq/eq1755787_1.png
+  temporary: 'false'
+  link: http://www.gdacs.org/report.aspx?eventtype=EQ&eventid=1585584
+  pubDate: Sat, 02 Jan 2027 00:27:21 GMT
+  dateadded: Sat, 02 Jan 2027 00:27:21 GMT
+  datemodified: Sat, 02 Jan 2027 00:27:21 GMT
+  iscurrent: 'true'
+  fromdate: Fri, 01 Jan 2027 23:45:11 GMT
+  todate: Fri, 01 Jan 2027 23:45:11 GMT
+  durationinweek: '0'
+  year: '2027'
+  subject: EQ1
+  guid: EQ1585584
+  guid_isPermaLink: 'false'
+  geo_lat: 28.9925
+  geo_long: 105.0858
+  bbox: 101.0858 109.0858 24.9925 32.9925
+  point: 28.9925 105.0858
+  cap: https://www.gdacs.org/contentdata/resources/EQ/1585584/cap_1585584.xml
+  icon: http://www.gdacs.org/Images/gdacs_icons/alerts/Green/EQ.png
+  version: '1'
+  eventtype: EQ
+  alertlevel: Green
+  alertscore: '0'
+  episodealertlevel: Green
+  episodealertscore: '1'
+  eventname: ''
+  eventid: '1585584'
+  episodeid: '1755787'
+  calculationtype: earthquakeonly
+  severity: Magnitude 4.9M, Depth:10km
+  severity_unit: M
+  severity_value: '4.9'
+  population: 10 thousand in MMI VI
+  population_unit: in MMI VI
+  population_value: '9557'
+  vulnerability: ''
+  vulnerability_value: '1.34753404409685'
+  iso3: CHN
+  country: China
+  glide: ''
+  mapimage: ''
+  maplink: ''
+  gtsimage: ''
+  gtslink: ''
+  resources: ''
+content_hash: 3ad657cc54fc51d9486a4632d3114888391ef5f95d5624eec84d545593854415
